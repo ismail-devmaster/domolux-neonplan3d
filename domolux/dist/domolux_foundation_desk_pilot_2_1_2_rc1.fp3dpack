@@ -1,0 +1,431 @@
+{
+ "payload": {
+  "format": "fp3dpack",
+  "version": 1,
+  "id": "domolux.foundation_desk_pilot",
+  "name": "DOMOLUX Foundation Desk Pilot RC1",
+  "publisher": "Domolux Studio",
+  "description": "Remediated desk-only foundation pilot release candidate featuring the Executive Partner Desk in smoked oak and brushed brass, fully compliant with Home Assistant backend validation.",
+  "release": 1,
+  "licensee": null,
+  "instance": null,
+  "items": [
+   {
+    "id": "fur_exec_partner_desk",
+    "name": {
+     "en": "Executive Partner Desk",
+     "de": "Partner-Chefbüroschreibtisch",
+     "ar": "مكتب شركاء تنفيذي فاخر"
+    },
+    "size": [
+     2,
+     0.9,
+     0.76
+    ],
+    "mount": "floor",
+    "surface": true,
+    "group": "office",
+    "room": [
+     "office",
+     "living"
+    ],
+    "tags": [
+     "desk",
+     "executive",
+     "partner",
+     "oak",
+     "brass",
+     "leather",
+     "office",
+     "domolux"
+    ],
+    "parts": [
+     {
+      "shape": "box",
+      "x": 0,
+      "z": 0,
+      "w": 1,
+      "d": 1,
+      "y": 0.9474,
+      "h": 0.0526,
+      "color": "#28201a",
+      "finish": "wood",
+      "edges": true,
+      "fix": "h"
+     },
+     {
+      "shape": "box",
+      "x": 0,
+      "z": 0,
+      "w": 0.98,
+      "d": 0.98,
+      "y": 0.925,
+      "h": 0.0224,
+      "color": "#201a15",
+      "finish": "wood",
+      "edges": "faint",
+      "fix": "h"
+     },
+     {
+      "shape": "box",
+      "x": 0,
+      "z": 0.08,
+      "w": 0.48,
+      "d": 0.55,
+      "y": 0.996,
+      "h": 0.005,
+      "color": "#18181c",
+      "finish": "body",
+      "edges": "faint",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0,
+      "z": 0.08,
+      "w": 0.495,
+      "d": 0.565,
+      "y": 0.995,
+      "h": 0.003,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": -0.38,
+      "z": -0.36,
+      "w": 0.07,
+      "d": 0.045,
+      "y": 0.996,
+      "h": 0.005,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": -0.38,
+      "z": -0.36,
+      "w": 0.055,
+      "d": 0.02,
+      "y": 0.997,
+      "h": 0.004,
+      "color": "#18181c",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0,
+      "z": 0,
+      "w": 0.96,
+      "d": 0.94,
+      "y": 0.915,
+      "h": 0.012,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "h"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0,
+      "w": 0.23,
+      "d": 0.88,
+      "y": 0.065,
+      "h": 0.85,
+      "color": "#28201a",
+      "finish": "wood",
+      "edges": "faint",
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0,
+      "w": 0.21,
+      "d": 0.84,
+      "y": 0,
+      "h": 0.065,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.68,
+      "h": 0.22,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.77,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.41,
+      "h": 0.25,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.52,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.08,
+      "h": 0.31,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.22,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": -0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.08,
+      "h": 0.82,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": -0.36,
+      "z": -0.455,
+      "w": 0.02,
+      "d": 0.012,
+      "y": 0.5,
+      "h": 0.09,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0,
+      "w": 0.23,
+      "d": 0.88,
+      "y": 0.065,
+      "h": 0.85,
+      "color": "#28201a",
+      "finish": "wood",
+      "edges": "faint",
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0,
+      "w": 0.21,
+      "d": 0.84,
+      "y": 0,
+      "h": 0.065,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.68,
+      "h": 0.22,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.77,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.41,
+      "h": 0.25,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.52,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.08,
+      "h": 0.31,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": 0.455,
+      "w": 0.09,
+      "d": 0.012,
+      "y": 0.22,
+      "h": 0.02,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": -0.445,
+      "w": 0.21,
+      "d": 0.015,
+      "y": 0.08,
+      "h": 0.82,
+      "color": "#322822",
+      "finish": "front",
+      "edges": true,
+      "fix": "wd"
+     },
+     {
+      "shape": "box",
+      "x": 0.36,
+      "z": -0.455,
+      "w": 0.02,
+      "d": 0.012,
+      "y": 0.5,
+      "h": 0.09,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+     },
+     {
+      "shape": "box",
+      "x": 0,
+      "z": -0.12,
+      "w": 0.48,
+      "d": 0.025,
+      "y": 0.2,
+      "h": 0.715,
+      "color": "#28201a",
+      "finish": "wood",
+      "edges": "faint",
+      "fix": "h"
+     }
+    ],
+    "symbol": [
+     {
+      "shape": "rect",
+      "x": 0,
+      "z": 0,
+      "w": 1,
+      "d": 1
+     },
+     {
+      "shape": "rect",
+      "x": -0.36,
+      "z": 0,
+      "w": 0.23,
+      "d": 0.88
+     },
+     {
+      "shape": "rect",
+      "x": 0.36,
+      "z": 0,
+      "w": 0.23,
+      "d": 0.88
+     },
+     {
+      "shape": "rect",
+      "x": 0,
+      "z": 0.08,
+      "w": 0.48,
+      "d": 0.55,
+      "fill": true
+     }
+    ]
+   }
+  ]
+ },
+ "signature": {
+  "key": "d08c59237e4f",
+  "sig": "NHvsdYkP8NNIJY+LvHyHifpSoYRb2Au7FXPmmjb4UgoG/RFX0YAYDjxQfn73z8dGnUBgNzmss3AcPc4fV2/iBw=="
+ }
+}
