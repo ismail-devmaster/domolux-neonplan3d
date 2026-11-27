@@ -2807,6 +2807,115 @@ function packColor(value: string | undefined, top: boolean): number | null {
   return (top ? palette[`${value}Top`] : undefined) ?? palette[value] ?? null;
 }
 
+export function getFurnPartMaterial(p: PackPart): string {
+  if (p.material) return p.material;
+  if (p.color === "#c8a038" || p.top === "#c8a038") return "brass_brushed";
+  if (p.finish === "wood" || p.color?.startsWith("#28") || p.color?.startsWith("#23") || p.color?.startsWith("#20")) return "oak_smoked";
+  return "default";
+}
+
+function packModelPart(
+  b: Builder,
+  q: PackPart,
+  w: number,
+  d: number,
+  h: number,
+  base: number,
+  glow: number | null,
+  onlyGlow = false
+): void {
+  const p = onlyGlow ? { ...q, glow: true, w: q.w + 0.006 / w, d: q.d + 0.006 / d, y: Math.max(0, q.y - 0.002 / h), h: q.h + 0.004 / h } : q;
+  const lit = p.glow && glow !== null;
+  const own = p.finish ? finishTargetOf(p.finish) : null;
+  const ownSide = own ? finish?.[own] : undefined;
+  const side = lit ? glow : (ownSide ?? packColor(p.color, false) ?? C.body);
+  const finishedTop = ownSide !== undefined || (p.top === WORKTOP_TOP && finish?.[`${p.color}Top` as keyof typeof BASE] !== undefined);
+  const top = lit ? glow : ownSide !== undefined ? (finish?.[`${own}Top` as keyof typeof BASE] ?? ownSide) : ((finishedTop ? null : packColor(p.top, false)) ?? packColor(p.color, true) ?? shade(side, 1.25).getHex());
+  const y0 = base + p.y * h;
+  const y1 = base + Math.min(h, (p.y + p.h) * h);
+  const c0 = b.colors.length;
+  const edges = p.edges === "glow" ? EDGE_TOP : p.edges === "faint" ? EDGE_FAINT : p.edges ? EDGE_FURN : null;
+  const bb = p.rot ? b.rotated(p.x * w, p.z * d, p.rot) : b;
+  if (p.shape === "cyl" && (p.axis === "x" || p.axis === "z")) {
+    bb.lyingCyl(p.axis, p.x * w, p.z * d, y0, y1, p.axis === "x" ? p.w * w : p.d * d, p.axis === "x" ? p.d * d : p.w * w, side, top, 14, edges);
+  } else if (p.shape === "cyl") {
+    bb.cyl(p.x * w, p.z * d, (Math.min(p.w * w, p.d * d)) / 2, y0, y1, side, top, 14, edges);
+  } else if (p.shape === "loft") {
+    const tx = p.tx ?? p.x;
+    const tz = p.tz ?? p.z;
+    const tw = p.tw ?? p.w;
+    const td = p.td ?? p.d;
+    bb.loft([(p.x - p.w / 2) * w, (p.x + p.w / 2) * w, (p.z - p.d / 2) * d, (p.z + p.d / 2) * d], [(tx - tw / 2) * w, (tx + tw / 2) * w, (tz - td / 2) * d, (tz + td / 2) * d], y0, y1, side, top, edges);
+  } else {
+    bb.box((p.x - p.w / 2) * w, (p.x + p.w / 2) * w, y0, y1, (p.z - p.d / 2) * d, (p.z + p.d / 2) * d, side, top, edges);
+  }
+  if (lightLook && !lit && !onlyGlow && ownSide === undefined && (p.color?.startsWith("#") || (p.top?.startsWith("#") && !finishedTop))) keepBright(b.colors, c0);
+}
+
+/** Render a pack furniture item with material-aware batching for shared PBR materials. */
+export function pushBatchedPackFurniture(
+  buf: GeoBuffer,
+  lines: LineBuffer,
+  shadow: GeoBuffer,
+  f: Furniture,
+  item: PackItem,
+  base: number,
+  materialGroups: { material: string; start: number; count: number }[],
+  usedMaterials: Set<string>,
+  still = false
+): void {
+  const before = finish;
+  finish = finishColors(f);
+  try {
+    const a = f.rotation * DEG;
+    const c = Math.cos(a);
+    const s = Math.sin(a);
+    const mx = f.mirror ? -1 : 1;
+    const tf: Tf = (x, z) => [f.x + mx * x * c - z * s, f.z + mx * x * s + z * c];
+    const b = new Builder(buf, lines, tf);
+    const w = Math.max(MIN_SIZE, f.w);
+    const d = Math.max(MIN_SIZE, f.d);
+    const h = Math.max(0.005, f.h);
+
+    const motion = packMotion(f.type);
+    const own = motion ? (p: PackPart) => packMovingPart(motion, p) : isRobotVacuum(f.type) && !still ? packRobotPart : null;
+    const live = !still && hasLiveParts(item);
+    const skip = !still && (packSpinAxis(item) || live) ? (p: PackPart) => !!p.spin || !!p.bind || !!own?.(p) : own;
+
+    const parts = fitParts(item, w, d, h);
+    const sortedParts = [...parts].sort((p1, p2) => getFurnPartMaterial(p1).localeCompare(getFurnPartMaterial(p2)));
+
+    let currentMat = "";
+    let groupStartTri = buf.count;
+
+    for (let i = 0; i <= sortedParts.length; i++) {
+      const p = sortedParts[i];
+      const mat = p ? getFurnPartMaterial(p) : "";
+      if (mat !== currentMat) {
+        if (currentMat) {
+          const triCount = buf.count - groupStartTri;
+          if (triCount > 0) {
+            materialGroups.push({ material: currentMat, start: groupStartTri * 3, count: triCount * 3 });
+            usedMaterials.add(currentMat);
+          }
+        }
+        currentMat = mat;
+        groupStartTri = buf.count;
+      }
+      if (!p) break;
+      if (skip?.(p)) continue;
+
+      packModelPart(b, p, w, d, h, base, null, false);
+    }
+
+    if (base <= 0.05) {
+      contactShadow(shadow, tf, w, d, 0.5, roundFootprint(f), Math.min(0, base));
+    }
+  } finally {
+    finish = before;
+  }
+}
+
 /** Model of a pack item: its parts scaled to the item's size; glowing parts take `glow` (a lit lamp). */
 function packModel(
   b: Builder,
@@ -2827,39 +2936,7 @@ function packModel(
     if (q.advent && q.advent > advent) continue;
     // only some parts (the glowing ones of a speaker, a car's windows), a hair larger so they cover the item's own
     if (only && !only(q)) continue;
-    const p = onlyGlow ? { ...q, glow: true, w: q.w + 0.006 / w, d: q.d + 0.006 / d, y: Math.max(0, q.y - 0.002 / h), h: q.h + 0.004 / h } : q;
-    const lit = p.glow && glow !== null;
-    // a part in a colour of its own that follows a finish (a gaming chair's red cover, a table's oak top, #1175) takes
-    // the placed item's colour for that finish; without one it keeps its own
-    const own = p.finish ? finishTargetOf(p.finish) : null;
-    const ownSide = own ? finish?.[own] : undefined;
-    const side = lit ? glow : (ownSide ?? packColor(p.color, false) ?? C.body);
-    // a worktop (a wood part with the packs' dark worktop colour on top) takes a wood finish on its top as well, not
-    // only on its front edge (#1143); without a finish it keeps its own top
-    const finishedTop = ownSide !== undefined || (p.top === WORKTOP_TOP && finish?.[`${p.color}Top` as keyof typeof BASE] !== undefined);
-    // without a top colour, the top is the role's top shade or a little lighter
-    const top = lit ? glow : ownSide !== undefined ? (finish?.[`${own}Top` as keyof typeof BASE] ?? ownSide) : ((finishedTop ? null : packColor(p.top, false)) ?? packColor(p.color, true) ?? shade(side, 1.25).getHex());
-    const y0 = base + p.y * h;
-    const y1 = base + Math.min(h, (p.y + p.h) * h);
-    const c0 = b.colors.length;
-    // "glow" lines are as bright as the wall lines, so a pack item can be drawn like the walls
-    const edges = p.edges === "glow" ? EDGE_TOP : p.edges === "faint" ? EDGE_FAINT : p.edges ? EDGE_FURN : null;
-    // a turned part draws through a builder whose coordinates turn around the part's centre
-    const bb = p.rot ? b.rotated(p.x * w, p.z * d, p.rot) : b;
-    if (p.shape === "cyl" && (p.axis === "x" || p.axis === "z")) {
-      bb.lyingCyl(p.axis, p.x * w, p.z * d, y0, y1, p.axis === "x" ? p.w * w : p.d * d, p.axis === "x" ? p.d * d : p.w * w, side, top, 14, edges);
-    } else if (p.shape === "cyl") bb.cyl(p.x * w, p.z * d, (Math.min(p.w * w, p.d * d)) / 2, y0, y1, side, top, 14, edges);
-    else if (p.shape === "loft") {
-      const tx = p.tx ?? p.x;
-      const tz = p.tz ?? p.z;
-      const tw = p.tw ?? p.w;
-      const td = p.td ?? p.d;
-      bb.loft([(p.x - p.w / 2) * w, (p.x + p.w / 2) * w, (p.z - p.d / 2) * d, (p.z + p.d / 2) * d], [(tx - tw / 2) * w, (tx + tw / 2) * w, (tz - td / 2) * d, (tz + td / 2) * d], y0, y1, side, top, edges);
-    } else bb.box((p.x - p.w / 2) * w, (p.x + p.w / 2) * w, y0, y1, (p.z - p.d / 2) * d, (p.z + p.d / 2) * d, side, top, edges);
-    // a part in a colour of its own keeps it in the light looks down to the ground, like a waste bin (#609): the
-    // shading towards the floor would push its lower half under the looks' signal-colour threshold (palette roles
-    // follow the look and stay as they are)
-    if (lightLook && !lit && !onlyGlow && ownSide === undefined && (p.color?.startsWith("#") || (p.top?.startsWith("#") && !finishedTop))) keepBright(b.colors, c0);
+    packModelPart(b, q, w, d, h, base, glow, onlyGlow);
   }
 }
 

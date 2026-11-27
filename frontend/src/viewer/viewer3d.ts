@@ -498,6 +498,7 @@ interface FloorView {
   frameTris: { id: string; start: number; end: number }[];
   glassTris: { id: string; start: number; end: number }[];
   blindTris: { id: string; start: number; end: number }[];
+  furnMesh?: Mesh;
   wallMesh: Mesh;
   screenMesh: Mesh;
   screenSig: string;
@@ -3382,6 +3383,18 @@ export class FloorplanViewer {
       // glass walls are drawn after everything opaque in the room, so doors and furniture show through
       const glassWalls = new Mesh(geo.walls, materials.glassWall);
       const wallMesh = new Mesh(geo.walls, materials.wall);
+      let furnMesh: Mesh | undefined = undefined;
+      if (geo.furniture && geo.furniture.attributes.position && geo.furniture.attributes.position.count > 0) {
+        if (this.presentationTier && geo.furnitureMaterials && geo.furnitureMaterials.length > 1) {
+          if (!this.presRegistry) this.presRegistry = new PresentationMaterialRegistry();
+          const { materials: presMats } = this.presRegistry.resolveBatchedMaterials(geo.furnitureMaterials, materials.wall);
+          furnMesh = new Mesh(geo.furniture, presMats);
+        } else {
+          furnMesh = new Mesh(geo.furniture, materials.wall);
+        }
+        furnMesh.frustumCulled = false;
+        group.add(furnMesh);
+      }
       glassWalls.renderOrder = 6;
       // pool water after the basin, see-through
       const waterMesh = new Mesh(geo.water, materials.water);
@@ -3501,6 +3514,7 @@ export class FloorplanViewer {
         gateTris: [],
         glassTris: [],
         blindTris: [],
+        furnMesh,
         wallMesh,
         screenMesh,
         screenSig: "",
@@ -4983,6 +4997,14 @@ export class FloorplanViewer {
       mesh.geometry = geo;
       mesh.visible = geo.getAttribute("position").count > 0;
     }
+    if (this.presentationTier && parts.frameMaterials && parts.frameMaterials.length > 1) {
+      if (!this.presRegistry) this.presRegistry = new PresentationMaterialRegistry();
+      const defaultMat = Array.isArray(fv.framesMesh.material) ? (fv.framesMesh.material[0] as Material) : fv.framesMesh.material;
+      const { materials: presMats } = this.presRegistry.resolveBatchedMaterials(parts.frameMaterials, defaultMat);
+      fv.framesMesh.material = presMats;
+    } else if (!this.presentationTier && Array.isArray(fv.framesMesh.material)) {
+      fv.framesMesh.material = fv.framesMesh.material[0];
+    }
   }
 
   /** Floors that can be tapped and are framed by the camera: the whole house or the selected floor. */
@@ -5114,7 +5136,7 @@ export class FloorplanViewer {
   private pick(x: number, y: number, devices = true): { entity: string } | { floorId: string; roomId: string | null } | null {
     const ray = this.rayAt(x, y);
     const floors = this.activeFloors();
-    const meshes = floors.flatMap((f) => [f.lampMesh, f.coneMesh, f.framesMesh, f.glassMesh, f.blindsMesh, f.fridgeMesh, f.wallMesh, f.floorMesh].filter((m) => m.visible));
+    const meshes = floors.flatMap((f) => [f.lampMesh, f.coneMesh, f.framesMesh, f.glassMesh, f.blindsMesh, f.fridgeMesh, f.wallMesh, f.floorMesh, ...(f.furnMesh ? [f.furnMesh] : [])].filter((m) => m.visible));
     const inRange = (list: { id: string; start: number; end: number }[], tri: number) => list.find((r) => tri >= r.start && tri < r.end)?.id;
     for (const hit of ray.intersectObjects(meshes, false)) {
       if (hit.faceIndex == null) continue;
@@ -5137,6 +5159,10 @@ export class FloorplanViewer {
         // the whole window counts, glass included: a small blind is a poor target
         const id = inRange(hit.object === fv.framesMesh ? fv.frameTris : hit.object === fv.glassMesh ? fv.glassTris : fv.blindTris, tri);
         const entity = id ? this.pickOpenings.get(id) : undefined;
+        if (entity && devices) return { entity };
+      } else if (hit.object === fv.furnMesh) {
+        const id = inRange(fv.geo.furnitureTris, tri);
+        const entity = id ? this.pickFurniture.get(id) : undefined;
         if (entity && devices) return { entity };
       } else if (hit.object === fv.wallMesh) {
         const id = inRange(fv.geo.furnitureTris, tri);
@@ -5265,12 +5291,12 @@ export class FloorplanViewer {
     const floors = this.activeFloors();
     // a TV's screen and its picture, a smart fridge's doors are meshes of their own: they belong to the item too
     const extra = (f: FloorView) => [f.screenMesh, f.fridgeMesh, ...[...f.screenPics.values()].map((p) => p.mesh)];
-    const meshes = floors.flatMap((f) => [f.lampMesh, f.wallMesh, ...extra(f)].filter((m) => m.visible));
+    const meshes = floors.flatMap((f) => [f.lampMesh, f.wallMesh, ...(f.furnMesh ? [f.furnMesh] : []), ...extra(f)].filter((m) => m.visible));
     for (const hit of ray.intersectObjects(meshes, false)) {
       if (hit.faceIndex == null) continue;
       const fv = floors.find((f) => f.group === hit.object.parent || extra(f).includes(hit.object as Mesh))!;
       if (!fv) continue;
-      if (hit.object !== fv.lampMesh && hit.object !== fv.wallMesh) {
+      if (hit.object !== fv.lampMesh && hit.object !== fv.wallMesh && hit.object !== fv.furnMesh) {
         const id = this.furnitureNear(fv, hit.point.x, hit.point.z);
         if (id) return { fv, id, y: hit.point.y };
         continue;

@@ -9,7 +9,7 @@ import type { OpeningInfo } from "./build.ts";
 import type { Opening } from "../model.ts";
 import { ALWAYS, GeoBuffer, shade } from "./geo.ts";
 import { palette } from "./palette.ts";
-import { packItem, type PackItem } from "../packs.ts";
+import { packItem, type PackItem, type PackPart } from "../packs.ts";
 import { fitParts } from "../pack-scale.ts";
 
 /** Colours of the parts: neon, or natural materials while a homely style is on. */
@@ -229,6 +229,8 @@ export interface OpeningParts {
   frameTris: { id: string; start: number; end: number }[];
   glassTris: { id: string; start: number; end: number }[];
   blindTris: { id: string; start: number; end: number }[];
+  /** Material IDs used in frames geometry groups for multi-material PBR batching. */
+  frameMaterials?: string[];
 }
 
 /**
@@ -243,6 +245,13 @@ function boardsOf(info: OpeningInfo, infos: readonly OpeningInfo[], frames: GeoB
   if (boards.outside) splitBox(frames, tf, -0.03, W + 0.03, -info.faceOut - 0.06, mid - fd, S - 0.04, S - 0.02, new Color(OP.SILL), top, cut, bucket);
 }
 
+function getDoorPartMaterial(p: PackPart): string {
+  if (p.material) return p.material;
+  if (p.color === "#c8a038" || p.top === "#c8a038") return "brass_brushed";
+  if (p.finish === "wood" || p.color?.startsWith("#28") || p.color?.startsWith("#23") || p.color?.startsWith("#20")) return "oak_smoked";
+  return "default";
+}
+
 /** Render a packaged architectural door assembly into the opening void. */
 function buildPackDoorAssembly(
   frames: GeoBuffer,
@@ -250,7 +259,9 @@ function buildPackDoorAssembly(
   item: PackItem,
   tf: Tf,
   cut: number,
-  bucket: number
+  bucket: number,
+  materialGroups?: { material: string; start: number; count: number }[],
+  usedMaterials?: Set<string>
 ): void {
   const W = info.width;
   const S = info.sill;
@@ -258,9 +269,28 @@ function buildPackDoorAssembly(
   const H = T - S;
   const D = item.size[1];
   const mid = (info.faceRoom - info.faceOut) / 2;
-  const parts = fitParts(item, W, D, H);
+  const rawParts = fitParts(item, W, D, H);
+  const parts = [...rawParts].sort((a, b) => getDoorPartMaterial(a).localeCompare(getDoorPartMaterial(b)));
 
-  for (const p of parts) {
+  let currentMat = "";
+  let groupStartTri = frames.count;
+
+  for (let i = 0; i <= parts.length; i++) {
+    const p = parts[i];
+    const mat = p ? getDoorPartMaterial(p) : "";
+    if (mat !== currentMat) {
+      if (currentMat && materialGroups) {
+        const triCount = frames.count - groupStartTri;
+        if (triCount > 0) {
+          materialGroups.push({ material: currentMat, start: groupStartTri * 3, count: triCount * 3 });
+          usedMaterials?.add(currentMat);
+        }
+      }
+      currentMat = mat;
+      groupStartTri = frames.count;
+    }
+    if (!p) break;
+
     const x0 = (p.x - p.w / 2 + 0.5) * W;
     const x1 = (p.x + p.w / 2 + 0.5) * W;
     const n0 = mid + (p.z - p.d / 2) * D;
@@ -293,9 +323,9 @@ function buildPackDoorAssembly(
       const rn = (p.d * D) / 2;
       const r = Math.min(rx, rn);
       const N = 10;
-      for (let i = 0; i < N; i++) {
-        const th0 = (i * 2 * Math.PI) / N;
-        const th1 = ((i + 1) * 2 * Math.PI) / N;
+      for (let j = 0; j < N; j++) {
+        const th0 = (j * 2 * Math.PI) / N;
+        const th1 = ((j + 1) * 2 * Math.PI) / N;
         const ca0 = xc + r * Math.cos(th0), sa0 = nc + r * Math.sin(th0);
         const ca1 = xc + r * Math.cos(th1), sa1 = nc + r * Math.sin(th1);
         const v = (x: number, n: number, y: number) => tf(x, n, y);
@@ -312,7 +342,7 @@ function buildPackDoorAssembly(
 }
 
 export function buildOpeningParts(infos: readonly OpeningInfo[], states: ReadonlyMap<string, OpeningState>, cut: number): OpeningParts {
-  const frames = new GeoBuffer();
+  const frames = new GeoBuffer(true);
   const glass = new GeoBuffer();
   const blinds = new GeoBuffer(true);
   const frameC = new Color(OP.FRAME);
@@ -320,6 +350,9 @@ export function buildOpeningParts(infos: readonly OpeningInfo[], states: Readonl
   const frameTris: OpeningParts["frameTris"] = [];
   const glassTris: OpeningParts["glassTris"] = [];
   const blindTris: OpeningParts["blindTris"] = [];
+  const materialGroups: { material: string; start: number; count: number }[] = [];
+  const usedMaterials = new Set<string>(["default"]);
+
   for (const info of infos) {
     const fStart = frames.count;
     const gStart = glass.count;
@@ -333,11 +366,11 @@ export function buildOpeningParts(infos: readonly OpeningInfo[], states: Readonl
     // highlighted while open, or while closed when the opening asks for it (and a sensor knows)
     const markClosed = info.opening.mark === "closed";
 
-    // Pack-aware architectural door assembly integration (Phase 2.2)
+    // Pack-aware architectural door assembly integration (Phase 2.2 / Phase 2.3)
     const packRef = info.opening.pack ?? info.opening.pack_asset;
     const packModelItem = packRef ? packItem(packRef) : undefined;
     if (packModelItem && info.opening.type === "door") {
-      buildPackDoorAssembly(frames, info, packModelItem, tf, cut, bucket);
+      buildPackDoorAssembly(frames, info, packModelItem, tf, cut, bucket, materialGroups, usedMaterials);
       frameTris.push({ id: info.opening.id, start: fStart, end: frames.count });
       continue;
     }
@@ -620,5 +653,13 @@ export function buildOpeningParts(infos: readonly OpeningInfo[], states: Readonl
     glassTris.push({ id: info.opening.id, start: gStart, end: glass.count });
     blindTris.push({ id: info.opening.id, start: bStart, end: blinds.count });
   }
-  return { frames: frames.geometry(), glass: glass.geometry(), blinds: blinds.geometry(), frameTris, glassTris, blindTris };
+  const frameMaterials = ["default", ...Array.from(usedMaterials).filter((m) => m !== "default")];
+  const framesGeo = frames.geometry();
+  if (materialGroups.length > 0) {
+    for (const g of materialGroups) {
+      const idx = frameMaterials.indexOf(g.material);
+      framesGeo.addGroup(g.start, g.count, idx >= 0 ? idx : 0);
+    }
+  }
+  return { frames: framesGeo, glass: glass.geometry(), blinds: blinds.geometry(), frameTris, glassTris, blindTris, frameMaterials };
 }

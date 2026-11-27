@@ -55,6 +55,36 @@ export class PresentationMaterialRegistry {
     return { materials, indexMap };
   }
 
+  /**
+   * Given a list of material IDs used across batched assets, returns the array
+   * of materials and a mapping from material ID to material array index.
+   * Index 0 is always reserved for the fallback/default material.
+   */
+  resolveBatchedMaterials(
+    usedMaterialIds: (string | undefined)[],
+    fallbackMaterial?: Material
+  ): {
+    materials: Material[];
+    indexMap: Map<string, number>;
+  } {
+    const defaultMat = fallbackMaterial ?? this.getMaterial("default_slab");
+    const materials: Material[] = [defaultMat];
+    const indexMap = new Map<string, number>();
+    indexMap.set("default", 0);
+
+    for (const rawId of usedMaterialIds) {
+      if (!rawId) continue;
+      if (!indexMap.has(rawId)) {
+        const mat = this.getMaterial(rawId);
+        const idx = materials.length;
+        materials.push(mat);
+        indexMap.set(rawId, idx);
+      }
+    }
+
+    return { materials, indexMap };
+  }
+
   private createMaterial(id: string): Material {
     switch (id) {
       case "marble_calacatta": {

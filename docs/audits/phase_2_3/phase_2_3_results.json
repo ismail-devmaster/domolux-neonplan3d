@@ -1,0 +1,95 @@
+{
+  "phase": "2.3",
+  "title": "Batched PBR Material Rendering System",
+  "status": "ACCEPTED",
+  "timestamp": "2026-11-27T21:26:36Z",
+  "branch": "feature/domolux-phase-2-3-batched-pbr-rendering",
+  "base_commit": "34e1554bca8a5229fe68f583a2b3d333b5ff443e",
+  "environment": {
+    "os": "Linux 6.8.0-49-generic x86_64",
+    "cpu": "Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz",
+    "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+    "driver": "Mesa 24.0.9-0ubuntu0.3",
+    "browser": "Google Chrome 131.0.6778.85",
+    "display": ":0"
+  },
+  "bundle_accounting": {
+    "file": "custom_components/neonplan3d/frontend/neonplan3d-3d.js",
+    "size_bytes": 985690,
+    "budget_ceiling_bytes": 988160,
+    "headroom_bytes": 2470,
+    "compliant": true,
+    "sha256": "375d69784f1798319aa5efc276329e46a784ea5dca8cb2a6bf1b09b9f365d63f"
+  },
+  "scenes": {
+    "desk_pbr": {
+      "asset": "fur_exec_partner_desk",
+      "tier": "presentation",
+      "draw_calls": 12,
+      "triangles": 1382,
+      "active_textures": 11,
+      "furn_mesh_groups": 1,
+      "furn_mesh_materials": 1,
+      "screenshot": "candidate_desk_pbr_viewer.png",
+      "screenshot_sha256": "86cfc3ceb13c5b3775da7717d9934d6d63e5e361f54501fbee70baa74952a7b8"
+    },
+    "concealed_door_pbr": {
+      "asset": "door_flush_concealed",
+      "tier": "presentation",
+      "draw_calls": 13,
+      "triangles": 1580,
+      "active_textures": 11,
+      "frames_mesh_groups": 0,
+      "frames_mesh_materials": 1,
+      "screenshot": "candidate_concealed_door_pbr_viewer.png",
+      "screenshot_sha256": "3b95145b127dfbc062c9e8dd1b75cbe47539399ecd94dd72358074836a03b918"
+    },
+    "pivot_door_pbr": {
+      "asset": "door_grand_pivot",
+      "tier": "presentation",
+      "draw_calls": 13,
+      "triangles": 1580,
+      "active_textures": 11,
+      "frames_mesh_groups": 0,
+      "frames_mesh_materials": 1,
+      "screenshot": "candidate_pivot_door_pbr_viewer.png",
+      "screenshot_sha256": "c9c6982c382b789f3606cbb5e5bc1cde9ab9b2d14f512ae33895847cd534d700"
+    },
+    "combined_showcase_batched": {
+      "assets": ["fur_exec_partner_desk", "door_flush_concealed", "door_grand_pivot"],
+      "tier": "presentation",
+      "draw_calls": 14,
+      "draw_call_ceiling": 16,
+      "triangles": 1798,
+      "active_textures": 11,
+      "furn_mesh_groups": 1,
+      "frames_mesh_groups": 0,
+      "screenshot": "candidate_showcase_batched_pbr.png",
+      "screenshot_sha256": "ba666e182aab132a044f7d9b2e493065498802c25b847fdc1ade100f9c8eebff"
+    },
+    "negative_control": {
+      "tier": "performance",
+      "draw_calls": 20,
+      "triangles": 1612,
+      "active_textures": 11,
+      "is_basic_material": true,
+      "screenshot": "negative_control_performance_tier.png",
+      "screenshot_sha256": "2c209c462b4d0d4a99940f880c43825800d4938f7944fd5a87e9354d1cb0898a"
+    }
+  },
+  "performance_benchmark": {
+    "sample_count": 100,
+    "calculated_fps": 59.4,
+    "avg_frame_time_ms": 16.84,
+    "min_frame_time_ms": 0.30,
+    "max_frame_time_ms": 41.00,
+    "target_frame_budget_ms": 16.67,
+    "compliant": true
+  },
+  "test_results": {
+    "frontend_unit_tests": { "total": 748, "passed": 748, "failed": 0 },
+    "root_tests": { "total": 20, "passed": 20, "failed": 0 },
+    "typescript_errors": 0,
+    "javascript_runtime_errors": 0
+  }
+}

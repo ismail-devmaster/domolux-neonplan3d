@@ -39,9 +39,26 @@ export class GeoBuffer {
     this.p.push(...a, ...b, ...c);
     this.c.push(ca.r, ca.g, ca.b, cb.r, cb.g, cb.b, cc.r, cc.g, cc.b);
     this.f.push(fold, fold, fold);
-    // without explicit uvs, point into an empty spot of the texture
-    // no `a?.b(...x)`: old Fire-tablet WebViews (before Chrome 91) fail on it (see build.mjs)
-    if (this.uv) this.uv.push(...(uv ?? [0.5, 0.5, 0.5, 0.5, 0.5, 0.5]));
+    if (this.uv) {
+      if (uv) {
+        this.uv.push(...uv);
+      } else {
+        // Tri-planar automatic projection from 3D vertex coordinates
+        const abx = b[0] - a[0], aby = b[1] - a[1], abz = b[2] - a[2];
+        const acx = c[0] - a[0], acy = c[1] - a[1], acz = c[2] - a[2];
+        const nx = aby * acz - abz * acy;
+        const ny = abz * acx - abx * acz;
+        const nz = abx * acy - aby * acx;
+        const anx = Math.abs(nx), any = Math.abs(ny), anz = Math.abs(nz);
+        if (any >= anx && any >= anz) {
+          this.uv.push(a[0], a[2], b[0], b[2], c[0], c[2]);
+        } else if (anx >= anz) {
+          this.uv.push(a[2], a[1], b[2], b[1], c[2], c[1]);
+        } else {
+          this.uv.push(a[0], a[1], b[0], b[1], c[0], c[1]);
+        }
+      }
+    }
     if (this.tile) this.tile.push(...tile, ...tile, ...tile);
   }
 
@@ -54,7 +71,10 @@ export class GeoBuffer {
     g.setAttribute("position", new Float32BufferAttribute(this.p, 3));
     g.setAttribute("color", new Float32BufferAttribute(this.c, 3));
     g.setAttribute("fold", new Float32BufferAttribute(this.f, 1));
-    if (this.uv) g.setAttribute("uv", new Float32BufferAttribute(this.uv, 2));
+    if (this.uv) {
+      g.setAttribute("uv", new Float32BufferAttribute(this.uv, 2));
+      g.computeVertexNormals();
+    }
     if (this.tile) g.setAttribute("tile", new Float32BufferAttribute(this.tile, 2));
     g.computeBoundingSphere();
     return g;

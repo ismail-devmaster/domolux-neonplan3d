@@ -16,7 +16,7 @@ import { furnitureFootprint, GANG_TYPES, groundLevel, isLamp, pointInPolygon, po
 import { freeWallRoomLeft, generateWalls, locateOpening, openingHost, placeWallPlate, slopeTop, wallContinuation, type Wall } from "../geometry/walls.ts";
 import { clipConvex, isConvex } from "../geometry/area.ts";
 import { holeInRoom, insetHole, mergeHoles } from "../geometry/holes.ts";
-import { pushFurniture } from "./furniture.ts";
+import { pushFurniture, pushBatchedPackFurniture } from "./furniture.ts";
 import { mountBase, packItem, type PackItem } from "../packs.ts";
 import { fitParts } from "../pack-scale.ts";
 import { pushOutdoor } from "./outdoor.ts";
@@ -105,6 +105,10 @@ export interface FloorGeometry {
   furnitureTris: { id: string; start: number; end: number }[];
   /** Under roof slopes: the roof's underside above a plan point, in floor coordinates (null = no roof there). */
   roofUnder?: (x: number, z: number) => number | null;
+  /** Batched furniture geometry with UVs and Normals for PBR materials. */
+  furniture?: BufferGeometry;
+  /** Material IDs used in furniture geometry groups. */
+  furnitureMaterials?: string[];
 }
 
 export const SLAB = 0.2;
@@ -718,9 +722,13 @@ export function buildFloorGeometry(
 
   // lamps are drawn live by the viewer (they glow with their light)
   const furnitureTris: FloorGeometry["furnitureTris"] = [];
+  const furnBuf = new GeoBuffer(true);
+  const furnMaterialGroups: { material: string; start: number; count: number }[] = [];
+  const usedFurnMaterials = new Set<string>(["default"]);
+
   for (const item of floor.furniture) {
     if (isLamp(item.type)) continue;
-    const start = wallBuf.count;
+    const start = furnBuf.count;
     const l0 = lines.p.length / 6;
     let f = item;
     let base = mountBase(floor, f);
@@ -730,13 +738,34 @@ export function buildFloorGeometry(
       f = { ...f, x: at.x, z: at.z };
       base = at.y;
     }
-    pushFurniture(wallBuf, lines, shadow, f, base);
+
+    const pItem = packItem(f.type);
+    if (pItem) {
+      pushBatchedPackFurniture(furnBuf, lines, shadow, f, pItem, base, furnMaterialGroups, usedFurnMaterials);
+    } else {
+      const gStart = furnBuf.count;
+      pushFurniture(furnBuf, lines, shadow, f, base);
+      const gCount = furnBuf.count - gStart;
+      if (gCount > 0) {
+        furnMaterialGroups.push({ material: "default", start: gStart * 3, count: gCount * 3 });
+      }
+    }
+
     // a wardrobe or a stair reaching above the cut height is cut with the walls, so it hides nothing behind it
     if (base + f.h > cut + 0.05) {
-      cutAbove(wallBuf, start, cut, FURN_OFFSET);
+      cutAbove(furnBuf, start, cut, FURN_OFFSET);
       cutLinesAbove(lines, l0, cut, FURN_OFFSET);
     }
-    furnitureTris.push({ id: f.id, start, end: wallBuf.count });
+    furnitureTris.push({ id: f.id, start, end: furnBuf.count });
+  }
+
+  const furnitureMaterials = ["default", ...Array.from(usedFurnMaterials).filter((m) => m !== "default")];
+  const furnGeo = furnBuf.geometry();
+  if (furnMaterialGroups.length > 0) {
+    for (const g of furnMaterialGroups) {
+      const idx = furnitureMaterials.indexOf(g.material);
+      furnGeo.addGroup(g.start, g.count, idx >= 0 ? idx : 0);
+    }
   }
 
   return {
@@ -754,6 +783,8 @@ export function buildFloorGeometry(
     wallBuckets: walls.map((w) => wallBucket.get(w)!),
     furnitureTris,
     roofUnder,
+    furniture: furnGeo,
+    furnitureMaterials,
   };
 }
 
