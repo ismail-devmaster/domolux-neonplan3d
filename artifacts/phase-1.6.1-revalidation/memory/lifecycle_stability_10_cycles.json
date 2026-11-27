@@ -1,0 +1,246 @@
+{
+  "title": "NEONPLAN 3D — PHASE 1.6.1 LIFECYCLE & STABILITY AUDIT (10 CYCLES)",
+  "timestamp": "2026-11-27T17:53:33.771Z",
+  "hardware": "Intel Skylake GT2 — Intel HD Graphics 520 (Physical GPU)",
+  "totalCycles": 10,
+  "contextLostAnyCycle": false,
+  "maxTexturesPresentation": 17,
+  "minTexturesPresentation": 17,
+  "maxTexturesPerformance": 17,
+  "minTexturesPerformance": 17,
+  "startHeapMb": 29.49,
+  "endHeapMb": 41.52,
+  "stabilityVerdict": "PASSED — Zero context loss, stable texture and geometry counts across 10 complete cycles.",
+  "cycles": [
+    {
+      "cycle": 1,
+      "presState": {
+        "cycle": 1,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 29.49
+      },
+      "perfState": {
+        "cycle": 1,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 34.79
+      }
+    },
+    {
+      "cycle": 2,
+      "presState": {
+        "cycle": 2,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 41.24
+      },
+      "perfState": {
+        "cycle": 2,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 48.06
+      }
+    },
+    {
+      "cycle": 3,
+      "presState": {
+        "cycle": 3,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 27.37
+      },
+      "perfState": {
+        "cycle": 3,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 22.81
+      }
+    },
+    {
+      "cycle": 4,
+      "presState": {
+        "cycle": 4,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 15,
+        "drawCalls": 26,
+        "triangles": 2314,
+        "jsHeapUsedMb": 30.05
+      },
+      "perfState": {
+        "cycle": 4,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 37.27
+      }
+    },
+    {
+      "cycle": 5,
+      "presState": {
+        "cycle": 5,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 44.14
+      },
+      "perfState": {
+        "cycle": 5,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 19.16
+      }
+    },
+    {
+      "cycle": 6,
+      "presState": {
+        "cycle": 6,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 23
+      },
+      "perfState": {
+        "cycle": 6,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 29.08
+      }
+    },
+    {
+      "cycle": 7,
+      "presState": {
+        "cycle": 7,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 34.79
+      },
+      "perfState": {
+        "cycle": 7,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 40.89
+      }
+    },
+    {
+      "cycle": 8,
+      "presState": {
+        "cycle": 8,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 46.58
+      },
+      "perfState": {
+        "cycle": 8,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 21.65
+      }
+    },
+    {
+      "cycle": 9,
+      "presState": {
+        "cycle": 9,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 23.95
+      },
+      "perfState": {
+        "cycle": 9,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 29.98
+      }
+    },
+    {
+      "cycle": 10,
+      "presState": {
+        "cycle": 10,
+        "tier": "Presentation",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 19,
+        "triangles": 1514,
+        "jsHeapUsedMb": 35.52
+      },
+      "perfState": {
+        "cycle": 10,
+        "tier": "Performance",
+        "contextLost": false,
+        "textures": 17,
+        "geometries": 11,
+        "drawCalls": 17,
+        "triangles": 1534,
+        "jsHeapUsedMb": 41.52
+      }
+    }
+  ]
+}

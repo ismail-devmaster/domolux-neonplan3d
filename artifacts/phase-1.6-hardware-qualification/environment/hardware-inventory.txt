@@ -1,0 +1,42 @@
+=== NEONPLAN 3D — PHASE 1.6 HARDWARE INVENTORY ===
+Collection Timestamp: 2026-11-27T18:31:30+01:00
+
+[OPERATING ENVIRONMENT]
+OS: Linux Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
+Kernel: 6.19.14+kali-amd64
+CPU Model: Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz
+CPU Architecture: x86_64 (2 Cores, 4 Threads, Skylake architecture)
+Total System RAM: 7.6 GiB (Available: ~3.0 GiB)
+Swap: 7.8 GiB
+
+[GRAPHICS HARDWARE INVENTORY]
+PCI Device: 00:02.0 VGA compatible controller [0300]
+Device Name: Onboard IGD
+Vendor / Device ID: [8086:1916] (rev 07)
+Subsystem ID: [1028:0793] (Dell Device)
+GPU Hardware Model: Intel Corporation Skylake-U GT2 [HD Graphics 520]
+Architecture Classification: Physical Integrated GPU (Category B)
+Kernel Driver in Use: i915
+Kernel Modules: i915
+Direct Rendering Devices:
+  - /dev/dri/card0 (crw-rw----+ root:video 226, 0 - accessible/writable)
+  - /dev/dri/renderD128 (crw-rw----+ root:render 226, 128 - accessible/writable)
+
+[GRAPHICS RUNTIME & DISPLAY SERVER]
+Display Server: X.Org X11 Server (DISPLAY=:0)
+Desktop Session: XFCE (lightdm-xsession)
+User Session: ismabeast (uid=1000, gid=1000, groups: video, plugdev, users...)
+Hardware Access: SI:localuser:ismabeast authorized on DISPLAY=:0
+
+[BROWSER EXECUTABLE]
+Browser: Google Chrome 149.0.7827.200
+Ozone Platform: x11
+GPU Process: Out-of-process GPU rasterization and compositing
+ANGLE Backend: (gl=egl-angle, angle=opengl)
+Graphics API: OpenGL 4.6 (Core Profile) Mesa 26.1.6-1
+Mesa Driver Version: 26.1.6
+
+[HARDWARE ACCELERATION STATUS]
+Physical GPU Verification: VERIFIED (Intel HD Graphics 520 Skylake GT2)
+Software Rendering Rejection: CONFIRMED (SwiftShader/LLVMpipe/Lavapipe NOT ACTIVE)
+Hardware Qualification Gate: PASSED (Proceeding with real physical GPU benchmarks)

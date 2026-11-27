@@ -1,0 +1,144 @@
+{
+  "auditMetadata": {
+    "auditVersion": "2.1.1",
+    "project": "DOMOLUX Foundation Pilot Pack",
+    "platform": "NeonPlan 3D",
+    "date": "2026-11-27T20:38:00Z",
+    "overallDecision": "CONDITIONALLY_ACCEPTED",
+    "auditStatus": "COMPLETE"
+  },
+  "gateResults": {
+    "gate1_source_asset_identity": {
+      "status": "CONDITIONAL_PASS",
+      "confidence": "HIGH",
+      "summary": "Asset dimensions and part counts match specifications. Invalid finish role 'metal' detected."
+    },
+    "gate2_architectural_opening_integration": {
+      "status": "FAIL",
+      "classification": "VALID_ASSEMBLY_BUT_NOT_OPENING_INTEGRATED",
+      "confidence": "HIGH",
+      "summary": "Doors are authored as furniture; they do not cut wall geometry or bind to floor.openings."
+    },
+    "gate3_pbr_materials_renderer": {
+      "status": "CONDITIONAL_PASS",
+      "confidence": "HIGH",
+      "summary": "Textures exist and are valid. PresentationMaterialRegistry applies only to floor geometry, not furniture."
+    },
+    "gate4_package_cryptography_security": {
+      "status": "PASS",
+      "confidence": "HIGH",
+      "summary": "Ed25519 signature verified with key d08c59237e4f. Tamper resistance mathematically verified."
+    },
+    "gate5_gpu_performance_benchmarking": {
+      "status": "PASS",
+      "confidence": "HIGH",
+      "summary": "14 draw calls constant across all 8 runs. Stable 60 FPS on physical Intel HD 520 GPU."
+    },
+    "gate6_visual_evidence_authenticity": {
+      "status": "PASS",
+      "confidence": "HIGH",
+      "summary": "All 9 screenshots verified as authentic headed Chrome renders at 1280x800."
+    },
+    "gate7_repository_integrity_budgets": {
+      "status": "CONDITIONAL_PASS",
+      "confidence": "HIGH",
+      "summary": "Baselines intact. 748/748 tests pass. Bundle neonplan3d-3d.js headroom is critically low at 0.76%."
+    }
+  },
+  "findings": [
+    {
+      "id": "FINDING-2.1.1-01",
+      "severity": "HIGH",
+      "gate": 2,
+      "title": "Doors are Furniture Objects, Not Architectural Openings",
+      "component": "door_grand_pivot, door_flush_concealed",
+      "impact": "Cannot be used as wall-cutting architectural doors; collides with solid walls.",
+      "recommendation": "Classify as decorative assemblies or enhance core engine opening schema."
+    },
+    {
+      "id": "FINDING-2.1.1-02",
+      "severity": "HIGH",
+      "gate": 1,
+      "title": "Invalid Semantic Finish Role 'metal'",
+      "component": "fur_exec_partner_desk, door_grand_pivot, door_flush_concealed",
+      "impact": "Ignored by 3D viewer; triggers PackError in strict Home Assistant backend validation.",
+      "recommendation": "Update source JSONs to valid finish role or extend schema in packs.py and finishes.ts."
+    },
+    {
+      "id": "FINDING-2.1.1-03",
+      "severity": "MEDIUM",
+      "gate": 3,
+      "title": "Furniture Does Not Sample PBR Normal/Roughness Maps",
+      "component": "PresentationMaterialRegistry, viewer3d.ts",
+      "impact": "PBR maps apply only to room floor meshes; furniture is vertex-colored in wallBuf.",
+      "recommendation": "Clarify documentation that pilot furniture relies on CSG bevels and vertex shading."
+    },
+    {
+      "id": "FINDING-2.1.1-04",
+      "severity": "MEDIUM",
+      "gate": 7,
+      "title": "Dangerously Low Bundle Budget Headroom",
+      "component": "neonplan3d-3d.js (980,678 bytes)",
+      "impact": "Only 7,482 bytes (0.76%) headroom remains before breaching 965 KiB ceiling.",
+      "recommendation": "Decouple presentation material declarations or raise budget threshold."
+    },
+    {
+      "id": "FINDING-2.1.1-05",
+      "severity": "LOW",
+      "gate": 6,
+      "title": "Screenshot Viewport Resolution Discrepancy",
+      "component": "artifacts/phase-2.1-pilot/",
+      "impact": "Actual resolution is 1280x800 vs reported 1280x720.",
+      "recommendation": "Correct resolution citation in Deliverable D."
+    },
+    {
+      "id": "FINDING-2.1.1-06",
+      "severity": "LOW",
+      "gate": 1,
+      "title": "Pre-existing Door Precedents in villa_200",
+      "component": "domolux/dist/villa_200/",
+      "impact": "Redundant asset concepts exist under different IDs in unindexed collection.",
+      "recommendation": "Reconcile catalog naming before full production roll-out."
+    }
+  ],
+  "packageIntegrity": {
+    "packagePath": "domolux/dist/domolux_foundation_pilot.fp3dpack",
+    "packageSha256": "310be68075d76734aa8c06098d68a008d972b407750e0201cfb40ddd616cc3e2",
+    "packageSizeBytes": 19423,
+    "budgetSizeBytes": 1000000,
+    "budgetUtilizationPct": 1.94,
+    "keyId": "d08c59237e4f",
+    "signatureValid": true,
+    "tamperResistant": true,
+    "portabilityClassification": "APPLICATION_DEPENDENT"
+  },
+  "performanceConclusions": {
+    "drawCallsConstant": 14,
+    "drawCallDelta": 0,
+    "fpsSteadyState": 60.0,
+    "p95LatencyMsSteadyState": 21.7,
+    "maxSceneTriangles": 2110,
+    "estimatedVramMb": 31.98,
+    "performanceTierVerdict": "MEETS_TARGET",
+    "presentationTierVerdict": "MEETS_TARGET"
+  },
+  "protectedProjectStatus": {
+    "main_revision_2620": "UNTOUCHED",
+    "p26e3877b1c_revision_6": "UNTOUCHED",
+    "productionMcpWrites": "NONE",
+    "coreFilesModifiedInPhase2_1": "NONE"
+  },
+  "finalDecision": {
+    "verdict": "CONDITIONALLY_ACCEPTED",
+    "authorizedScope": [
+      "fur_exec_partner_desk approved as luxury furniture baseline",
+      "14 draw-call geometry batching approved for future assets",
+      "Ed25519 signing and verification pipeline approved"
+    ],
+    "prohibitedScope": [
+      "Do not market doors as functional architectural openings",
+      "Do not deploy package externally without resolving 'finish: metal' role",
+      "Do not add new built-in materials without resolving bundle budget"
+    ]
+  }
+}

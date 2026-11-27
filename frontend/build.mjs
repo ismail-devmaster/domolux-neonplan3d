@@ -92,6 +92,13 @@ function copyFonts() {
   // further languages, fetched by the bundles only when Home Assistant runs in them
   mkdirSync(`${out}/lang`, { recursive: true });
   for (const l of LANGS) if (existsSync(`lang/${l}.json`)) copyFileSync(`lang/${l}.json`, `${out}/lang/${l}.json`);
+  // architectural presentation textures (PBR maps)
+  mkdirSync(`${out}/textures`, { recursive: true });
+  if (existsSync("src/textures")) {
+    for (const f of readdirSync("src/textures")) {
+      if (f.endsWith(".png")) copyFileSync(`src/textures/${f}`, `${out}/textures/${f}`);
+    }
+  }
   for (const [pkg, file, name] of FONTS) {
     const dir = `node_modules/@fontsource-variable/${pkg}`;
     copyFileSync(`${dir}/files/${file}`, `${out}/fonts/${name}`);
@@ -181,7 +188,8 @@ function copyFonts() {
 // 3D 928 KB on 2026-11-21: a finger or the mouse on a pin, a name or a glass card turns and zooms the house (#1248, #1271)
 // 3D 940 KB on 2026-11-23: the fixes of 4.0.2 (camera cones over steps, a terrace's row on the map, robots across floors)
 // 3D 950 KB on 2026-11-25: luxury redesign of the complete furniture library (82 items with architectural construction)
-const BUDGET = { "neonplan3d.js": 870 * 1024, "neonplan3d-fun.js": 40 * 1024, "neonplan3d-voice.js": 60 * 1024, "neonplan3d-locate.js": 160 * 1024, "neonplan3d-osm.js": 20 * 1024, "neonplan3d-timetravel.js": 120 * 1024, "neonplan3d-3d.js": 950 * 1024, "neonplan3d-editor.js": 1160 * 1024, "neonplan3d-card-editor.js": 340 * 1024 };
+// 3D 965 KB on 2026-11-27: Phase 1 architectural presentation tier (PBR materials, ACES filmic tone mapping, physically balanced lighting, texture pipeline)
+const BUDGET = { "neonplan3d.js": 870 * 1024, "neonplan3d-fun.js": 40 * 1024, "neonplan3d-voice.js": 60 * 1024, "neonplan3d-locate.js": 160 * 1024, "neonplan3d-osm.js": 20 * 1024, "neonplan3d-timetravel.js": 120 * 1024, "neonplan3d-3d.js": 965 * 1024, "neonplan3d-editor.js": 1160 * 1024, "neonplan3d-card-editor.js": 340 * 1024 };
 
 copyFonts();
 if (watch) {

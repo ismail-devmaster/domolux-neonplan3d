@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "taxonomyVersion": "2.0.0",
+  "title": "DOMOLUX Architectural Asset Ecosystem Master Taxonomy & Performance Specification",
+  "description": "Standardized taxonomy, classification hierarchy, resource budgets, and metadata schema for NeonPlan 3D and DOMOLUX architectural assets.",
+  "lastUpdated": "2026-11-27T19:35:00Z",
+  "provenance": "Domolux Studio / NeonPlan 3D Engineering",
+  "performanceTierProfiles": {
+    "performance_tier": {
+      "targetHardware": "Wall-mounted Android/ARM tablets, low-power integrated graphics, daily Home Assistant operation",
+      "geometryConstraint": "Maximum 30 CSG parts per asset, maximum 600 triangles per asset",
+      "materialPipeline": "Built-in palette roles (body, fabric, wood, front, metal, dark, glass, etc.) and vertex colors",
+      "textureAllocation": "0 bitmap textures for furniture; procedural CanvasTextures only for floor finishes (<1.0 MB VRAM total)",
+      "drawCallContribution": "0 additional draw calls (batched into floor GeoBuffer wallBuf)",
+      "memoryBudgetPerAsset": "< 50 KB JSON payload in .fp3dpack"
+    },
+    "presentation_tier": {
+      "targetHardware": "Modern desktop GPUs, Intel Iris/Xe, physical Intel HD 520, Apple Silicon, dedicated graphics",
+      "geometryConstraint": "Maximum 60 CSG parts per asset, maximum 1500 triangles per asset (hero assets up to 2500)",
+      "materialPipeline": "Full PBR material pipeline (MeshPhysicalMaterial / MeshStandardMaterial) with ACESFilmic tone mapping",
+      "textureAllocation": "Maximum 1024x1024 diffuse, roughness, normal maps (5.33 MB VRAM per map with full mipchains)",
+      "drawCallContribution": "0 additional draw calls for batched furniture; maximum 25-30 draw calls for complete floor scene",
+      "memoryBudgetPerAsset": "< 100 KB JSON payload; shared PBR textures referenced across assets"
+    },
+    "tablet_provisional_profile": {
+      "status": "PROVISIONAL — REQUIRES PHYSICAL ARM TABLET STRESS TEST",
+      "targetHardware": "Wall-mounted ARM tablets (e.g. Fire HD 10, Lenovo Tab, Raspberry Pi 4/5 Chromium)",
+      "geometryConstraint": "< 20 parts per item, < 350 triangles per item, < 15,000 total visible floor triangles",
+      "materialPipeline": "Strict vertex colors only; tone mapping disabled; shadow map disabled or 512x512",
+      "drawCallLimit": "< 15 draw calls total",
+      "textureMemoryLimit": "< 5 MB total VRAM",
+      "javascriptHeapLimit": "< 30 MB heap usage"
+    }
+  },
+  "domains": [
+    {
+      "id": "domain_01_materials",
+      "code": "MAT",
+      "name": "Architectural Materials",
+      "description": "Reusable PBR and procedural material finishes for architectural surfaces, joinery, and furniture finishes.",
+      "implementationType": "PBR_MATERIAL",
+      "targetSurfaces": ["floors", "walls", "joinery_finishes", "furniture_surfaces"],
+      "families": [
+        {
+          "familyId": "mat_natural_stone",
+          "name": "Natural Stone",
+          "materials": ["marble_calacatta", "marble_carrara", "marble_statuario", "travertine_navona", "onyx_backlit", "limestone_moleanos", "granite_nero", "slate_black", "terrazzo_venetian"]
+        },
+        {
+          "familyId": "mat_engineered_stone",
+          "name": "Engineered Stone & Slabs",
+          "materials": ["quartz_composite_white", "porcelain_slab_grey", "sintered_stone_black", "solid_surface_acrylic"]
+        },
+        {
+          "familyId": "mat_wood_timber",
+          "name": "Wood & Architectural Timber",
+          "materials": ["walnut_american", "oak_european", "oak_smoked", "ash_natural", "wenge_dark", "teak_quarter", "timber_fluted"]
+        },
+        {
+          "familyId": "mat_architectural_metals",
+          "name": "Architectural Metals",
+          "materials": ["brass_brushed", "brass_polished", "bronze_satin", "steel_stainless_brushed", "steel_blackened", "aluminum_anodized", "copper_patina", "champagne_metal"]
+        },
+        {
+          "familyId": "mat_architectural_glass",
+          "name": "Architectural Glass",
+          "materials": ["glass_low_iron_clear", "glass_reeded", "glass_fluted", "glass_tinted_bronze", "glass_tinted_smoke", "glass_frosted_acid", "glass_reflective"]
+        },
+        {
+          "familyId": "mat_wall_floor_finishes",
+          "name": "Wall & Floor Finishes",
+          "materials": ["plaster_venetian", "microcement_warm_grey", "limestone_render", "mineral_paint_matte", "concrete_architectural", "acoustic_fabric_wall"]
+        },
+        {
+          "familyId": "mat_textiles_upholstery",
+          "name": "Textiles & Upholstery",
+          "materials": ["leather_aniline_cognac", "leather_matte_black", "boucle_wool_ivory", "velvet_deep_emerald", "linen_belgian_natural", "wool_felt_charcoal"]
+        }
+      ],
+      "technicalStandard": {
+        "maxResolution": "1024x1024",
+        "channels": "RGBA8",
+        "requiredMaps": ["diffuse", "roughness", "normal"],
+        "mipmaps": true,
+        "colorSpaces": {
+          "diffuse": "sRGB",
+          "roughness": "Linear",
+          "normal": "Linear"
+        }
+      }
+    },
+    {
+      "id": "domain_02_building_systems",
+      "code": "ARC",
+      "name": "Architectural Building Systems",
+      "description": "Reusable architectural assemblies, wall reveals, doors, windows, trims, and partitions.",
+      "implementationType": "HYBRID_PACK_AND_ENGINE",
+      "families": [
+        {
+          "familyId": "arc_doors",
+          "name": "Door Systems",
+          "categories": ["pivot_doors", "flush_concealed_doors", "sliding_pocket_doors", "glass_doors", "revolving_doors"]
+        },
+        {
+          "familyId": "arc_glazing",
+          "name": "Glazing & Window Systems",
+          "categories": ["slim_profile_windows", "spider_glass_facade", "reeded_glass_partitions", "curtain_wall_reveals"]
+        },
+        {
+          "familyId": "arc_ceilings",
+          "name": "Ceiling & Trim Systems",
+          "categories": ["linear_timber_baffles", "acoustic_ceiling_rafts", "shadow_gap_skirting", "recessed_baseboards"]
+        },
+        {
+          "familyId": "arc_exterior",
+          "name": "Facade & External Infrastructure",
+          "categories": ["architectural_louvers", "glass_balustrades", "entrance_canopies", "roof_chillers_hvac"]
+        }
+      ]
+    },
+    {
+      "id": "domain_03_furniture",
+      "code": "FUR",
+      "name": "Premium Architectural Furniture",
+      "description": "Executive office, collaboration, lounge, residential, and clinical furniture systems.",
+      "implementationType": "ASSET_PACK",
+      "families": [
+        {
+          "familyId": "fur_executive_office",
+          "name": "Executive & Legal Office",
+          "categories": ["executive_desks", "partners_desks", "credenzas", "executive_chairs", "guest_seating", "modular_bookcases"]
+        },
+        {
+          "familyId": "fur_reception_lounge",
+          "name": "Reception & Lounge",
+          "categories": ["reception_consoles", "modular_lounge_sofas", "lounge_armchairs", "monolithic_coffee_tables", "display_pedestals"]
+        },
+        {
+          "familyId": "fur_meeting_collaboration",
+          "name": "Meeting & Collaboration",
+          "categories": ["boardroom_tables", "conference_seating", "acoustic_media_units", "mobile_collaboration_screens"]
+        },
+        {
+          "familyId": "fur_design_studio",
+          "name": "Design & Review Furniture",
+          "categories": ["drafting_workstations", "model_making_benches", "material_swatch_storage", "review_tables"]
+        },
+        {
+          "familyId": "fur_clinical_professional",
+          "name": "Clinical & Medical Furniture",
+          "categories": ["doctor_consultation_desks", "mobile_clinical_carts", "sterilization_cabinets", "patient_consultation_seating"]
+        }
+      ]
+    },
+    {
+      "id": "domain_04_lighting",
+      "code": "LGT",
+      "name": "Architectural Lighting Fixtures",
+      "description": "Physical lighting fixture assemblies with integrated light entities and emissive components.",
+      "implementationType": "ASSET_PACK",
+      "mountTypes": ["ceiling", "wall", "floor", "table", "surface"],
+      "families": [
+        {
+          "familyId": "lgt_downlights",
+          "name": "Architectural Downlights",
+          "categories": ["recessed_trimless_spots", "deep_regressed_apertures", "adjustable_accent_downlights"]
+        },
+        {
+          "familyId": "lgt_linear_track",
+          "name": "Linear & Track Systems",
+          "categories": ["magnetic_track_channels", "snap_in_micro_spots", "linear_wall_washers", "cove_led_profiles"]
+        },
+        {
+          "familyId": "lgt_decorative_pendants",
+          "name": "Decorative & Sculptural Fixtures",
+          "categories": ["sculptural_brass_chandeliers", "minimalist_horizontal_pendants", "fluted_glass_pendants", "architectural_floor_lamps"]
+        },
+        {
+          "familyId": "lgt_exterior_landscape",
+          "name": "Exterior & Landscape Lighting",
+          "categories": ["pathway_bollards", "ground_recessed_grazers", "facade_accent_spots"]
+        }
+      ]
+    },
+    {
+      "id": "domain_05_smart_home",
+      "code": "TEC",
+      "name": "Smart Home & Technical Equipment",
+      "description": "Control interfaces, presence/environmental sensors, automation distribution, and IT infrastructure.",
+      "implementationType": "ASSET_PACK",
+      "families": [
+        {
+          "familyId": "tec_interfaces",
+          "name": "Control Interfaces & Displays",
+          "categories": ["wall_touchscreens", "flush_keypads_brass", "smart_thermostats", "wall_tablet_mounts"]
+        },
+        {
+          "familyId": "tec_sensors",
+          "name": "Sensing & Automation Devices",
+          "categories": ["mmwave_radar_sensors", "multisensors", "air_quality_monitors", "motorized_blind_controllers"]
+        },
+        {
+          "familyId": "tec_infrastructure",
+          "name": "Network & Telecom Infrastructure",
+          "categories": ["server_racks_42u", "wall_network_cabinets", "commercial_wifi_aps", "patch_distribution_panels"]
+        }
+      ]
+    },
+    {
+      "id": "domain_06_commercial_equipment",
+      "code": "COM",
+      "name": "Professional Commercial Equipment",
+      "description": "Specialized professional machinery and operational systems for commercial tenants.",
+      "implementationType": "ASSET_PACK",
+      "targetEnvironments": ["dental_clinic", "design_studio", "law_office", "smart_home_showroom"],
+      "families": [
+        {
+          "familyId": "com_dental_clinic",
+          "name": "Dental Clinic Systems",
+          "categories": ["dental_patient_chair_unit", "cbct_3d_xray_gantry", "autoclave_sterilizer_bench", "mobile_instrument_cart", "ergonomic_doctor_stool"]
+        },
+        {
+          "familyId": "com_design_studio",
+          "name": "Design Studio Equipment",
+          "categories": ["large_format_roll_plotter", "multi_material_3d_printer", "workshop_model_bench", "material_sample_display_board", "vr_design_review_station"]
+        },
+        {
+          "familyId": "com_law_office",
+          "name": "Law Office Equipment",
+          "categories": ["heavy_timber_legal_bookcase", "mobile_evidence_display_cart", "high_density_archive_cabinet", "legal_library_rolling_ladder"]
+        },
+        {
+          "familyId": "com_smart_home_showroom",
+          "name": "DOMOLUX Showroom Equipment",
+          "categories": ["automation_test_rack_19", "interactive_smart_panel_kiosk", "knx_zigbee_demo_table", "power_distribution_display"]
+        }
+      ]
+    },
+    {
+      "id": "domain_07_environmental_decorative",
+      "code": "ENV",
+      "name": "Environmental & Decorative Storytelling",
+      "description": "Biophilic greenery, planters, artwork, sculptures, and micro-storytelling desktop accessories.",
+      "implementationType": "ASSET_PACK",
+      "families": [
+        {
+          "familyId": "env_biophilic_greenery",
+          "name": "Indoor Greenery & Biophilic Features",
+          "categories": ["ficus_lyrata_bronze_planter", "gnarled_olive_tree_terrazzo", "biophilic_moss_wall_panels", "architectural_floor_planters"]
+        },
+        {
+          "familyId": "env_fine_art_sculpture",
+          "name": "Fine Art & Sculptural Features",
+          "categories": ["gallery_framed_canvas_art", "bronze_abstract_sculptures", "marble_pedestal_displays"]
+        },
+        {
+          "familyId": "env_micro_storytelling",
+          "name": "Micro-Storytelling Desktop Props",
+          "categories": ["precision_espresso_machine_tray", "slim_aluminum_laptop_dock", "curled_blueprint_rolls", "leather_legal_file_binders", "dental_instrument_cassette_tray"]
+        }
+      ]
+    },
+    {
+      "id": "domain_08_human_scale_assets",
+      "code": "HUM",
+      "name": "Human Scale & Proxy Figures",
+      "description": "Architectural scale reference figures for spatial proportions and occupancy context.",
+      "implementationType": "ASSET_PACK",
+      "families": [
+        {
+          "familyId": "hum_scale_proxies",
+          "name": "Architectural Scale Proxies",
+          "categories": ["scale_figure_standing_neutral", "scale_figure_seated_discussion", "scale_figure_clinical_doctor", "scale_figure_architect_designer", "scale_figure_executive_lawyer"]
+        }
+      ],
+      "technicalStandard": {
+        "format": "procedural_csg_silhouette",
+        "maxTriangles": 350,
+        "finishRole": "body",
+        "animation": "static_proxy"
+      }
+    }
+  ]
+}

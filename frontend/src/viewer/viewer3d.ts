@@ -6,7 +6,7 @@
 // animated independently.
 
 import type { HassEntity } from "../types.ts";
-import { AdditiveBlending, CustomBlending, DstColorFactor, OneMinusDstColorFactor, NormalBlending, OneFactor, OneMinusSrcAlphaFactor, RingGeometry, Fog, CircleGeometry, Box3, CanvasTexture, ClampToEdgeWrapping, Color, BackSide, DoubleSide, FrontSide, Group, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MultiplyBlending, OrthographicCamera, PerspectiveCamera, Points, PointsMaterial, PlaneGeometry, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, TextureLoader, type Texture, Float32BufferAttribute, Uint32BufferAttribute, DynamicDrawUsage, BufferGeometry as Geometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, type Material, BufferGeometry } from "three";
+import { AdditiveBlending, CustomBlending, DstColorFactor, OneMinusDstColorFactor, NormalBlending, OneFactor, OneMinusSrcAlphaFactor, RingGeometry, Fog, CircleGeometry, Box3, CanvasTexture, ClampToEdgeWrapping, Color, BackSide, DoubleSide, FrontSide, Group, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MultiplyBlending, OrthographicCamera, PerspectiveCamera, Points, PointsMaterial, PlaneGeometry, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, TextureLoader, type Texture, Float32BufferAttribute, Uint32BufferAttribute, DynamicDrawUsage, BufferGeometry as Geometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, type Material, BufferGeometry, ACESFilmicToneMapping, NoToneMapping, DirectionalLight, HemisphereLight } from "three";
 import type { Building, Floor, Furniture, Room, StartView, Vec2 } from "../model.ts";
 import { markLit, recolorLamps, SHADE_SENTINEL, shadeFactors } from "./lamp-colors.ts";
 import { centroid, GANG_TYPES, labelPoint, gateSpans, outdoorSurface, outdoorTopAt, outdoorZones, pointInPolygon, openingStyle, setTerrain, WALL_LAMP_Y, zonesOf } from "../model.ts";
@@ -24,6 +24,7 @@ import { MIN_SIZE, packGlowCentre, packGlowCentres, pushAwning, pushCameraModel,
 import { pushPipeTube, type PipeTube } from "./pipes.ts";
 import { pushGate } from "./outdoor.ts";
 import { pinKey } from "./pin-key.ts";
+import { PresentationMaterialRegistry } from "./presentation-materials.ts";
 // the walk through the house at eye height (lives with the viewer it drives)
 export { FloorMap, WalkCamera, type WalkState } from "./walk.ts";
 
@@ -67,6 +68,8 @@ export type Quality = "auto" | "low" | "high";
 export type WallMode = "auto" | "cut";
 
 export interface ViewerOptions {
+  /** Architectural presentation tier: PBR materials, ACES tone mapping, physically balanced lighting. */
+  presentationTier?: boolean;
   quality?: Quality;
   /** Zoom style (test): how far the blend from the far look to the near style has come (0–1), for the page's background. */
   onMorph?: (m: number) => void;
@@ -552,6 +555,7 @@ function measuredSlow(): boolean {
   }
 }
 
+export { FloorplanViewer as Viewer3D };
 export class FloorplanViewer {
   private readonly host: HTMLElement;
   private readonly options: ViewerOptions;
@@ -818,12 +822,18 @@ export class FloorplanViewer {
   private fitted = false;
   private fpsStart = 0;
   private gpuName: string | null | undefined;
+  private presentationTier = false;
+  private presRegistry: PresentationMaterialRegistry | null = null;
+  private presKeyLight: DirectionalLight | null = null;
+  private presHemiLight: HemisphereLight | null = null;
 
   constructor(host: HTMLElement, options: ViewerOptions = {}) {
     this.host = host;
     this.options = options;
     this.explode = options.explode ?? true;
+    this.presentationTier = options.presentationTier ?? false;
     this.renderer = this.makeRenderer(options.quality ?? "auto");
+    this.applyPresentationTier();
     this.labels = document.createElement("div");
     this.labels.className = "fp3d-labels";
     host.append(this.labels);
@@ -965,10 +975,50 @@ export class FloorplanViewer {
     }
   }
 
+  getPresentationTier(): boolean {
+    return this.presentationTier;
+  }
+
+  setPresentationTier(enabled: boolean): void {
+    if (this.presentationTier === enabled) return;
+    this.presentationTier = enabled;
+    this.applyPresentationTier();
+    this.rebuild();
+    this.invalidate();
+  }
+
+  private applyPresentationTier(): void {
+    if (this.presentationTier) {
+      this.renderer.toneMapping = ACESFilmicToneMapping;
+      this.renderer.toneMappingExposure = 1.15;
+      if (!this.presKeyLight) {
+        this.presKeyLight = new DirectionalLight(0xfff5eb, 1.3);
+        this.presKeyLight.position.set(15, 25, 12);
+        this.scene.add(this.presKeyLight);
+      }
+      if (!this.presHemiLight) {
+        this.presHemiLight = new HemisphereLight(0xfff8f0, 0x1e2433, 0.65);
+        this.scene.add(this.presHemiLight);
+      }
+      this.presKeyLight.visible = true;
+      this.presHemiLight.visible = true;
+    } else {
+      this.renderer.toneMapping = NoToneMapping;
+      this.renderer.toneMappingExposure = 1.0;
+      if (this.presKeyLight) this.presKeyLight.visible = false;
+      if (this.presHemiLight) this.presHemiLight.visible = false;
+    }
+  }
+
   setBuilding(building: Building): void {
     const first = this.building === null;
     this.lastWake = performance.now();
     this.building = building;
+    const presTier = this.options.presentationTier ?? !!building.settings.presentation_tier;
+    if (presTier !== this.presentationTier) {
+      this.presentationTier = presTier;
+      this.applyPresentationTier();
+    }
     this.controls.rightClickBack = !!building.settings.right_click_back;
     this.placeRealSky();
     // this bundle's own copy of the ground (outdoor areas, earth around cellars)
@@ -1704,7 +1754,7 @@ export class FloorplanViewer {
     this.themeUniform.morph!.value = m;
     this.options.onMorph?.(roomOnly ? 0 : m);
     for (const fv of this.floors) {
-      fv.patternMesh.visible = !this.lowQuality && !(nearOn && near.natural);
+      fv.patternMesh.visible = !this.presentationTier && !this.lowQuality && !(nearOn && near.natural);
       const shadows = fv.group.getObjectByName("fp3d-contact-shadows");
       if (shadows && !this.style.shadows) shadows.visible = nearOn;
       lightOnSurfaces(fv.glowMesh.material as MeshBasicMaterial, nearOn && !!near.natural);
@@ -1813,7 +1863,7 @@ export class FloorplanViewer {
   /** The style's extras per floor: contact shadows, the neon floor pattern (off on natural floors), the floor levels. */
   private styleFloors(): void {
     for (const fv of this.floors) {
-      fv.patternMesh.visible = !this.style.natural;
+      fv.patternMesh.visible = !this.presentationTier && !this.style.natural;
       lightOnSurfaces(fv.glowMesh.material as MeshBasicMaterial, !!this.style.natural);
       const dim = this.style.natural ? (this.style.dim ?? 0) : 0;
       glassLook(fv.materials.glass, !!this.style.natural, dim, fv.o);
@@ -2692,6 +2742,10 @@ export class FloorplanViewer {
     this.lightsMat?.dispose();
     this.lightsHalo?.dispose();
     clearTimeout(this.fireworkTimer);
+    this.presRegistry?.dispose();
+    this.presRegistry = null;
+    this.presKeyLight?.dispose?.();
+    this.presHemiLight?.dispose?.();
     this.renderer.dispose();
     // frees the GPU context now instead of when the garbage collector gets to it
     this.renderer.forceContextLoss();
@@ -2716,6 +2770,12 @@ export class FloorplanViewer {
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, low ? 1 : quality === "high" ? 2.5 : 2));
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = SRGBColorSpace;
+    if (this.presentationTier) {
+      renderer.toneMapping = ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+    } else {
+      renderer.toneMapping = NoToneMapping;
+    }
     renderer.domElement.className = "fp3d-canvas";
     // only the context in use counts: a quality change drops the old one on purpose (#1196)
     renderer.domElement.addEventListener("webglcontextlost", () => {
@@ -3231,10 +3291,36 @@ export class FloorplanViewer {
       const mask: FoldMasks = { standing: { value: 0xffff }, glass: { value: 0 } };
       const materials = this.makeMaterials(mask);
       const group = new Group();
-      const floorMesh = new Mesh(geo.floor, materials.floor);
+      let floorMesh: Mesh;
+      let pattern: Mesh;
+      if (this.presentationTier) {
+        if (!this.presRegistry) this.presRegistry = new PresentationMaterialRegistry();
+        const { materials: presMats, indexMap } = this.presRegistry.resolveFloorMaterials(geo.roomTris.map((r) => r.material));
+        geo.floor.clearGroups();
+        const totalVerts = geo.floor.attributes.position ? geo.floor.attributes.position.count : 0;
+        let cursor = 0;
+        for (let i = 0; i < geo.roomTris.length; i++) {
+          const r = geo.roomTris[i];
+          const roomStartVert = r.start * 3;
+          const roomEndVert = r.end * 3;
+          if (roomStartVert > cursor) {
+            geo.floor.addGroup(cursor, roomStartVert - cursor, 0);
+          }
+          const matIdx = indexMap.get(r.material ?? "wood") ?? 0;
+          geo.floor.addGroup(roomStartVert, roomEndVert - roomStartVert, matIdx);
+          cursor = roomEndVert;
+        }
+        if (totalVerts > cursor) {
+          geo.floor.addGroup(cursor, totalVerts - cursor, 0);
+        }
+        floorMesh = new Mesh(geo.floor, presMats);
+        pattern = new Mesh(geo.floor, materials.pattern);
+        pattern.visible = false;
+      } else {
+        floorMesh = new Mesh(geo.floor, materials.floor);
+        pattern = new Mesh(geo.floor, materials.pattern);
+      }
       const shadowMesh = new Mesh(geo.shadow, materials.shadow);
-      shadowMesh.renderOrder = 1;
-      const pattern = new Mesh(geo.floor, materials.pattern);
       pattern.renderOrder = 2;
       const glowMesh = new Mesh(new Geometry(), materials.glow);
       glowMesh.renderOrder = 3;
@@ -3669,7 +3755,7 @@ export class FloorplanViewer {
     // the same rule as when the house is built (not under real materials either: #1106), with its texture
     this.placeGround();
     for (const fv of this.floors) {
-      fv.patternMesh.visible = !low;
+      fv.patternMesh.visible = !this.presentationTier && !low;
       fv.shadowMesh.visible = !low && fv.o > 0.98;
     }
     this.invalidate();

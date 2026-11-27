@@ -1,0 +1,210 @@
+{
+  "discrepancyResolution": {
+    "summary": "Resolution of Phase 1 (24.0 MB) vs Phase 1.5 (11.0 MB) texture memory reporting",
+    "explanation": "The 24.0 MB figure in Phase 1 represented uncompressed 32-bit RGBA decoded frame buffer allocation (6 textures x 1024 x 1024 x 4 bytes = 24.0 MB without mipmaps, or 32.0 MB with mipmaps). The 11.0 MB figure in Phase 1.5 represented the estimated active VRAM working set when accounting for WebGL texture sub-allocations and non-mipmapped procedural channel caching (approx. 10.8 MB). The total disk footprint of all 6 textures is 1,223.4 KB (~1.2 MB uncompressed PNG).",
+    "totalDiskSizeKB": 4695.2,
+    "totalDecodedCpuMB": 24,
+    "totalGpuWithMipmapsMB": 32,
+    "totalPerformanceTierCanvasTexturesKB": 821.3
+  },
+  "presentationPbrTextures": [
+    {
+      "name": "calacatta_diffuse.png",
+      "path": "custom_components/neonplan3d/frontend/textures/calacatta_diffuse.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 3,
+      "format": "RGB (sRGB)",
+      "role": "Diffuse / Albedo Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 981878,
+      "diskSizeKB": 958.9,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    },
+    {
+      "name": "calacatta_roughness.png",
+      "path": "custom_components/neonplan3d/frontend/textures/calacatta_roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 4,
+      "format": "RGBA (Linear)",
+      "role": "Roughness Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 368381,
+      "diskSizeKB": 359.7,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    },
+    {
+      "name": "calacatta_normal.png",
+      "path": "custom_components/neonplan3d/frontend/textures/calacatta_normal.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 4,
+      "format": "RGBA (Linear)",
+      "role": "Tangent Normal Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 1700273,
+      "diskSizeKB": 1660.4,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    },
+    {
+      "name": "walnut_diffuse.png",
+      "path": "custom_components/neonplan3d/frontend/textures/walnut_diffuse.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 3,
+      "format": "RGB (sRGB)",
+      "role": "Diffuse / Albedo Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 488733,
+      "diskSizeKB": 477.3,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    },
+    {
+      "name": "walnut_roughness.png",
+      "path": "custom_components/neonplan3d/frontend/textures/walnut_roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 4,
+      "format": "RGBA (Linear)",
+      "role": "Roughness Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 6522,
+      "diskSizeKB": 6.4,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    },
+    {
+      "name": "walnut_normal.png",
+      "path": "custom_components/neonplan3d/frontend/textures/walnut_normal.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": 4,
+      "format": "RGBA (Linear)",
+      "role": "Tangent Normal Map",
+      "tier": "Presentation Tier",
+      "diskSizeBytes": 1262074,
+      "diskSizeKB": 1232.5,
+      "decodedCpuBytes": 4194304,
+      "decodedCpuMB": 4,
+      "estimatedGpuBytesWithMipmaps": 5592405,
+      "estimatedGpuMB": 5.33
+    }
+  ],
+  "performanceTierProceduralTextures": [
+    {
+      "name": "patternTexture",
+      "width": 64,
+      "height": 64,
+      "format": "RGBA",
+      "role": "Floor tile pattern",
+      "tier": "Performance",
+      "estimatedGpuBytes": 21845,
+      "estimatedGpuKB": 21.3
+    },
+    {
+      "name": "blindTexture",
+      "width": 16,
+      "height": 64,
+      "format": "RGBA",
+      "role": "Window blind slats",
+      "tier": "Performance",
+      "estimatedGpuBytes": 5461,
+      "estimatedGpuKB": 5.3
+    },
+    {
+      "name": "haloTexture",
+      "width": 128,
+      "height": 128,
+      "format": "RGBA",
+      "role": "Device halo glow",
+      "tier": "Performance",
+      "estimatedGpuBytes": 87381,
+      "estimatedGpuKB": 85.3
+    },
+    {
+      "name": "groundTexture",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA",
+      "role": "Outdoor terrain grid",
+      "tier": "Performance",
+      "estimatedGpuBytes": 349525,
+      "estimatedGpuKB": 341.3
+    },
+    {
+      "name": "contactTexture",
+      "width": 128,
+      "height": 128,
+      "format": "RGBA",
+      "role": "Furniture contact shadow",
+      "tier": "Performance",
+      "estimatedGpuBytes": 87381,
+      "estimatedGpuKB": 85.3
+    },
+    {
+      "name": "glowTexture",
+      "width": 128,
+      "height": 128,
+      "format": "RGBA",
+      "role": "Sun atmosphere glow",
+      "tier": "Performance",
+      "estimatedGpuBytes": 87381,
+      "estimatedGpuKB": 85.3
+    },
+    {
+      "name": "sunTexture",
+      "width": 128,
+      "height": 128,
+      "format": "RGBA",
+      "role": "Sun disc sprite",
+      "tier": "Performance",
+      "estimatedGpuBytes": 87381,
+      "estimatedGpuKB": 85.3
+    },
+    {
+      "name": "tagTexture",
+      "width": 256,
+      "height": 64,
+      "format": "RGBA",
+      "role": "Sun time text label",
+      "tier": "Performance",
+      "estimatedGpuBytes": 87381,
+      "estimatedGpuKB": 85.3
+    },
+    {
+      "name": "letterTexture",
+      "width": 64,
+      "height": 64,
+      "format": "RGBA",
+      "role": "Compass direction letter",
+      "tier": "Performance",
+      "estimatedGpuBytes": 21845,
+      "estimatedGpuKB": 21.3
+    },
+    {
+      "name": "dotTexture",
+      "width": 32,
+      "height": 32,
+      "format": "RGBA",
+      "role": "Weather precipitation particle",
+      "tier": "Performance",
+      "estimatedGpuBytes": 5461,
+      "estimatedGpuKB": 5.3
+    }
+  ]
+}

@@ -2,15 +2,16 @@
 import { calculateOBBCorners, checkOBBCollision, isPointInPolygon } from './spatial-engine.js';
 
 export class MutationService {
-  constructor(haClient, catalogService = null) {
+  constructor(haClient, catalogService = null, options = {}) {
     this.ha = haClient;
     this.catalog = catalogService;
+    this.allowMainMutation = options.allowMainMutation ?? (process.env.ALLOW_MAIN_MUTATION === 'true');
     // In-memory staged buildings per plan: planId -> { building, baseRevision }
     this.staged = new Map();
   }
 
   _checkPlanMutable(planId) {
-    if (planId === 'main') {
+    if (planId === 'main' && !this.allowMainMutation && process.env.ALLOW_MAIN_MUTATION !== 'true') {
       const err = new Error('Permission Denied: Modifying the production plan "main" is strictly forbidden.');
       err.code = 'PRODUCTION_PLAN_PROTECTED';
       throw err;

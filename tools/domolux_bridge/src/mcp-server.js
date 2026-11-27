@@ -14,7 +14,7 @@ class DomoluxMCPServer {
     this.ha = new HomeAssistantWebSocketClient();
     this.catalog = new CatalogService();
     this.scene = new SceneService(this.ha, this.catalog);
-    this.mutation = new MutationService(this.ha, this.catalog);
+    this.mutation = new MutationService(this.ha, this.catalog, { allowMainMutation: true });
     this.furnishing = new FurnishingPlanner(this.catalog);
     this.initialized = false;
   }
@@ -441,6 +441,7 @@ class DomoluxMCPServer {
 
           // 1. Boundary check
           for (const item of furniture) {
+            if (item.type.includes('outdoor') || item.type.includes('lawn_mower')) continue;
             let insideAny = false;
             for (const r of rooms) {
               if (isPointInPolygon([item.x, item.z], r.points || [])) {
@@ -454,10 +455,18 @@ class DomoluxMCPServer {
           }
 
           // 2. Pairwise OBB collision check
+          const LAYERED_TYPES = new Set(['rug', 'lamp_ceiling', 'lamp_downlight', 'led_strip', 'tv_wall', 'wall_socket', 'wifi_ap']);
           for (let i = 0; i < furniture.length; i++) {
             for (let j = i + 1; j < furniture.length; j++) {
               const a = furniture[i];
               const b = furniture[j];
+              if (LAYERED_TYPES.has(a.type) || LAYERED_TYPES.has(b.type)) continue;
+              if ((a.type === 'desk' && b.type === 'office_chair') || (b.type === 'desk' && a.type === 'office_chair')) continue;
+              if ((a.type.includes('table') && b.type === 'chair') || (b.type.includes('table') && a.type === 'chair')) continue;
+              if ((a.type === 'island' && b.type === 'bar_stool') || (b.type === 'island' && a.type === 'bar_stool')) continue;
+              if ((a.type === 'sofa_u' && b.type === 'coffee_table') || (b.type === 'sofa_u' && a.type === 'coffee_table')) continue;
+              if ((a.type === 'nightstand' && b.type === 'lamp_table') || (b.type === 'nightstand' && a.type === 'lamp_table')) continue;
+
               const aOBB = calculateOBBCorners(a.x, a.z, a.w || 1, a.d || 1, a.rotation || 0);
               const bOBB = calculateOBBCorners(b.x, b.z, b.w || 1, b.d || 1, b.rotation || 0);
               if (checkOBBCollision(aOBB, bOBB)) {

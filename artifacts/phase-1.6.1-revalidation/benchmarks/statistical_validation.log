@@ -1,0 +1,105 @@
+=== NEONPLAN 3D — PHASE 1.6.1 STATISTICAL CONSISTENCY AUDIT ===
+Execution Timestamp: 2026-11-27T18:18:05.769Z
+Records to validate: 14
+----------------------------------------------------------------------
+
+Validating Record: [1920x1080] [Performance Tier] [Run 1]
+  [PASS] Sample count matches: 1760 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=22.6ms, P99=31.2ms
+  [PASS] Threshold counts verified: >16.7ms=856 (48.64%), >25ms=43, >33.3ms=10, >50ms=2
+  [PASS] 1% Low FPS verified: 26.76 FPS (mean slowest 1%=37.37ms across 17 frames)
+  [PASS] GPU Trace verified: 1760 valid queries | Median=1.39ms | P95=6.847ms
+
+Validating Record: [1920x1080] [Presentation Tier] [Run 1]
+  [PASS] Sample count matches: 1756 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=23.4ms, P99=30.4ms
+  [PASS] Threshold counts verified: >16.7ms=834 (47.49%), >25ms=60, >33.3ms=11, >50ms=0
+  [PASS] 1% Low FPS verified: 28.56 FPS (mean slowest 1%=35.01ms across 17 frames)
+  [PASS] GPU Trace verified: 1756 valid queries | Median=1.991ms | P95=6.726ms
+
+Validating Record: [1920x1080] [Presentation Tier] [Run 2]
+  [PASS] Sample count matches: 1762 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=23ms, P99=29.9ms
+  [PASS] Threshold counts verified: >16.7ms=840 (47.67%), >25ms=36, >33.3ms=12, >50ms=0
+  [PASS] 1% Low FPS verified: 26.53 FPS (mean slowest 1%=37.69ms across 17 frames)
+  [PASS] GPU Trace verified: 1762 valid queries | Median=2.014ms | P95=6.888ms
+
+Validating Record: [1920x1080] [Performance Tier] [Run 2]
+  [PASS] Sample count matches: 1752 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=22.9ms, P99=32.6ms
+  [PASS] Threshold counts verified: >16.7ms=843 (48.12%), >25ms=54, >33.3ms=16, >50ms=0
+  [PASS] 1% Low FPS verified: 26 FPS (mean slowest 1%=38.46ms across 17 frames)
+  [PASS] GPU Trace verified: 1752 valid queries | Median=1.17ms | P95=6.189ms
+
+Validating Record: [1920x1080] [Performance Tier] [Run 3]
+  [PASS] Sample count matches: 1747 frames
+  [PASS] Quantiles verified: P50=16.8ms, P95=23.3ms, P99=31.7ms
+  [PASS] Threshold counts verified: >16.7ms=874 (50.03%), >25ms=60, >33.3ms=14, >50ms=0
+  [PASS] 1% Low FPS verified: 27.25 FPS (mean slowest 1%=36.69ms across 17 frames)
+  [PASS] GPU Trace verified: 1747 valid queries | Median=1.155ms | P95=6.376ms
+
+Validating Record: [1920x1080] [Presentation Tier] [Run 3]
+  [PASS] Sample count matches: 1764 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=22.3ms, P99=31.8ms
+  [PASS] Threshold counts verified: >16.7ms=832 (47.17%), >25ms=40, >33.3ms=10, >50ms=1
+  [PASS] 1% Low FPS verified: 27.78 FPS (mean slowest 1%=36.00ms across 17 frames)
+  [PASS] GPU Trace verified: 1764 valid queries | Median=2.442ms | P95=7.002ms
+
+Validating Record: [1920x1080] [Original Baseline (c1e970c0)] [Run 1]
+  [PASS] Sample count matches: 1750 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=23.3ms, P99=32.1ms
+  [PASS] Threshold counts verified: >16.7ms=825 (47.14%), >25ms=56, >33.3ms=14, >50ms=1
+  [PASS] 1% Low FPS verified: 25.65 FPS (mean slowest 1%=38.99ms across 17 frames)
+  [PASS] GPU Trace verified: 1750 valid queries | Median=1.449ms | P95=7.301ms
+
+Validating Record: [1320x785] [Performance Tier] [Run 1]
+  [PASS] Sample count matches: 1747 frames
+  [PASS] Quantiles verified: P50=16.6ms, P95=22.6ms, P99=33ms
+  [PASS] Threshold counts verified: >16.7ms=838 (47.97%), >25ms=59, >33.3ms=17, >50ms=2
+  [PASS] 1% Low FPS verified: 24.52 FPS (mean slowest 1%=40.78ms across 17 frames)
+  [PASS] GPU Trace verified: 1747 valid queries | Median=1.27ms | P95=6.42ms
+
+Validating Record: [1320x785] [Presentation Tier] [Run 1]
+  [PASS] Sample count matches: 1732 frames
+  [PASS] Quantiles verified: P50=16.8ms, P95=24.1ms, P99=36.1ms
+  [PASS] Threshold counts verified: >16.7ms=869 (50.17%), >25ms=69, >33.3ms=23, >50ms=0
+  [PASS] 1% Low FPS verified: 24.58 FPS (mean slowest 1%=40.68ms across 17 frames)
+  [PASS] GPU Trace verified: 1644 valid queries | Median=1.012ms | P95=6.243ms
+
+Validating Record: [1320x785] [Presentation Tier] [Run 2]
+  [PASS] Sample count matches: 1752 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=22.4ms, P99=33.6ms
+  [PASS] Threshold counts verified: >16.7ms=855 (48.8%), >25ms=54, >33.3ms=20, >50ms=0
+  [PASS] 1% Low FPS verified: 26.13 FPS (mean slowest 1%=38.26ms across 17 frames)
+  [PASS] GPU Trace verified: 1752 valid queries | Median=1.04ms | P95=6.039ms
+
+Validating Record: [1320x785] [Performance Tier] [Run 2]
+  [PASS] Sample count matches: 1752 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=22.3ms, P99=33.4ms
+  [PASS] Threshold counts verified: >16.7ms=841 (48%), >25ms=48, >33.3ms=18, >50ms=1
+  [PASS] 1% Low FPS verified: 26.72 FPS (mean slowest 1%=37.43ms across 17 frames)
+  [PASS] GPU Trace verified: 1752 valid queries | Median=0.635ms | P95=5.535ms
+
+Validating Record: [1320x785] [Performance Tier] [Run 3]
+  [PASS] Sample count matches: 1742 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=22.7ms, P99=33ms
+  [PASS] Threshold counts verified: >16.7ms=846 (48.56%), >25ms=53, >33.3ms=17, >50ms=1
+  [PASS] 1% Low FPS verified: 25.95 FPS (mean slowest 1%=38.54ms across 17 frames)
+  [PASS] GPU Trace verified: 1742 valid queries | Median=0.684ms | P95=5.661ms
+
+Validating Record: [1320x785] [Presentation Tier] [Run 3]
+  [PASS] Sample count matches: 1723 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=24.3ms, P99=36.9ms
+  [PASS] Threshold counts verified: >16.7ms=852 (49.45%), >25ms=77, >33.3ms=22, >50ms=2
+  [PASS] 1% Low FPS verified: 23.82 FPS (mean slowest 1%=41.98ms across 17 frames)
+  [PASS] GPU Trace verified: 1723 valid queries | Median=1.313ms | P95=6.232ms
+
+Validating Record: [1320x785] [Original Baseline (c1e970c0)] [Run 1]
+  [PASS] Sample count matches: 1730 frames
+  [PASS] Quantiles verified: P50=16.7ms, P95=23.9ms, P99=33.5ms
+  [PASS] Threshold counts verified: >16.7ms=861 (49.77%), >25ms=70, >33.3ms=18, >50ms=3
+  [PASS] 1% Low FPS verified: 24.21 FPS (mean slowest 1%=41.31ms across 17 frames)
+  [PASS] GPU Trace verified: 1730 valid queries | Median=1.44ms | P95=6.485ms
+
+----------------------------------------------------------------------
+[OVERALL AUDIT VERDICT]: PASSED — 100% Mathematical & Statistical Consistency.

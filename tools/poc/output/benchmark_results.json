@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-11-26T22:40:36.189Z",
+  "testScene": "DOMOLUX Architectural Suite — PoC Test Environment",
+  "modes": [
+    {
+      "mode": "Mode 1: Baseline (Production NeonPlan 3D)",
+      "triangles": 124,
+      "drawCalls": 4,
+      "geometryBytes": 4464,
+      "renderTimeMs": 0.95,
+      "pbrSupported": false,
+      "toneMapping": "None",
+      "shadowMap": "None (2D Ground Projection)",
+      "casingReveals": false,
+      "pullHandles": false,
+      "humanScaleFigure": false,
+      "coveIndirectLighting": false
+    },
+    {
+      "mode": "Mode 2: Core Improvements (PBR + Tone Mapping + Architectural Door)",
+      "triangles": 1112,
+      "drawCalls": 30,
+      "geometryBytes": 65040,
+      "renderTimeMs": 14.527094000000034,
+      "pbrSupported": true,
+      "toneMapping": "ACESFilmic",
+      "shadowMap": "PCFSoftShadowMap",
+      "casingReveals": true,
+      "pullHandles": true,
+      "humanScaleFigure": false,
+      "coveIndirectLighting": false
+    },
+    {
+      "mode": "Mode 3: Advanced Visuals (Full Suite: Calacatta, Walnut, Glass, Brass, Figure, Cove)",
+      "triangles": 1588,
+      "drawCalls": 50,
+      "geometryBytes": 94264,
+      "renderTimeMs": 10.127320999999995,
+      "pbrSupported": true,
+      "toneMapping": "ACESFilmic",
+      "shadowMap": "PCFSoftShadowMap",
+      "casingReveals": true,
+      "pullHandles": true,
+      "humanScaleFigure": true,
+      "coveIndirectLighting": true
+    }
+  ]
+}

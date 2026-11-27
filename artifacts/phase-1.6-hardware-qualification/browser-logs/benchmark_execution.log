@@ -1,0 +1,150 @@
+[Phase 1.6 Benchmark] Serving application at: http://127.0.0.1:40483/preview/index.html
+[Phase 1.6 Benchmark] Launching Google Chrome headed on DISPLAY=:0 with physical GPU...
+
+========================================
+BENCHMARKING VIEWPORT: 1320x785 (1320x785)
+========================================
+[Run 1] Testing 1320x785 | Performance Tier...
+[Result] Median: 16.7ms | Avg FPS: 56.36 | 1% Low: 20.28 FPS | P95: 28.4ms | DrawCalls: 0
+[Run 1] Testing 1320x785 | Presentation Tier...
+[Result] Median: 16.7ms | Avg FPS: 56.37 | 1% Low: 22.66 FPS | P95: 26.3ms | DrawCalls: 0
+[Run 2] Testing 1320x785 | Presentation Tier...
+[Result] Median: 16.6ms | Avg FPS: 57.87 | 1% Low: 24.73 FPS | P95: 25ms | DrawCalls: 0
+[Run 2] Testing 1320x785 | Performance Tier...
+[Result] Median: 16.7ms | Avg FPS: 57.67 | 1% Low: 25.38 FPS | P95: 23ms | DrawCalls: 0
+[Run 3] Testing 1320x785 | Performance Tier...
+[Result] Median: 16.7ms | Avg FPS: 58.2 | 1% Low: 25.86 FPS | P95: 24.1ms | DrawCalls: 0
+[Run 3] Testing 1320x785 | Presentation Tier...
+[Result] Median: 17ms | Avg FPS: 56.38 | 1% Low: 22.17 FPS | P95: 25.3ms | DrawCalls: 0
+
+========================================
+BENCHMARKING VIEWPORT: 1920x1080 (1920x1080)
+========================================
+[Run 1] Testing 1920x1080 | Performance Tier...
+[Result] Median: 16.6ms | Avg FPS: 57.85 | 1% Low: 26.25 FPS | P95: 25.3ms | DrawCalls: 0
+[Run 1] Testing 1920x1080 | Presentation Tier...
+[Result] Median: 16.6ms | Avg FPS: 59.38 | 1% Low: 27.73 FPS | P95: 21.9ms | DrawCalls: 0
+[Run 2] Testing 1920x1080 | Presentation Tier...
+[Result] Median: 16.5ms | Avg FPS: 59.16 | 1% Low: 26.09 FPS | P95: 22ms | DrawCalls: 0
+[Run 2] Testing 1920x1080 | Performance Tier...
+[Result] Median: 16.6ms | Avg FPS: 59.41 | 1% Low: 32.19 FPS | P95: 22.2ms | DrawCalls: 0
+[Run 3] Testing 1920x1080 | Performance Tier...
+[Result] Median: 16.5ms | Avg FPS: 59.29 | 1% Low: 25.77 FPS | P95: 21.8ms | DrawCalls: 0
+[Run 3] Testing 1920x1080 | Presentation Tier...
+[Result] Median: 16.4ms | Avg FPS: 59.78 | 1% Low: 33.98 FPS | P95: 22.3ms | DrawCalls: 0
+
+[Phase 1.6 Benchmark] All runs completed. Results written to: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/benchmarks/hardware_benchmark_results.json
+
+[Phase 1.6 Stability] Running 10-Cycle Resource Lifecycle Test on Physical GPU...
+[Phase 1.6 Stability] Lifecycle logs written to: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/memory/lifecycle_stability_10_cycles.json
+[
+  {
+    "cycle": 1,
+    "performanceTierTextures": 14,
+    "performanceTierGeometries": 85,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 2,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 3,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 4,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 5,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 6,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 7,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 8,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 9,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  },
+  {
+    "cycle": 10,
+    "performanceTierTextures": 15,
+    "performanceTierGeometries": 54,
+    "presentationTierTextures": 15,
+    "presentationTierGeometries": 54,
+    "restoredTextures": 15,
+    "restoredGeometries": 54,
+    "isContextLost": false
+  }
+]
+
+[Phase 1.6 Visual] Capturing genuine physical GPU screenshots...
+Saved: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_1_performance_overall.png
+Saved: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_2_presentation_overall.png
+Saved: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_3_calacatta_closeup.png
+Saved: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_4_walnut_closeup.png
+Saved: /home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_5_tier_switch.png
+
+[Phase 1.6 Benchmark] Suite completed successfully.

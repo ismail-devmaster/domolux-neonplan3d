@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-11-27T15:24:23.549Z",
+  "hardware": "Linux x86_64 / V8 Engine",
+  "resolutions": {
+    "1320x785": {
+      "tier1": {
+        "prepMedianMs": 2.008019500000046,
+        "prepP95Ms": 4.746549000000016,
+        "frameMedianMs": 0.014031000000017002,
+        "totalMedianMs": 2.025472000000093,
+        "totalP95Ms": 4.767727000000036,
+        "avgFps": 433.3690793484738,
+        "low1Fps": 187.6217313245543,
+        "drawCalls": 1,
+        "triangles": 50,
+        "geometryKb": 3.515625,
+        "textureMemoryMb": 0
+      },
+      "tier2": {
+        "prepMedianMs": 2.5645754999999895,
+        "prepP95Ms": 3.1643080000000054,
+        "frameMedianMs": 0.011483499999997093,
+        "totalMedianMs": 2.577401000000009,
+        "totalP95Ms": 3.175728000000049,
+        "avgFps": 384.6979378336293,
+        "low1Fps": 286.5107856985175,
+        "drawCalls": 4,
+        "triangles": 50,
+        "geometryKb": 2.9296875,
+        "textureMemoryMb": 24
+      }
+    },
+    "1920x1080": {
+      "tier1": {
+        "prepMedianMs": 2.2854939999999715,
+        "prepP95Ms": 6.1662189999999555,
+        "frameMedianMs": 0.011100999999996475,
+        "totalMedianMs": 2.2967749999999683,
+        "totalP95Ms": 6.1775259999999435,
+        "avgFps": 390.1232679511971,
+        "low1Fps": 134.7007978732342,
+        "drawCalls": 1,
+        "triangles": 50,
+        "geometryKb": 3.515625,
+        "textureMemoryMb": 0
+      },
+      "tier2": {
+        "prepMedianMs": 1.2907260000000065,
+        "prepP95Ms": 6.225202999999965,
+        "frameMedianMs": 0.009153500000024906,
+        "totalMedianMs": 1.3000860000000216,
+        "totalP95Ms": 6.238440999999966,
+        "avgFps": 495.62497953068595,
+        "low1Fps": 132.36298908455382,
+        "drawCalls": 4,
+        "triangles": 50,
+        "geometryKb": 2.9296875,
+        "textureMemoryMb": 24
+      }
+    }
+  }
+}

@@ -46,7 +46,18 @@ export const FLOOR_LOOK: Record<string, { color: number; tile: [number, number] 
   carpet: { color: 0x10152b, tile: [0, 1] },
   stone: { color: 0x0f172b, tile: [1, 1] },
   concrete: { color: 0x111827, tile: [2, 1] },
-}, { wood: { color: 0xb3885f, tile: [0, 0] }, oak: { color: 0xc9a47c, tile: [1, 0] }, tiles: { color: 0xdedbd5, tile: [2, 0] }, carpet: { color: 0xb8b2aa, tile: [0, 1] }, stone: { color: 0xcdc7be, tile: [1, 1] }, concrete: { color: 0xbabcbe, tile: [2, 1] } });
+  marble_calacatta: { color: 0x182035, tile: [2, 0] },
+  walnut_american: { color: 0x0d1220, tile: [0, 0] },
+}, {
+  wood: { color: 0xb3885f, tile: [0, 0] },
+  oak: { color: 0xc9a47c, tile: [1, 0] },
+  tiles: { color: 0xdedbd5, tile: [2, 0] },
+  carpet: { color: 0xb8b2aa, tile: [0, 1] },
+  stone: { color: 0xcdc7be, tile: [1, 1] },
+  concrete: { color: 0xbabcbe, tile: [2, 1] },
+  marble_calacatta: { color: 0xf5f3ee, tile: [2, 0] },
+  walnut_american: { color: 0x4a3222, tile: [0, 0] },
+});
 
 /** Opening resolved onto its wall, as needed for frames, sashes and blinds. */
 export interface OpeningInfo {
@@ -71,8 +82,8 @@ export interface OpeningInfo {
 
 export interface FloorGeometry {
   floor: BufferGeometry;
-  /** Triangle ranges of room tops (for picking and highlighting) with their base colour. */
-  roomTris: { roomId: string; start: number; end: number; color: number }[];
+  /** Triangle ranges of room tops (for picking and highlighting) with their base colour and material. */
+  roomTris: { roomId: string; start: number; end: number; color: number; material?: string }[];
   /** Openings cut into the floor (stairwells, galleries): the light surface leaves them out. */
   holes: Vec2[][];
   /** Walls (with folding upper parts) and furniture. */
@@ -316,7 +327,7 @@ export function buildFloorGeometry(
       const c = all[l];
       floorBuf.tri([a[0], 0, a[1]], [c[0], 0, c[1]], [b[0], 0, b[1]], top, top, top, [a[0], a[1], c[0], c[1], b[0], b[1]], ALWAYS, look.tile);
     }
-    roomTris.push({ roomId: room.id, start, end: floorBuf.count, color: look.color });
+    roomTris.push({ roomId: room.id, start, end: floorBuf.count, color: look.color, material: room.floor_material });
     const slab = new Color(NEON.slab);
     const sides = (ring: Vec2[]) => {
       for (let i = 0; i < ring.length; i++) {

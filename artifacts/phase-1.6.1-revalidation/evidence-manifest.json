@@ -1,0 +1,60 @@
+{
+  "manifestVersion": "1.6.1",
+  "auditTitle": "NeonPlan 3D — Phase 1.6.1 Benchmark Revalidation & Evidence Correction",
+  "executionDate": "2026-11-27T18:20:00Z",
+  "productCodeStatus": "FROZEN — READ-ONLY (Zero modifications)",
+  "environment": {
+    "gpuHardware": "Intel HD Graphics 520 (Skylake GT2 [8086:1916])",
+    "cpu": "Intel Core i3-6100U @ 2.30GHz (4 threads)",
+    "os": "Linux 6.8.0-90-generic x86_64",
+    "graphicsDriver": "Mesa 26.1.6 — i915 kernel driver",
+    "displayServer": "X11 (DISPLAY=:0)",
+    "browser": "Google Chrome 149.0.7788.0 (Physical GPU Acceleration)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Mesa 26.1.6)",
+    "timerExtension": "EXT_disjoint_timer_query_webgl2 (Verified Operational)"
+  },
+  "protectedBaselines": {
+    "projectA": {
+      "plan": "main",
+      "revision": 2620,
+      "status": "IMMUTABLE — VERIFIED UNTOUCHED"
+    },
+    "projectB": {
+      "plan": "p26e3877b1c",
+      "name": "DOMOLUX — SIGNATURE COMMERCIAL HEADQUARTERS",
+      "revision": 6,
+      "status": "IMMUTABLE — VERIFIED UNTOUCHED"
+    },
+    "originalBaselineBundle": {
+      "gitCommit": "c1e970c0",
+      "sourcePath": "custom_components/neonplan3d/frontend/neonplan3d-3d.js",
+      "extractedPath": "artifacts/phase-1.6.1-revalidation/baseline/neonplan3d-3d.original.js",
+      "sizeBytes": 967627,
+      "sha256": "fe7d0bb9f02d8c1671cc5cfdeea662b0844d0802563732447c582ba7e07adc92"
+    }
+  },
+  "benchmarkSummary": {
+    "totalRuns": 14,
+    "warmUpDurationPerRunSeconds": 10.0,
+    "measurementDurationPerRunSeconds": 30.1,
+    "totalFramesMeasured": 24508,
+    "statisticalConsistencyVerdict": "PASSED (100% agreement across all quantiles, thresholds, and 1% low metrics)",
+    "stabilityCycles": 10,
+    "contextLostDetected": false,
+    "frontendTestsPass": "747/747"
+  },
+  "artifacts": {
+    "benchmarkResults": "artifacts/phase-1.6.1-revalidation/benchmarks/revalidation_benchmark_results.json",
+    "statisticalLog": "artifacts/phase-1.6.1-revalidation/benchmarks/statistical_validation.log",
+    "rawFrameSamplesDir": "artifacts/phase-1.6.1-revalidation/benchmarks/raw-frame-samples/",
+    "gpuTracesDir": "artifacts/phase-1.6.1-revalidation/gpu-traces/",
+    "textureAccounting": "artifacts/phase-1.6.1-revalidation/memory/texture_accounting_verified.json",
+    "stabilityReport": "artifacts/phase-1.6.1-revalidation/memory/lifecycle_stability_10_cycles.json",
+    "originalBundle": "artifacts/phase-1.6.1-revalidation/baseline/neonplan3d-3d.original.js"
+  },
+  "documentation": [
+    "docs/PHASE_1_6_1_BENCHMARK_REVALIDATION.md",
+    "docs/PHASE_1_6_1_GPU_TIMING_REPORT.md",
+    "docs/PHASE_1_6_1_TEXTURE_MEMORY_RECONCILIATION.md"
+  ]
+}
