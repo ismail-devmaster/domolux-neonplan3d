@@ -144,6 +144,9 @@ OPENING_SCHEMA = vol.Schema(
         vol.Required("type"): vol.In(["door", "window", "garage"]),
         vol.Required("sill"): _LENGTH,
         vol.Required("height"): _LENGTH,
+        # Pack-aware architectural asset references (optional, backward compatible)
+        vol.Optional("pack", default=None): vol.Any(None, vol.All(str, vol.Length(max=96))),
+        vol.Optional("pack_asset", default=None): vol.Any(None, vol.All(str, vol.Length(max=96))),
         # window sash hinge as seen from the room; entities: None = assign automatically by area,
         # "none" = no entity
         vol.Optional("hinge", default="left"): vol.In(["left", "right"]),
@@ -910,6 +913,8 @@ SETTINGS_SCHEMA = vol.Schema(
         vol.Optional("person_look", default=None): vol.Any(None, vol.In(["figure", "pin", "off"])),
         # plan lock: rooms, walls, doors, windows and outdoor areas cannot be moved by accident
         vol.Optional("lock_plan", default=False): bool,
+        # Presentation tier: physically based materials and tone-mapped presentation rendering
+        vol.Optional("presentation_tier", default=False): bool,
         # size of the room names in 3D (1 = as before)
         vol.Optional("label_scale"): vol.Any(None, vol.All(vol.Coerce(float), vol.Range(min=0.5, max=2))),
         vol.Optional("surroundings"): vol.Any(None, SURROUNDINGS_SCHEMA),
