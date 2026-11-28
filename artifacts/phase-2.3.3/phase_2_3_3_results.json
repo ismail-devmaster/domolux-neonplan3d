@@ -1,0 +1,542 @@
+{
+  "timestamp": "2026-11-28T17:49:04.462Z",
+  "phase": "2.3.3",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz (2 Cores / 4 Threads)",
+    "gpu": "Intel Corporation Skylake-U GT2 [HD Graphics 520] [8086:1916] (rev 07)",
+    "driver": "Mesa 26.1.6-1 (Mesa DRI Skylake GT2, OpenGL 4.6)",
+    "unmaskedRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 520 (SKL GT2), OpenGL 4.6)",
+    "ramBytes": 8159670272,
+    "ramDisplay": "7.6 GiB",
+    "os": "Linux 6.19.14+kali-amd64 (x86_64)"
+  },
+  "texture_memory_audit": {
+    "textureCount": 12,
+    "totalDiskBytes": 7226987,
+    "totalDiskMiB": 6.89,
+    "totalCpuDecodedBytes": 46137344,
+    "totalCpuDecodedMiB": 44,
+    "totalGpuBaseBytes": 50331648,
+    "totalGpuBaseMiB": 48,
+    "totalGpuMipmappedBytes": 67108860,
+    "totalGpuMipmappedMiB": 64,
+    "textures": {
+      "brass_brushed_diffuse.png": {
+        "path": "textures/brass_brushed_diffuse.png",
+        "diskBytes": 63656,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "channels": 3,
+        "cpuDecodedBytes": 3145728,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "brass_brushed_normal.png": {
+        "path": "textures/brass_brushed_normal.png",
+        "diskBytes": 220475,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "brass_brushed_roughness.png": {
+        "path": "textures/brass_brushed_roughness.png",
+        "diskBytes": 728546,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "calacatta_diffuse.png": {
+        "path": "textures/calacatta_diffuse.png",
+        "diskBytes": 981878,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "channels": 3,
+        "cpuDecodedBytes": 3145728,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "calacatta_normal.png": {
+        "path": "textures/calacatta_normal.png",
+        "diskBytes": 1700273,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "calacatta_roughness.png": {
+        "path": "textures/calacatta_roughness.png",
+        "diskBytes": 368381,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "oak_smoked_diffuse.png": {
+        "path": "textures/oak_smoked_diffuse.png",
+        "diskBytes": 378463,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "channels": 3,
+        "cpuDecodedBytes": 3145728,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "oak_smoked_normal.png": {
+        "path": "textures/oak_smoked_normal.png",
+        "diskBytes": 1021464,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "oak_smoked_roughness.png": {
+        "path": "textures/oak_smoked_roughness.png",
+        "diskBytes": 6522,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "walnut_diffuse.png": {
+        "path": "textures/walnut_diffuse.png",
+        "diskBytes": 488733,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 2,
+        "channels": 3,
+        "cpuDecodedBytes": 3145728,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "walnut_normal.png": {
+        "path": "textures/walnut_normal.png",
+        "diskBytes": 1262074,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      },
+      "walnut_roughness.png": {
+        "path": "textures/walnut_roughness.png",
+        "diskBytes": 6522,
+        "width": 1024,
+        "height": 1024,
+        "bitDepth": 8,
+        "colorType": 6,
+        "channels": 4,
+        "cpuDecodedBytes": 4194304,
+        "gpuBaseBytes": 4194304,
+        "gpuMipmappedBytes": 5592405
+      }
+    }
+  },
+  "resolution_comparison": {
+    "testMaps": {
+      "calacatta_diffuse.png": {
+        "256": {
+          "dataUrlLength": 153358,
+          "estimatedGpuMiB": 0.333
+        },
+        "512": {
+          "dataUrlLength": 553626,
+          "estimatedGpuMiB": 1.333
+        },
+        "1024": {
+          "dataUrlLength": 2077462,
+          "estimatedGpuMiB": 5.333
+        }
+      },
+      "walnut_diffuse.png": {
+        "256": {
+          "dataUrlLength": 100142,
+          "estimatedGpuMiB": 0.333
+        },
+        "512": {
+          "dataUrlLength": 329438,
+          "estimatedGpuMiB": 1.333
+        },
+        "1024": {
+          "dataUrlLength": 1111538,
+          "estimatedGpuMiB": 5.333
+        }
+      },
+      "brass_brushed_normal.png": {
+        "256": {
+          "dataUrlLength": 69794,
+          "estimatedGpuMiB": 0.333
+        },
+        "512": {
+          "dataUrlLength": 195782,
+          "estimatedGpuMiB": 1.333
+        },
+        "1024": {
+          "dataUrlLength": 461386,
+          "estimatedGpuMiB": 5.333
+        }
+      }
+    },
+    "policySummary": {
+      "hero_surfaces_1024": "Recommended for primary furniture and marble focal areas (1024x1024 provides optimal fidelity at 5.33 MiB VRAM per map).",
+      "standard_surfaces_512": "Recommended for secondary cabinet bodies, doors, and flooring in high-density scenes (512x512 reduces VRAM to 1.33 MiB per map, saving 75% memory with negligible perceptual loss at tablet viewing distances).",
+      "small_hardware_256": "Recommended for door levers, handles, and trim (256x256 consumes only 0.33 MiB VRAM per map)."
+    }
+  },
+  "workload_scalability": {
+    "tier_0": {
+      "drawCalls": 18,
+      "triangles": 2366,
+      "activeTextures": 17,
+      "activeGeometries": 19,
+      "furnMeshGroups": 3,
+      "framesMeshGroups": 2,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 3895.6,
+      "meta": {
+        "tier": 0,
+        "id": "tier0_minimal",
+        "roomsCount": 1,
+        "furnitureCount": 1,
+        "openingsCount": 1,
+        "totalAssetsCount": 2
+      }
+    },
+    "tier_1": {
+      "drawCalls": 40,
+      "triangles": 4984,
+      "activeTextures": 17,
+      "activeGeometries": 19,
+      "furnMeshGroups": 16,
+      "framesMeshGroups": 10,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 3814.5,
+      "meta": {
+        "tier": 1,
+        "id": "tier1_small_room",
+        "roomsCount": 1,
+        "furnitureCount": 8,
+        "openingsCount": 4,
+        "totalAssetsCount": 12
+      }
+    },
+    "tier_2": {
+      "drawCalls": 110,
+      "triangles": 13620,
+      "activeTextures": 23,
+      "activeGeometries": 19,
+      "furnMeshGroups": 60,
+      "framesMeshGroups": 30,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 3889,
+      "meta": {
+        "tier": 2,
+        "id": "tier2_typical_floor",
+        "roomsCount": 3,
+        "furnitureCount": 30,
+        "openingsCount": 12,
+        "totalAssetsCount": 42
+      }
+    },
+    "tier_3": {
+      "drawCalls": 216,
+      "triangles": 25912,
+      "activeTextures": 23,
+      "activeGeometries": 23,
+      "furnMeshGroups": 138,
+      "framesMeshGroups": 45,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 3976.8,
+      "meta": {
+        "tier": 3,
+        "id": "tier3_large_residential",
+        "roomsCount": 6,
+        "furnitureCount": 66,
+        "openingsCount": 18,
+        "totalAssetsCount": 84
+      }
+    },
+    "tier_4": {
+      "drawCalls": 387,
+      "triangles": 45710,
+      "activeTextures": 23,
+      "activeGeometries": 19,
+      "furnMeshGroups": 280,
+      "framesMeshGroups": 75,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 4046.2,
+      "meta": {
+        "tier": 4,
+        "id": "tier4_high_density_commercial",
+        "roomsCount": 10,
+        "furnitureCount": 140,
+        "openingsCount": 30,
+        "totalAssetsCount": 170
+      }
+    },
+    "tier_5": {
+      "drawCalls": 717,
+      "triangles": 86400,
+      "activeTextures": 23,
+      "activeGeometries": 19,
+      "furnMeshGroups": 512,
+      "framesMeshGroups": 160,
+      "furnMeshMaterialsCount": 3,
+      "framesMeshMaterialsCount": 3,
+      "presentationTier": true,
+      "saveAndBuildDurationMs": 4141.8,
+      "meta": {
+        "tier": 5,
+        "id": "tier5_extreme_stress",
+        "roomsCount": 16,
+        "furnitureCount": 256,
+        "openingsCount": 64,
+        "totalAssetsCount": 320
+      }
+    }
+  },
+  "gpu_performance_benchmarks": {
+    "tier_0": {
+      "totalFrames": 500,
+      "avgFps": 59.44,
+      "avgFrameTimeMs": 16.823,
+      "medianFrameTimeMs": 16.6,
+      "minFrameTimeMs": 1.7,
+      "maxFrameTimeMs": 49.6,
+      "p90FrameTimeMs": 20.1,
+      "p95FrameTimeMs": 21.7,
+      "p99FrameTimeMs": 28.5,
+      "stdDevMs": 3.598,
+      "distribution": {
+        "le16ms_count": 252,
+        "le16ms_pct": 50.5,
+        "range16to20ms_count": 194,
+        "range16to20ms_pct": 38.9,
+        "range20to33ms_count": 51,
+        "range20to33ms_pct": 10.2,
+        "gt33ms_count": 2,
+        "gt33ms_pct": 0.4,
+        "gt50ms_count": 0,
+        "gt50ms_pct": 0
+      },
+      "initialGeometries": 23,
+      "finalGeometries": 23,
+      "geometryLeak": false,
+      "initialTextures": 23,
+      "finalTextures": 23,
+      "textureLeak": false
+    },
+    "tier_2": {
+      "totalFrames": 500,
+      "avgFps": 57.7,
+      "avgFrameTimeMs": 17.33,
+      "medianFrameTimeMs": 16.7,
+      "minFrameTimeMs": 2.7,
+      "maxFrameTimeMs": 40,
+      "p90FrameTimeMs": 21.2,
+      "p95FrameTimeMs": 25.6,
+      "p99FrameTimeMs": 33.1,
+      "stdDevMs": 4.12,
+      "distribution": {
+        "le16ms_count": 241,
+        "le16ms_pct": 48.3,
+        "range16to20ms_count": 184,
+        "range16to20ms_pct": 36.9,
+        "range20to33ms_count": 70,
+        "range20to33ms_pct": 14,
+        "gt33ms_count": 4,
+        "gt33ms_pct": 0.8,
+        "gt50ms_count": 0,
+        "gt50ms_pct": 0
+      },
+      "initialGeometries": 19,
+      "finalGeometries": 23,
+      "geometryLeak": true,
+      "initialTextures": 23,
+      "finalTextures": 23,
+      "textureLeak": false
+    },
+    "tier_3": {
+      "totalFrames": 500,
+      "avgFps": 58.54,
+      "avgFrameTimeMs": 17.083,
+      "medianFrameTimeMs": 16.5,
+      "minFrameTimeMs": 4.8,
+      "maxFrameTimeMs": 38.2,
+      "p90FrameTimeMs": 20.4,
+      "p95FrameTimeMs": 22.7,
+      "p99FrameTimeMs": 36.2,
+      "stdDevMs": 4.013,
+      "distribution": {
+        "le16ms_count": 257,
+        "le16ms_pct": 51.5,
+        "range16to20ms_count": 183,
+        "range16to20ms_pct": 36.7,
+        "range20to33ms_count": 52,
+        "range20to33ms_pct": 10.4,
+        "gt33ms_count": 7,
+        "gt33ms_pct": 1.4,
+        "gt50ms_count": 0,
+        "gt50ms_pct": 0
+      },
+      "initialGeometries": 19,
+      "finalGeometries": 23,
+      "geometryLeak": true,
+      "initialTextures": 23,
+      "finalTextures": 23,
+      "textureLeak": false
+    },
+    "tier_4": {
+      "totalFrames": 500,
+      "avgFps": 58.04,
+      "avgFrameTimeMs": 17.23,
+      "medianFrameTimeMs": 16.6,
+      "minFrameTimeMs": 7.3,
+      "maxFrameTimeMs": 54.5,
+      "p90FrameTimeMs": 20.7,
+      "p95FrameTimeMs": 23.1,
+      "p99FrameTimeMs": 37.3,
+      "stdDevMs": 4.367,
+      "distribution": {
+        "le16ms_count": 259,
+        "le16ms_pct": 51.9,
+        "range16to20ms_count": 173,
+        "range16to20ms_pct": 34.7,
+        "range20to33ms_count": 58,
+        "range20to33ms_pct": 11.6,
+        "gt33ms_count": 9,
+        "gt33ms_pct": 1.8,
+        "gt50ms_count": 1,
+        "gt50ms_pct": 0.2
+      },
+      "initialGeometries": 19,
+      "finalGeometries": 23,
+      "geometryLeak": true,
+      "initialTextures": 23,
+      "finalTextures": 23,
+      "textureLeak": false
+    },
+    "tier_5": {
+      "totalFrames": 500,
+      "avgFps": 57.76,
+      "avgFrameTimeMs": 17.313,
+      "medianFrameTimeMs": 16.6,
+      "minFrameTimeMs": 7.2,
+      "maxFrameTimeMs": 60.9,
+      "p90FrameTimeMs": 21.1,
+      "p95FrameTimeMs": 24.3,
+      "p99FrameTimeMs": 43.1,
+      "stdDevMs": 5.464,
+      "distribution": {
+        "le16ms_count": 258,
+        "le16ms_pct": 51.7,
+        "range16to20ms_count": 165,
+        "range16to20ms_pct": 33.1,
+        "range20to33ms_count": 66,
+        "range20to33ms_pct": 13.2,
+        "gt33ms_count": 10,
+        "gt33ms_pct": 2,
+        "gt50ms_count": 3,
+        "gt50ms_pct": 0.6
+      },
+      "initialGeometries": 19,
+      "finalGeometries": 23,
+      "geometryLeak": true,
+      "initialTextures": 23,
+      "finalTextures": 23,
+      "textureLeak": false
+    }
+  },
+  "tablet_qualification": {
+    "physicalTargetDeviceTested": false,
+    "classification": "NOT_VERIFIABLE (No physical tablet connected; simulated benchmark provided for reference)",
+    "simulatedProfile": {
+      "simulationProfile": "4x CPU Throttling Rate (Emulating Mid-Range ARM Tablet Quad-Core Cortex-A53 / A55)",
+      "totalFrames": 300,
+      "avgFps": 28.86,
+      "avgFrameTimeMs": 34.644,
+      "p50Ms": 33.7,
+      "p95Ms": 43.1
+    },
+    "recommendations": {
+      "defaultTier": "Performance Tier (Unlit MeshBasicMaterial) recommended by default on wall-mounted tablets (<3GB RAM)",
+      "presentationTierEligibility": "Eligible only on high-end tablets (Apple iPad Pro, Samsung Galaxy Tab S9, 6GB+ RAM)",
+      "maxRecommendedAssetInstances": "30-50 asset instances per floor"
+    }
+  },
+  "runtime_lifecycle": {
+    "tierTransitionsRun": 50,
+    "cameraJumpsRun": 50,
+    "initialGeometries": 23,
+    "finalGeometries": 19,
+    "geometryGrowth": -4,
+    "initialTextures": 23,
+    "finalTextures": 23,
+    "textureGrowth": 0,
+    "leaksDetected": false
+  },
+  "websocket_concurrency": {
+    "concurrentImportsExecuted": 5,
+    "allHandledSafely": true,
+    "totalDurationMs": 1.2,
+    "finalPackCount": 6
+  },
+  "scenarios": {
+    "residential": {
+      "drawCalls": 713,
+      "triangles": 86392,
+      "activeTextures": 23
+    },
+    "commercial": {
+      "drawCalls": 714,
+      "triangles": 86394,
+      "activeTextures": 23
+    }
+  },
+  "js_errors": []
+}
