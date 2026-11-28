@@ -1,0 +1,427 @@
+{
+  "arch_column_cladding": {
+    "asset_id": "arch_column_cladding",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      0.65,
+      0.65,
+      2.8
+    ],
+    "parts_count": 19,
+    "boxes_count": 7,
+    "cylinders_count": 12,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 706,
+    "materials": [
+      "brass_brushed",
+      "oak_smoked"
+    ],
+    "finish_roles": [
+      "wood"
+    ]
+  },
+  "arch_cove_ceiling": {
+    "asset_id": "arch_cove_ceiling",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      3,
+      3,
+      0.25
+    ],
+    "parts_count": 17,
+    "boxes_count": 17,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 196,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "body"
+    ]
+  },
+  "arch_fluted_wall_panel": {
+    "asset_id": "arch_fluted_wall_panel",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      2.4,
+      0.08,
+      2.7
+    ],
+    "parts_count": 23,
+    "boxes_count": 5,
+    "cylinders_count": 18,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 992,
+    "materials": [
+      "walnut_american",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "wood"
+    ]
+  },
+  "arch_glass_balustrade": {
+    "asset_id": "arch_glass_balustrade",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      2.4,
+      0.12,
+      1.05
+    ],
+    "parts_count": 13,
+    "boxes_count": 13,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 140,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": []
+  },
+  "arch_slatted_divider": {
+    "asset_id": "arch_slatted_divider",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      2.2,
+      0.18,
+      2.7
+    ],
+    "parts_count": 34,
+    "boxes_count": 14,
+    "cylinders_count": 20,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 1206,
+    "materials": [
+      "oak_smoked",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "wood"
+    ]
+  },
+  "arch_wall_niche": {
+    "asset_id": "arch_wall_niche",
+    "category": "Architectural Systems",
+    "dimensions_m": [
+      1.2,
+      0.28,
+      2.1
+    ],
+    "parts_count": 19,
+    "boxes_count": 17,
+    "cylinders_count": 2,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 300,
+    "materials": [
+      "marble_calacatta",
+      "brass_brushed"
+    ],
+    "finish_roles": []
+  },
+  "bio_architectural_partition": {
+    "asset_id": "bio_architectural_partition",
+    "category": "Signature Biophilic Architectural Elements",
+    "dimensions_m": [
+      2.4,
+      0.4,
+      2.4
+    ],
+    "parts_count": 18,
+    "boxes_count": 18,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 208,
+    "materials": [
+      "brass_brushed",
+      "oak_smoked",
+      "marble_calacatta"
+    ],
+    "finish_roles": [
+      "wood",
+      "body"
+    ]
+  },
+  "bio_indoor_tree_planter": {
+    "asset_id": "bio_indoor_tree_planter",
+    "category": "Signature Biophilic Architectural Elements",
+    "dimensions_m": [
+      1.2,
+      1.2,
+      2.4
+    ],
+    "parts_count": 13,
+    "boxes_count": 0,
+    "cylinders_count": 13,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 652,
+    "materials": [
+      "brass_brushed",
+      "oak_smoked"
+    ],
+    "finish_roles": [
+      "body",
+      "wood"
+    ]
+  },
+  "bio_moss_acoustic_hex": {
+    "asset_id": "bio_moss_acoustic_hex",
+    "category": "Signature Biophilic Architectural Elements",
+    "dimensions_m": [
+      2,
+      0.15,
+      1.8
+    ],
+    "parts_count": 18,
+    "boxes_count": 2,
+    "cylinders_count": 16,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 856,
+    "materials": [
+      "walnut_american",
+      "oak_smoked",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "body"
+    ]
+  },
+  "bio_planter_bench": {
+    "asset_id": "bio_planter_bench",
+    "category": "Signature Biophilic Architectural Elements",
+    "dimensions_m": [
+      2.2,
+      0.7,
+      0.95
+    ],
+    "parts_count": 19,
+    "boxes_count": 7,
+    "cylinders_count": 0,
+    "lofts_count": 12,
+    "base_unclipped_triangles": 222,
+    "materials": [
+      "marble_calacatta",
+      "oak_smoked",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "body",
+      "wood"
+    ]
+  },
+  "builtin_double_vanity": {
+    "asset_id": "builtin_double_vanity",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      1.8,
+      0.55,
+      0.85
+    ],
+    "parts_count": 22,
+    "boxes_count": 18,
+    "cylinders_count": 4,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 422,
+    "materials": [
+      "walnut_american",
+      "marble_calacatta",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "wood",
+      "front"
+    ]
+  },
+  "builtin_entry_console": {
+    "asset_id": "builtin_entry_console",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      1.4,
+      0.35,
+      0.28
+    ],
+    "parts_count": 11,
+    "boxes_count": 9,
+    "cylinders_count": 2,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 178,
+    "materials": [
+      "marble_calacatta",
+      "walnut_american",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "wood",
+      "front"
+    ]
+  },
+  "builtin_media_wall": {
+    "asset_id": "builtin_media_wall",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      3.2,
+      0.45,
+      2.4
+    ],
+    "parts_count": 22,
+    "boxes_count": 22,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 258,
+    "materials": [
+      "walnut_american",
+      "marble_calacatta",
+      "brass_brushed",
+      "oak_smoked"
+    ],
+    "finish_roles": [
+      "wood",
+      "front",
+      "fabric"
+    ]
+  },
+  "builtin_pantry_cabinet": {
+    "asset_id": "builtin_pantry_cabinet",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      1.2,
+      0.65,
+      2.4
+    ],
+    "parts_count": 14,
+    "boxes_count": 12,
+    "cylinders_count": 2,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 246,
+    "materials": [
+      "oak_smoked",
+      "brass_brushed",
+      "marble_calacatta"
+    ],
+    "finish_roles": [
+      "wood",
+      "front"
+    ]
+  },
+  "builtin_wardrobe_bay": {
+    "asset_id": "builtin_wardrobe_bay",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      2,
+      0.6,
+      2.4
+    ],
+    "parts_count": 25,
+    "boxes_count": 24,
+    "cylinders_count": 1,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 334,
+    "materials": [
+      "oak_smoked",
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "wood",
+      "front"
+    ]
+  },
+  "builtin_waterfall_island": {
+    "asset_id": "builtin_waterfall_island",
+    "category": "Built-In Luxury Interior Systems",
+    "dimensions_m": [
+      2.8,
+      1.1,
+      0.92
+    ],
+    "parts_count": 16,
+    "boxes_count": 16,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 186,
+    "materials": [
+      "marble_calacatta",
+      "brass_brushed",
+      "walnut_american"
+    ],
+    "finish_roles": [
+      "wood",
+      "front"
+    ]
+  },
+  "light_linear_channel": {
+    "asset_id": "light_linear_channel",
+    "category": "Architectural Lighting Systems",
+    "dimensions_m": [
+      2.4,
+      0.08,
+      0.08
+    ],
+    "parts_count": 7,
+    "boxes_count": 7,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 76,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "body"
+    ]
+  },
+  "light_magnetic_track": {
+    "asset_id": "light_magnetic_track",
+    "category": "Architectural Lighting Systems",
+    "dimensions_m": [
+      2,
+      0.06,
+      0.18
+    ],
+    "parts_count": 19,
+    "boxes_count": 7,
+    "cylinders_count": 12,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 600,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": [
+      "body"
+    ]
+  },
+  "light_pendant_cluster": {
+    "asset_id": "light_pendant_cluster",
+    "category": "Architectural Lighting Systems",
+    "dimensions_m": [
+      1.1,
+      1.1,
+      1.4
+    ],
+    "parts_count": 21,
+    "boxes_count": 0,
+    "cylinders_count": 21,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 1092,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": []
+  },
+  "light_wall_washer_sconce": {
+    "asset_id": "light_wall_washer_sconce",
+    "category": "Architectural Lighting Systems",
+    "dimensions_m": [
+      0.15,
+      0.12,
+      0.45
+    ],
+    "parts_count": 8,
+    "boxes_count": 8,
+    "cylinders_count": 0,
+    "lofts_count": 0,
+    "base_unclipped_triangles": 90,
+    "materials": [
+      "brass_brushed"
+    ],
+    "finish_roles": []
+  }
+}
