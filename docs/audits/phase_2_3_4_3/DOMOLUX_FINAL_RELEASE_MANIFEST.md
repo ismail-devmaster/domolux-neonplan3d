@@ -8,8 +8,8 @@
 **Milestone:** Phase 2.3.4.3 — Final Release Authorization & Gate Closure  
 **Release Candidate Commit:** `7bb8d706f5798108d37fe1601c05d886daf9c96c`  
 **Release Branch:** `feature/domolux-phase-2-3-4-3-final-release-authorization`  
-**Overall Release Disposition:** **CONDITIONALLY_QUALIFIED FOR PRODUCTION DEPLOYMENT**  
-*(Pending Executive Project Authority Waiver for 111.7 ms Warm-up Frame & Physical Tablet Gate)*
+**Overall Release Disposition:** **CONDITIONALLY QUALIFIED — EXECUTIVE WAIVER APPROVED FOR THE TESTED INTEL HD 520 DESKTOP PROFILE**  
+*(Executive Performance Waiver Formally Approved by Project Authority on 2026-11-28; Physical Tablet & Staging Gates Preserved)*
 
 ---
 
@@ -59,7 +59,19 @@ The release candidate is evaluated and authorized across discrete hardware class
 | **Standard Deviation** | $\le 6.00$ ms | **4.905 ms** | **4.710 ms** | **PASS** |
 | **Benchmark Duration** | $\ge 1,800.0$ s | **1,800.03 s** | **1,500.02 s** | **PASS** |
 | **Maximum Frame Time** | $\le 100.00$ ms | **111.7 ms** (1 frame / 102,431) | **87.5 ms** (0 frames $> 87.5$ ms) | **Pop A: FAIL**<br>**Pop B: PASS** |
-| **Executive Waiver** | Project Authority Decision | Formal Request Submitted | N/A | **PENDING DECISION** |
+| **Executive Waiver** | Project Authority Decision | Approved on 2026-11-28 (Explicit Written Approval) | N/A | **APPROVED — LIMITED SCOPE** |
+
+#### Performance Waiver Summary & Governance
+- **Waiver Status:** **`APPROVED — LIMITED SCOPE`**
+- **Approval Date:** `2026-11-28`
+- **Approval Source:** Explicit written Project Authority approval provided on 2026-11-28.
+- **Historical Full-Session Technical Verdict:** **`FAIL`** (Retained permanently in audit record).
+- **Historical Maximum Frame Latency:** **`111.70 ms`** (1 frame out of 102,431 at second ~280 in Window 1).
+- **Original Maximum Frame Time Limit:** **`100.00 ms`**.
+- **Steady-State Maximum Frame Latency:** **`87.50 ms`** (**PASS**, 0 frames $>87.5$ ms across 85,797 frames / 25 min).
+- **Future Maximum Acceptance Threshold:** **`≤ 100.00 ms`** (Frozen, unrelaxed, and strictly mandatory for all future benchmarks).
+- **Authorized Desktop Profile:** Intel Core i3-6100U @ 2.30 GHz, Intel HD Graphics 520 (PCI `8086:1916`), Mesa 26.1.6-1, Linux x86_64, Chrome 149.
+- **Production Authorization:** **`PRODUCTION_DEPLOYMENT_AUTHORIZATION = NOT_GRANTED_BY_THIS_WAIVER`**.
 
 ---
 
@@ -89,8 +101,8 @@ The release candidate is evaluated and authorized across discrete hardware class
 
 ## 6. Official Release Restrictions
 
-1. **Restriction 1 (Performance Waiver):** General release authorization for desktop profiles requires the Project Authority's explicit approval of the executive waiver request for the single 111.7 ms warm-up frame.
+1. **Restriction 1 (Executive Performance Waiver Scope):** The executive performance waiver for the single 111.7 ms warm-up frame was approved on 2026-11-28 via explicit written Project Authority decision. This approval is strictly restricted to the tested Intel HD 520 desktop profile. Untested GPUs, physical tablets, and staging gates are not qualified. Future benchmarks remain strictly subject to the canonical $\le 100.00$ ms threshold.
 2. **Restriction 2 (Staging VM Deployment):** Gate `HASS-02` remains `NOT_VERIFIABLE` until a clean installation is verified on an isolated Home Assistant OS virtual machine.
 3. **Restriction 3 (Live Remote HACS):** Gate `HASS-03` remains `CONDITIONAL_PASS` (metadata/packaging verified, live remote download unverified).
 4. **Restriction 4 (Physical Tablets):** Gate `HW-01` remains `NOT_VERIFIABLE`. Wall tablets must default to Performance Tier; Presentation Tier is uncertified on physical tablets.
-5. **Restriction 5 (Zero Production Mutations):** No deployment to the production Home Assistant server is authorized by this manifest.
+5. **Restriction 5 (Zero Production Mutations):** No deployment to the production Home Assistant server is authorized by this manifest (`PRODUCTION_DEPLOYMENT_AUTHORIZATION = NOT_GRANTED_BY_THIS_WAIVER`).

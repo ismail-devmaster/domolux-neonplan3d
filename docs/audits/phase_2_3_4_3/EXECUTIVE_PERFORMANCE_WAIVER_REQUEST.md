@@ -5,7 +5,9 @@
 **Target Authority:** DOMOLUX Project Authority / Lead Architecture Board  
 **Author:** Antigravity (Independent Engineering Auditor)  
 **Date:** 2026-11-28  
-**Administrative Status:** **`PENDING PROJECT AUTHORITY DECISION`**  
+**Administrative Status:** **`APPROVED — LIMITED SCOPE EXECUTIVE WAIVER`**  
+**Approval Date:** 2026-11-28  
+**Approval Source:** Explicit written Project Authority approval provided on 2026-11-28  
 **Associated Release Commit:** `7bb8d706f5798108d37fe1601c05d886daf9c96c`  
 
 ---
@@ -96,18 +98,48 @@ To mitigate first-frame compilation hitches in production:
 
 ## 7. Expiration & Reassessment Conditions
 
-This waiver shall automatically expire and require reassessment upon:
-1. Any structural modification or refactoring of the PBR shader pipeline (`presentation-materials.ts`, `viewer3d.ts`).
-2. A major version upgrade of Three.js.
-3. Expanding the officially certified hardware matrix to low-power ARM tablet SoCs.
-4. Telemetry evidence demonstrating repeated frames $> 100\text{ ms}$ during steady-state operation.
+This approved waiver applies strictly to the identified release candidate commit `7bb8d706f5798108d37fe1601c05d886daf9c96c` and the documented hardware configuration unless superseded by a later formal decision. It is not a permanent universal relaxation of performance standards.
+
+The waiver shall automatically require formal engineering reassessment upon:
+1. Any structural modification or architectural change to rendering initialization.
+2. Substantial modification to shader compilation or material initialization behavior (`presentation-materials.ts`, `viewer3d.ts`).
+3. Changes to the supported browser or graphics-driver path.
+4. Changes to the officially qualified hardware profile.
+5. Any future benchmark recording another frame-time violation exceeding the canonical threshold.
+6. Material changes to the Tier 5 benchmark workload.
 
 ---
 
-## 8. Decision Required from the Project Authority
+## 8. Authoritative Project Authority Approval Record
 
-**Administrative Status:** `PENDING PROJECT AUTHORITY DECISION`
+**Administrative Decision:** **`APPROVED`**  
+**Decision Type:** Limited-Scope Executive Performance Waiver  
+**Approval Date:** 2026-11-28  
+**Approval Source:** Explicit written Project Authority approval provided on 2026-11-28.  
+**Prior State:** `PENDING PROJECT AUTHORITY DECISION` (Transitioned to `APPROVED` on 2026-11-28).
 
-The Project Authority is invited to review this dossier and provide an explicit determination:
-- **`[APPROVED]`**: Grants the narrowly scoped executive waiver for the single 111.7 ms warm-up frame on the tested desktop profile, enabling `CONDITIONALLY_QUALIFIED` release disposition.
-- **`[REJECTED]`**: Denies the waiver, requiring engine refactoring to eliminate the initial 111.7 ms compile spike before release authorization.
+### 8.1 Verbatim Approval Statement
+The DOMOLUX Project Authority explicitly approved the waiver in writing on 2026-11-28:
+
+> أوافق على الاستثناء التنفيذي المحدود للإطار الواحد 111.7ms، ضمن تكوين Intel HD 520 المختبر حصراً. أبقِ المعيار الأصلي 100ms سارياً على الاختبارات المستقبلية، ولا تعتبر الموافقة تأهيلاً للأجهزة اللوحية أو اعتماداً لبوابات النشر غير المختبرة.
+
+*(Official Faithful English Translation):*  
+> "I approve the limited executive waiver for the single 111.7 ms frame, strictly within the tested Intel HD 520 configuration. Keep the original 100 ms criterion in effect for future tests, and do not consider this approval as qualification for tablets or accreditation for unverified deployment gates."
+
+### 8.2 Definitive Scope of Approval
+- **Affected Deviation:** Exactly one 111.70 ms frame observed at second ~280 during Window 1 warm-up (initial shader compilation / JIT uniform buffer linking).
+- **Original Acceptance Threshold:** Maximum frame time $\le 100.00$ ms.
+- **Historical Technical Verdict:** The technical benchmark result remains **`FAIL — FULL-SESSION MAXIMUM FRAME TIME`** in the permanent audit record.
+- **Steady-State Result:** **`PASS`**, maximum latency 87.50 ms across 85,797 frames over 25 continuous minutes.
+- **Authorized Hardware Configuration:** Strictly the documented tested configuration:
+  - CPU: Intel Core i3-6100U @ 2.30 GHz (2 physical cores / 4 logical threads).
+  - GPU: Intel HD Graphics 520 (PCI ID `8086:1916`).
+  - Driver: Mesa 26.1.6-1.
+  - OS: Linux x86_64.
+  - Browser: Google Chrome 149.0.7827.200.
+  - Rendering: Hardware-accelerated WebGL 2.0.
+  - Workload: Documented Phase 2.3.4 Tier 5 benchmark (16 rooms, 256 furniture instances, 64 openings, ~86,400 triangles, 717 draw calls).
+- **Release Effect:** Narrowly scoped conditional release disposition exclusively for the tested Intel HD 520 desktop profile.
+- **Future Requirement:** The canonical threshold of **`≤ 100.00 ms` remains completely unchanged** and mandatory for all future benchmarks.
+- **Explicit Exclusions:** Untested desktop GPUs, mobile/ARM devices, low-power wall tablets, iPadOS devices, clean staging HAOS VM installation (`HASS-02`), live remote HACS workflow (`HASS-03`), and production deployment/writes (`HASS-PROD`).
+- **Production Authorization:** **`PRODUCTION_DEPLOYMENT_AUTHORIZATION = NOT_GRANTED_BY_THIS_WAIVER`**. The Project Authority's approval of the performance exception does not authorize production deployment or any write operations to Home Assistant.

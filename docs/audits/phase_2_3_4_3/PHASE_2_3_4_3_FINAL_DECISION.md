@@ -15,9 +15,8 @@
 
 Following comprehensive forensic investigation across Phases 2.3.4, 2.3.4.1, 2.3.4.2, and 2.3.4.3, the DOMOLUX NeonPlan 3D rendering engine and architectural packaging system is officially evaluated as:
 
-### **Overall Disposition: CONDITIONALLY_QUALIFIED FOR PRODUCTION DEPLOYMENT**
-*(Subject to Executive Waiver Approval for Single 111.7 ms Warm-up Frame & Physical Tablet Gate)*  
-*(Approved Scope: CONDITIONALLY QUALIFIED — TESTED INTEL HD 520 DESKTOP PROFILE)*
+### **Overall Disposition: CONDITIONALLY QUALIFIED — EXECUTIVE WAIVER APPROVED FOR THE TESTED INTEL HD 520 DESKTOP PROFILE**  
+*(Executive Performance Waiver Formally Approved by Project Authority on 2026-11-28; Physical Tablet & Staging Gates Preserved)*
 
 ---
 
@@ -27,7 +26,7 @@ Following comprehensive forensic investigation across Phases 2.3.4, 2.3.4.1, 2.3
 |:---|:---:|:---|
 | **Desktop Rendering Performance** | **PASS** | 56.91 average FPS over 30 continuous minutes in Tier 5 (16 rooms, 320 assets, 86,400 triangles). Well above $\ge 50.0\text{ FPS}$ target. |
 | **Tail Latency (P90 / P95 / P99)** | **PASS** | P90 = 20.9 ms ($\le 25$ ms), P95 = 25.5 ms ($\le 30$ ms), P99 = 40.2 ms ($\le 50$ ms). |
-| **Full-Session Max Frame Time** | **FAIL (PENDING WAIVER)** | Exactly 1 frame out of 102,431 ($0.000976\%$) measured 111.7 ms during Window 1 warm-up (initial shader compilation/JIT priming). |
+| **Full-Session Max Frame Time** | **FAIL (WAIVER APPROVED)** | Exactly 1 frame out of 102,431 ($0.000976\%$) measured 111.7 ms during Window 1 warm-up. Limited-scope executive waiver formally approved in writing by Project Authority on 2026-11-28 for tested desktop profile. |
 | **Steady-State Max Frame Time** | **PASS** | Across the final 25 continuous minutes (85,797 frames), maximum latency never exceeded 87.5 ms ($100\%$ compliant with $\le 100$ ms). |
 | **Memory & Object Lifecycle** | **PASS** | Three.js object counters remained completely flat ($24\to 24$ geometries, $20\to 20$ textures, $\Delta=0$). Net heap drift +2.40 MB / 30 min (0.08 MB/min). |
 | **Thermal & Clock Telemetry** | **PASS** | Package temp 43.0°C; all CPU threads locked at 2.30 GHz flat. Throughput improved by +1.87 FPS from Window 1 to Window 6. |
@@ -42,11 +41,24 @@ Following comprehensive forensic investigation across Phases 2.3.4, 2.3.4.1, 2.3
 
 ---
 
-## 3. The Single Pending Decision for the Project Authority
+## 3. Formal Executive Waiver Decision Record
 
-All engineering investigations are closed. The only remaining external decision is for the Project Authority to review [EXECUTIVE_PERFORMANCE_WAIVER_REQUEST.md](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_3_4_3/EXECUTIVE_PERFORMANCE_WAIVER_REQUEST.md) and answer:
+On 2026-11-28, the DOMOLUX Project Authority formally issued explicit written approval for the executive performance waiver:
 
-> **Do you approve the narrowly scoped executive waiver for the single 111.7 ms warm-up frame on the tested Intel HD 520 desktop profile?**
+> أوافق على الاستثناء التنفيذي المحدود للإطار الواحد 111.7ms، ضمن تكوين Intel HD 520 المختبر حصراً. أبقِ المعيار الأصلي 100ms سارياً على الاختبارات المستقبلية، ولا تعتبر الموافقة تأهيلاً للأجهزة اللوحية أو اعتماداً لبوابات النشر غير المختبرة.
 
-- **Approval Effect:** Authorizes general release for hardware-accelerated desktop/workstation environments.
-- **Scope Limits:** The waiver applies strictly to the tested desktop profile and does not alter the canonical 100 ms limit, erase the historical test failure, or authorize untested tablets.
+*(Official Faithful English Translation):*  
+> "I approve the limited executive waiver for the single 111.7 ms frame, strictly within the tested Intel HD 520 configuration. Keep the original 100 ms criterion in effect for future tests, and do not consider this approval as qualification for tablets or accreditation for unverified deployment gates."
+
+### 3.1 Definitive Governance Tenets of the Approved Waiver
+1. **Decision Date:** Approved in writing on **2026-11-28** by the DOMOLUX Project Authority.
+2. **Singular Deviation Scope:** The approval covers **exactly one 111.7 ms warm-up frame** recorded at second ~280 during Window 1 initial orbit.
+3. **Hardware Profile Restriction:** The approval applies **strictly to the tested Intel HD 520 desktop profile** (Intel Core i3-6100U, Mesa 26.1.6-1, Linux x86_64, Chrome 149, WebGL 2.0).
+4. **Permanent Technical Failure Record:** The original technical verdict remains **`FAIL — FULL-SESSION MAXIMUM FRAME TIME`** in the permanent benchmark record; the historical data is not erased or reclassified as a technical pass.
+5. **Immutable Future Criterion:** The canonical **$\le 100.00$ ms maximum threshold remains mandatory and unrelaxed** for all future benchmark evaluations.
+6. **Conditional Release Disposition:** The tested desktop profile receives a **conditional release disposition** based on the approved waiver.
+7. **Untested Hardware Exclusion:** Untested desktop/laptop GPUs are **not directly qualified**; expected compatible under standard WebGL 2.0 conformance.
+8. **Physical Tablet Gate Unchanged:** Physical wall-mounted tablets remain **`NOT_VERIFIABLE`** (`HW-01`), with mandatory operational restriction enforcing Performance Tier default.
+9. **Clean Staging VM Gate Unchanged:** Clean staging HAOS VM installation remains **`NOT_VERIFIABLE`** (`HASS-02`).
+10. **Live Remote HACS Gate Unchanged:** Live remote HACS download and installation remain **`CONDITIONAL_PASS (PACKAGING ONLY)`** (`HASS-03`).
+11. **Production Deployment Prohibition:** The waiver does **NOT** authorize production deployment, live service restarts, or any write operations to Home Assistant (`PRODUCTION_DEPLOYMENT_AUTHORIZATION = NOT_GRANTED_BY_THIS_WAIVER`). All production environments remain strictly Read-Only and protected projects remain pristine ($0\text{ mutations}$).
