@@ -9,14 +9,36 @@ import {
 
 const textureCache = new Map<string, Texture>();
 
-/** Base path for NeonPlan textures in production and dev environments. */
-let textureBasePath = "textures/";
+/** Determines the default base path for NeonPlan textures depending on runtime environment. */
+function resolveDefaultBasePath(): string {
+  if (typeof window !== "undefined" && (window as unknown as { __NEONPLAN3D_TEXTURE_BASE__?: string }).__NEONPLAN3D_TEXTURE_BASE__) {
+    const p = (window as unknown as { __NEONPLAN3D_TEXTURE_BASE__: string }).__NEONPLAN3D_TEXTURE_BASE__;
+    return p.endsWith("/") ? p : `${p}/`;
+  }
+  try {
+    if (typeof import.meta !== "undefined" && import.meta.url) {
+      return new URL("textures/", import.meta.url).href;
+    }
+  } catch {
+    // fallback below
+  }
+  if (typeof window !== "undefined" && window.location) {
+    return "/neonplan3d_static/textures/";
+  }
+  return "textures/";
+}
+
+/** Configured base path for NeonPlan textures in production and dev environments. */
+let textureBasePath: string | null = null;
 
 export function setTextureBasePath(path: string): void {
   textureBasePath = path.endsWith("/") ? path : `${path}/`;
 }
 
 export function getTextureBasePath(): string {
+  if (!textureBasePath) {
+    textureBasePath = resolveDefaultBasePath();
+  }
   return textureBasePath;
 }
 
@@ -30,14 +52,16 @@ export function loadPbrTexture(
     sRGB?: boolean;
     repeat?: [number, number];
     anisotropy?: number;
+    materialId?: string;
   } = {}
 ): Texture {
-  const { sRGB = false, repeat = [1, 1], anisotropy = 4 } = options;
+  const { sRGB = false, repeat = [1, 1], anisotropy = 4, materialId } = options;
   const cacheKey = `${filename}_${sRGB}_${repeat[0]}x${repeat[1]}`;
   const cached = textureCache.get(cacheKey);
   if (cached) return cached;
 
-  const url = `${textureBasePath}${filename}`;
+  const basePath = getTextureBasePath();
+  const url = `${basePath}${filename}`;
 
   // Headless / Node.js test environment check
   if (typeof window === "undefined" || typeof Image === "undefined") {
@@ -59,8 +83,8 @@ export function loadPbrTexture(
     },
     undefined,
     () => {
-      // If network load fails (e.g. in offline dev), generate a simple canvas fallback
-      console.warn(`[NeonPlan3D] Texture not found at ${url}, falling back.`);
+      // Diagnostic log for asset debugging in development / staging
+      console.warn(`[NeonPlan3D] Texture not found at ${url} (material: ${materialId ?? "pbr"}, map: ${filename}).`);
     }
   );
 

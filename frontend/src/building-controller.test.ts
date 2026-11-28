@@ -127,3 +127,35 @@ test("an edit made on an older plan does not overwrite one saved elsewhere meanw
   assert.equal(plans.main.revision, 3);
   c.hostDisconnected();
 });
+
+test("packs live synchronization: receives WebSocket pack update without reload", async () => {
+  (globalThis as { window?: unknown }).window ??= new EventTarget();
+  const { hass, subs } = fakeHass();
+  const c = new BuildingController(host() as never);
+  c.setHass(hass);
+  c.hostConnected();
+  await new Promise((r) => setTimeout(r, 10));
+
+  const packSub = subs.find((s) => s.msg.type === "neonplan3d/packs/subscribe");
+  assert.ok(packSub, "Must subscribe to neonplan3d/packs/subscribe");
+
+  // Initial state has empty packs
+  assert.equal(c.packs.length, 0);
+
+  // Deliver a live WebSocket packs event
+  const newPack = {
+    id: "domolux_desk",
+    name: "DOMOLUX Desk Pilot",
+    publisher: "DOMOLUX",
+    licensee: null,
+    items: [{ id: "desk", name: "Executive Desk", kind: "desk", parts: [] }],
+  };
+  packSub.cb({ packs: [newPack] });
+
+  // Verify live state updated immediately
+  assert.equal(c.packs.length, 1);
+  assert.equal(c.packs[0].id, "domolux_desk");
+  assert.equal(c.packs[0].items.length, 1);
+
+  c.hostDisconnected();
+});

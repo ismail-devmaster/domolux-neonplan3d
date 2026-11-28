@@ -97,8 +97,12 @@
       const notifyPlans = () => {
         for (const [cb, m] of listeners) if (m?.type === "neonplan3d/plans/subscribe") cb(planList());
       };
+      const notifyPacks = async () => {
+        const pk = await previewPacks();
+        for (const [cb, m] of listeners) if (m?.type === "neonplan3d/packs/subscribe") cb({ packs: pk });
+      };
       const notifyBuilding = (plan, rev) => {
-        for (const [cb, m] of listeners) if (m?.type !== "neonplan3d/plans/subscribe" && ((m?.plan ?? "main") === plan || m?.plan === "*")) cb({ revision: rev, plan });
+        for (const [cb, m] of listeners) if (m?.type !== "neonplan3d/plans/subscribe" && m?.type !== "neonplan3d/packs/subscribe" && ((m?.plan ?? "main") === plan || m?.plan === "*")) cb({ revision: rev, plan });
       };
       // off like on a fresh installation; the screenshots switch it on through the editor
       const diag = { enabled: false };
@@ -154,6 +158,9 @@
         connection: {
           async subscribeMessage(cb, msg) {
             listeners.set(cb, msg);
+            if (msg.type === "neonplan3d/packs/subscribe") {
+              void previewPacks().then((pk) => cb({ packs: pk }));
+            }
             return async () => listeners.delete(cb);
           },
         },
@@ -338,11 +345,15 @@
               // the preview cannot check signatures: a file with a payload counts as valid
               const data = JSON.parse(msg.pack);
               if (!data.payload || !data.signature) throw { code: "unsigned", message: "unsigned" };
-              importedPacks = [...importedPacks.filter((p) => p.id !== data.payload.id), data.payload];
+              if (importedPacks === null) await previewPacks();
+              importedPacks = [...(importedPacks ?? []).filter((p) => p.id !== data.payload.id), data.payload];
+              void notifyPacks();
               return { id: data.payload.id, name: data.payload.name, publisher: data.payload.publisher, licensee: data.payload.licensee ?? null, items: data.payload.items.length };
             }
             case "neonplan3d/packs/remove":
-              importedPacks = importedPacks.filter((p) => p.id !== msg.pack_id);
+              if (importedPacks === null) await previewPacks();
+              importedPacks = (importedPacks ?? []).filter((p) => p.id !== msg.pack_id);
+              void notifyPacks();
               return null;
             case "neonplan3d/previews/get": {
               // the shop's furniture previews: a local copy next to the preview if there is one, else none
