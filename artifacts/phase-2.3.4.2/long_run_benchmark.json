@@ -1,0 +1,232 @@
+{
+  "timestamp": "2026-11-28T18:13:53.985Z",
+  "phase": "2.3.4",
+  "sessionType": "30-Minute Sustained Continuous Tier 5 Benchmark",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz (2 Cores / 4 Threads, 15W TDP)",
+    "gpu": "Intel Corporation Skylake-U GT2 [HD Graphics 520] [8086:1916] (rev 07)",
+    "driver": "Mesa 26.1.6-1 (Mesa DRI Skylake GT2, OpenGL 4.6 Compatibility)",
+    "unmaskedRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 520 (SKL GT2), OpenGL 4.6)",
+    "ramBytes": 8159670272,
+    "ramDisplay": "7.6 GiB",
+    "os": "Linux 6.19.14+kali-amd64 (x86_64)",
+    "display": ":0 (X11)"
+  },
+  "workloadTier": {
+    "tier": 5,
+    "id": "tier5_extreme_stress",
+    "rooms": 16,
+    "furniture": 256,
+    "openings": 64,
+    "totalAssets": 320,
+    "triangles": 86400,
+    "drawCalls": 717,
+    "furnitureGroups": 512,
+    "frameGroups": 160
+  },
+  "draw_call_scaling_curve": {
+    "tier_0": {
+      "drawCalls": 17,
+      "triangles": 1588,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 2,
+      "furniture": 1,
+      "openings": 1
+    },
+    "tier_1": {
+      "drawCalls": 18,
+      "triangles": 2496,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 12,
+      "furniture": 8,
+      "openings": 4
+    },
+    "tier_2": {
+      "drawCalls": 24,
+      "triangles": 5046,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 42,
+      "furniture": 30,
+      "openings": 12
+    },
+    "tier_3": {
+      "drawCalls": 30,
+      "triangles": 7694,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 84,
+      "furniture": 66,
+      "openings": 18
+    },
+    "tier_4": {
+      "drawCalls": 38,
+      "triangles": 13430,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 170,
+      "furniture": 140,
+      "openings": 30
+    },
+    "tier_5": {
+      "drawCalls": 50,
+      "triangles": 24180,
+      "furnMeshGroups": 0,
+      "framesMeshGroups": 0,
+      "totalAssets": 320,
+      "furniture": 256,
+      "openings": 64
+    }
+  },
+  "warmup_seconds": 10,
+  "target_duration_seconds": 1800,
+  "actual_duration_seconds": 1800,
+  "total_frames_rendered": 102431,
+  "overall_statistics": {
+    "avgFps": 56.91,
+    "avgFrameTimeMs": 17.573,
+    "medianFrameTimeMs": 16.7,
+    "minFrameTimeMs": 3.2,
+    "maxFrameTimeMs": 111.7,
+    "p90FrameTimeMs": 20.9,
+    "p95FrameTimeMs": 25.5,
+    "p99FrameTimeMs": 40.2,
+    "stdDevMs": 4.905,
+    "longestDegradationMs": 434.3,
+    "distribution": {
+      "le16ms_count": 50520,
+      "le16ms_pct": 49.32,
+      "range16to20ms_count": 38768,
+      "range16to20ms_pct": 37.85,
+      "range20to33ms_count": 10982,
+      "range20to33ms_pct": 10.72,
+      "gt33ms_count": 2161,
+      "gt33ms_pct": 2.11,
+      "gt50ms_count": 288,
+      "gt50ms_pct": 0.28,
+      "gt100ms_count": 1,
+      "gt100ms_pct": 0
+    }
+  },
+  "time_windows_5min": [
+    {
+      "windowIndex": 1,
+      "durationMs": 300007.6999999997,
+      "framesCount": 16634,
+      "avgFps": 55.45,
+      "avgFrameTimeMs": 18.036,
+      "p50FrameTimeMs": 16.8,
+      "p90FrameTimeMs": 23.2,
+      "p95FrameTimeMs": 28.7,
+      "p99FrameTimeMs": 42.6,
+      "minFrameTimeMs": 3.7,
+      "maxFrameTimeMs": 111.7,
+      "gt16msCount": 8736,
+      "gt33msCount": 482
+    },
+    {
+      "windowIndex": 2,
+      "durationMs": 300001.4000000004,
+      "framesCount": 17138,
+      "avgFps": 57.13,
+      "avgFrameTimeMs": 17.505,
+      "p50FrameTimeMs": 16.7,
+      "p90FrameTimeMs": 20.7,
+      "p95FrameTimeMs": 25.3,
+      "p99FrameTimeMs": 38.4,
+      "minFrameTimeMs": 4.4,
+      "maxFrameTimeMs": 87.5,
+      "gt16msCount": 8730,
+      "gt33msCount": 319
+    },
+    {
+      "windowIndex": 3,
+      "durationMs": 300006.6999999997,
+      "framesCount": 17181,
+      "avgFps": 57.27,
+      "avgFrameTimeMs": 17.462,
+      "p50FrameTimeMs": 16.7,
+      "p90FrameTimeMs": 20.5,
+      "p95FrameTimeMs": 24.5,
+      "p99FrameTimeMs": 39.4,
+      "minFrameTimeMs": 5.1,
+      "maxFrameTimeMs": 65.9,
+      "gt16msCount": 8641,
+      "gt33msCount": 314
+    },
+    {
+      "windowIndex": 4,
+      "durationMs": 300002.1999999997,
+      "framesCount": 17210,
+      "avgFps": 57.37,
+      "avgFrameTimeMs": 17.432,
+      "p50FrameTimeMs": 16.6,
+      "p90FrameTimeMs": 20.2,
+      "p95FrameTimeMs": 24.2,
+      "p99FrameTimeMs": 39.4,
+      "minFrameTimeMs": 3.2,
+      "maxFrameTimeMs": 79.1,
+      "gt16msCount": 8549,
+      "gt33msCount": 318
+    },
+    {
+      "windowIndex": 5,
+      "durationMs": 300010.7000000002,
+      "framesCount": 17073,
+      "avgFps": 56.91,
+      "avgFrameTimeMs": 17.572,
+      "p50FrameTimeMs": 16.7,
+      "p90FrameTimeMs": 20.6,
+      "p95FrameTimeMs": 25.6,
+      "p99FrameTimeMs": 40.7,
+      "minFrameTimeMs": 4.8,
+      "maxFrameTimeMs": 69.1,
+      "gt16msCount": 8636,
+      "gt33msCount": 394
+    },
+    {
+      "windowIndex": 6,
+      "durationMs": 299999.7999999998,
+      "framesCount": 17195,
+      "avgFps": 57.32,
+      "avgFrameTimeMs": 17.446,
+      "p50FrameTimeMs": 16.7,
+      "p90FrameTimeMs": 20.4,
+      "p95FrameTimeMs": 24.2,
+      "p99FrameTimeMs": 40.1,
+      "minFrameTimeMs": 3.3,
+      "maxFrameTimeMs": 74.8,
+      "gt16msCount": 8619,
+      "gt33msCount": 334
+    }
+  ],
+  "thermal_degradation_comparison": {
+    "window1_initial_5min": {
+      "fps": 55.45,
+      "meanMs": 18.036,
+      "p95Ms": 28.7
+    },
+    "window6_final_5min": {
+      "fps": 57.32,
+      "meanMs": 17.446,
+      "p95Ms": 24.2
+    },
+    "fpsDelta": 1.87,
+    "frameTimeDeltaMs": -0.59,
+    "p95DeltaMs": -4.5,
+    "significantDegradationDetected": false,
+    "conclusion": "Negligible thermal or GC degradation; performance sustained stably across 30 minutes."
+  },
+  "resource_lifecycle": {
+    "initialGeometries": 24,
+    "finalGeometries": 24,
+    "geometryGrowth": 0,
+    "initialTextures": 20,
+    "finalTextures": 20,
+    "textureGrowth": 0,
+    "leaksDetected": false
+  },
+  "js_errors": []
+}

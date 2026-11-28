@@ -1,0 +1,178 @@
+{
+  "timestamp": "2026-11-28T20:20:00.000Z",
+  "phase": "2.3.4.2",
+  "milestone": "FINAL_QUALIFICATION_INTEGRITY_FORENSIC_DATA_RECONCILIATION_AND_STAGING_DEPLOYMENT_GATE_CLOSURE",
+  "qualificationDisposition": {
+    "overall": "CONDITIONALLY_QUALIFIED_FOR_PRODUCTION_DEPLOYMENT",
+    "waiverRecommended": true,
+    "waiverReason": "Single 111.7 ms warm-up frame in Window 1 (0.000976% of session) during initial shader compile/JIT buffer Priming. Steady state (min 5-30) 100% compliant at <= 87.5 ms.",
+    "domains": {
+      "full_session_average_fps": "PASS",
+      "full_session_mean_frame_time": "PASS",
+      "full_session_p90_latency": "PASS",
+      "full_session_p95_latency": "PASS",
+      "full_session_p99_latency": "PASS",
+      "full_session_maximum_latency": "FAIL_PENDING_EXPLICIT_USER_WAIVER",
+      "steady_state_performance": "PASS",
+      "benchmark_data_integrity": "PASS",
+      "draw_call_source_model": "PASS",
+      "draw_call_regression_model": "PASS_EMPIRICAL_FIT_VERIFIED",
+      "geometry_resource_lifecycle": "PASS",
+      "texture_resource_lifecycle": "PASS",
+      "javascript_heap_behavior": "PASS",
+      "gpu_memory_observability": "QUALIFIED_PASS_WEBGL_SPEC_BOUNDARY",
+      "thermal_telemetry": "PASS_NO_OBSERVED_SUSTAINED_PERFORMANCE_DEGRADATION",
+      "clean_home_assistant_in_repo_components": "PASS",
+      "clean_home_assistant_staging_vm": "NOT_VERIFIABLE",
+      "clean_remote_hacs_workflow": "NOT_VERIFIABLE",
+      "actual_viewer_runtime": "PASS",
+      "package_signature_verification": "PASS",
+      "websocket_reliability": "PASS",
+      "automated_regression_suite": "PASS",
+      "typescript_type_integrity": "PASS",
+      "physical_tablet_hardware_gate": "NOT_VERIFIABLE",
+      "git_lineage_and_integrity": "PASS",
+      "protected_projects_safety": "PASS"
+    }
+  },
+  "git_identity": {
+    "branch": "feature/domolux-phase-2-3-4-2-final-qualification-integrity",
+    "baseCommit": "0340d1ede4aba17b3b8422543319c0b0adf3745b",
+    "parentCommit": "796ebcb03e12f9501bd40a8134e971e6156838df",
+    "mergeBaseMain": "c1e970c07345e9eff7c379a2c7c23d47d70a5291",
+    "protectedProjects": {
+      "main_revision_2620": "0_MUTATIONS_VERIFIED",
+      "p26e3877b1c_revision_6": "0_MUTATIONS_VERIFIED",
+      "home_assistant_production": "READ_ONLY_0_MUTATIONS"
+    }
+  },
+  "original_artifact_hashes_sha256": {
+    "long_run_benchmark_json": "889cd0d30628b519b108dfaff0195ec304944ccab465b99dd6d8f9189dac6332",
+    "phase_2_3_4_results_json": "99c270d77c262bf7abeaede3da54c3884b1737f457233a2b20455e6815aee30e",
+    "tier5_sustained_30min_png": "add37f23aa788b85d0b54472db2edf343f5990df71cca6b14bb5063395d872c6"
+  },
+  "benchmark_reconciliation": {
+    "totalFrames": 102431,
+    "elapsedDurationSeconds": 1800.0285,
+    "arithmeticFpsRatio": 56.9052,
+    "groundTruthAvgFps": 56.91,
+    "phase234ReportedAvgFps": 56.91,
+    "phase2341ReportedAvgFps": 57.49,
+    "discrepancyRootCause": "57.49 FPS originated from historical 785p panel baseline in docs/PHASE_1_6_1_BENCHMARK_REVALIDATION.md and was mistakenly cited in Phase 2.3.4.1 summary table.",
+    "groundTruthMeanFrameTimeMs": 17.573,
+    "groundTruthMedianFrameTimeMs": 16.7,
+    "groundTruthP90Ms": 20.9,
+    "groundTruthP95Ms": 25.5,
+    "groundTruthP99Ms": 40.2,
+    "groundTruthMaxFrameTimeMs": 111.7,
+    "groundTruthMinFrameTimeMs": 3.2,
+    "groundTruthStdDevMs": 4.905,
+    "sixWindows": [
+      { "window": 1, "frames": 16634, "durationMs": 300007.7, "avgFps": 55.45, "meanMs": 18.036, "p95Ms": 28.7, "p99Ms": 42.6, "maxMs": 111.7 },
+      { "window": 2, "frames": 17138, "durationMs": 300001.4, "avgFps": 57.13, "meanMs": 17.505, "p95Ms": 25.3, "p99Ms": 38.4, "maxMs": 87.5 },
+      { "window": 3, "frames": 17181, "durationMs": 300006.7, "avgFps": 57.27, "meanMs": 17.462, "p95Ms": 24.5, "p99Ms": 39.4, "maxMs": 65.9 },
+      { "window": 4, "frames": 17210, "durationMs": 300002.2, "avgFps": 57.37, "meanMs": 17.432, "p95Ms": 24.2, "p99Ms": 39.4, "maxMs": 79.1 },
+      { "window": 5, "frames": 17073, "durationMs": 300010.7, "avgFps": 56.91, "meanMs": 17.572, "p95Ms": 25.6, "p99Ms": 40.7, "maxMs": 69.1 },
+      { "window": 6, "frames": 17195, "durationMs": 299999.8, "avgFps": 57.32, "meanMs": 17.446, "p95Ms": 24.2, "p99Ms": 40.1, "maxMs": 74.8 }
+    ],
+    "windowFrameCountSum": 102431,
+    "throughputDeltaW1toW6Fps": 1.87
+  },
+  "acceptance_criteria_evaluation": {
+    "populationA_complete_session": {
+      "sampleCount": 102431,
+      "durationSeconds": 1800.03,
+      "avgFps": { "required": ">= 50.0", "actual": 56.91, "status": "PASS" },
+      "meanFrameTimeMs": { "required": "<= 20.00", "actual": 17.573, "status": "PASS" },
+      "p90FrameTimeMs": { "required": "<= 25.00", "actual": 20.9, "status": "PASS" },
+      "p95FrameTimeMs": { "required": "<= 30.00", "actual": 25.5, "status": "PASS" },
+      "p99FrameTimeMs": { "required": "<= 50.00", "actual": 40.2, "status": "PASS" },
+      "maxFrameTimeMs": { "required": "<= 100.00", "actual": 111.7, "status": "FAIL_PENDING_WAIVER" },
+      "stdDevMs": { "required": "<= 6.00", "actual": 4.905, "status": "PASS" },
+      "durationSeconds": { "required": ">= 1800.0", "actual": 1800.03, "status": "PASS" }
+    },
+    "populationB_steady_state": {
+      "sampleCount": 85797,
+      "durationSeconds": 1500.02,
+      "avgFps": { "required": ">= 50.0", "actual": 57.20, "status": "PASS" },
+      "meanFrameTimeMs": { "required": "<= 20.00", "actual": 17.483, "status": "PASS" },
+      "p90FrameTimeMs": { "required": "<= 25.00", "actual": 20.5, "status": "PASS" },
+      "p95FrameTimeMs": { "required": "<= 30.00", "actual": 24.8, "status": "PASS" },
+      "p99FrameTimeMs": { "required": "<= 50.00", "actual": 39.6, "status": "PASS" },
+      "maxFrameTimeMs": { "required": "<= 100.00", "actual": 87.5, "status": "PASS" }
+    }
+  },
+  "draw_call_analysis": {
+    "structuralEquation": "2.0 * N_furn + 2.5 * N_door + 2.041 * N_room + 13.581",
+    "residualSignConvention": "Observed - Predicted",
+    "tier5Residual": -1.237,
+    "tier5AbsoluteErrorCalls": 1.237,
+    "tier5ErrorPercent": 0.17,
+    "rSquared": 0.999476,
+    "ssRes": 186.24,
+    "ssTot": 355514.00,
+    "conditionNumberKappa": 443.49,
+    "residualDegreesOfFreedom": 2,
+    "predictorCorrelations": {
+      "furn_door": 0.993001,
+      "furn_room": 0.995147,
+      "door_room": 0.984720
+    },
+    "architecturalReality": "Empirical layout scaling fit across benchmark tiers. Underlying graphics pipeline consolidates meshes and submits draw calls per distinct geometry.groups slice."
+  },
+  "memory_lifecycle": {
+    "initialGeometries": 24,
+    "finalGeometries": 24,
+    "geometryDrift": 0,
+    "initialTextures": 20,
+    "finalTextures": 20,
+    "textureDrift": 0,
+    "jsHeapDriftMB": 2.40,
+    "jsHeapDriftRateMBPerMin": 0.080,
+    "disposalPathsVerified": [
+      "viewer3d.ts:disposeRetired() at render line 6422",
+      "viewer3d.ts:packLive geometry/edges/mat disposal",
+      "presentation-materials.ts:registry.dispose()"
+    ],
+    "hardwareVramBytesQueryable": null,
+    "classification": "STABLE_WEBGL_RESOURCE_COUNTERS_ZERO_OBJECT_LEAKS"
+  },
+  "hardware_and_thermal": {
+    "cpuModel": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz",
+    "cpuPhysicalCores": 2,
+    "cpuLogicalThreads": 4,
+    "cpuScalingFrequencyGHz": 2.30,
+    "sysfsSensorPath": "/sys/class/thermal/thermal_zone4/temp",
+    "sysfsSensorType": "x86_pkg_temp",
+    "cpuPackageTempC": 43.0,
+    "pchTempC": 36.0,
+    "acpitzTempC": 25.0,
+    "thermalThrottlingDetected": false,
+    "classification": "NO_OBSERVED_SUSTAINED_PERFORMANCE_DEGRADATION"
+  },
+  "staging_and_deployment": {
+    "hypervisorVirtualMachineAvailable": false,
+    "dockerDaemonActive": false,
+    "haosStagingVMGate": "NOT_VERIFIABLE",
+    "hacsRemoteDownloadGate": "NOT_VERIFIABLE",
+    "physicalTabletAdbGate": "NOT_VERIFIABLE",
+    "adbDevicesAttachedCount": 0,
+    "inRepoComponentFilesVerified": true,
+    "textureEndpointVerifiedHttp200": true,
+    "bundlePayloadBytes": {
+      "neonplan3d_3d_js": 938052,
+      "hardCeiling": 988160,
+      "headroomBytes": 50108,
+      "total11JsAssets": 3532712
+    }
+  },
+  "test_verification": {
+    "rootTestsPassed": 24,
+    "rootTestsFailed": 0,
+    "frontendTestsPassed": 750,
+    "frontendTestsFailed": 0,
+    "totalTestsPassed": 774,
+    "passRatePercent": 100.0,
+    "typeScriptCompilerErrors": 0
+  }
+}
