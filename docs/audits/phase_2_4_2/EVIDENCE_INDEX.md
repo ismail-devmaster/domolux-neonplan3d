@@ -19,6 +19,7 @@
 | `SCENE_PERFORMANCE_EVIDENCE.md` | 60 Hz vsync quantization analysis, Scene A/B P95 investigation, verdicts | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/SCENE_PERFORMANCE_EVIDENCE.md) |
 | `PBR_PROJECTION_IMPLEMENTATION_AUDIT.md` | Source proof of Dominant-Axis Planar Box Projection vs true triplanar mapping | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/PBR_PROJECTION_IMPLEMENTATION_AUDIT.md) |
 | `PACKAGE_FREEZE_MANIFEST.md` | Frozen package properties, SHA-256 digest, 51,525-byte canonical payload | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/PACKAGE_FREEZE_MANIFEST.md) |
+| `FINAL_MATHEMATICAL_RECONCILIATION_ADDENDUM.md` | Mathematical reconciliation, loft/cylinder geometry rules, historical delta audit | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/FINAL_MATHEMATICAL_RECONCILIATION_ADDENDUM.md) |
 | `EXTERNAL_SIGNING_HANDOFF.md` | Precise cryptographic Ed25519 signing handoff for custodian of `d08c59237e4f` | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/EXTERNAL_SIGNING_HANDOFF.md) |
 | `EVIDENCE_INDEX.md` | Master evidence index | [Link](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/EVIDENCE_INDEX.md) |
 

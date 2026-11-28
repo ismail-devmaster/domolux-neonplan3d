@@ -38,18 +38,20 @@ $$\mathbf{ENGINEERING\ CLOSURE\ APPROVED\ WITH\ DOCUMENTED\ LIMITATIONS}$$
 
 ### 2.2 Workstream B: Exact Triangle & Primitive Accounting
 - **Arithmetic Inconsistencies Resolved:** The true primitive breakdown across the 20 assets was proven to be **223 boxes**, **123 cylinders**, and **12 lofts** (totaling exactly 358 parts).
-- **Exact Base Triangles:** Accounting for Three.js grounded box bottom-face culling ($y_0 \le 0.05$) and 14-segment cylinder caps ($52\text{ tris}$), the exact unclipped base triangle count is **8,960 triangles** (disproving the 6,552 heuristic).
-- **Scene D Furniture Buffer:** In the master gallery with section-cut caps at $1.4\text{ m}$ height, `furnMesh` contains **9,562 triangles**.
+- **Mathematical Reconciliation:** As detailed in [FINAL_MATHEMATICAL_RECONCILIATION_ADDENDUM.md](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/FINAL_MATHEMATICAL_RECONCILIATION_ADDENDUM.md), the nominal heuristic formula $223 \times 12 + 123 \times 48 + 12 \times 32$ mathematically equals **8,964** (the figure 8,960 in earlier text was a transcription error where $12 \times 32$ was written as 380).
+- **Exact Code-Generated Base Triangles:** Implementing the true Three.js generator rules ($n=14$ cylinder segments, box bottom-face culling at $y_0 \le 0.05$, and 10 triangles per loft) yields exactly **8,940 triangles** at runtime (with 8,960 reconciled as an intermediate test approximation differing by $+24$ on lofts and $-4$ on the lying cylinder).
+- **Scene D Furniture Buffer:** In the master gallery with section-cut caps at $1.4\text{ m}$ height, `furnMesh` contains **9,562 triangles** in memory.
 
 ### 2.3 Workstream C: Scene D Full-Scene Accounting & P95 Investigation
 - **The 836-Triangle Residual Solved:** By intercepting every call to `renderer.renderBufferDirect`, every triangle in Scene D was accounted for:
   - `floorView.floorMesh`: 10 triangles (slab base + parquet finish)
   - `floorView.wallMesh`: 80 triangles
   - `floorView.lampMesh`: 2,184 triangles (architectural lighting casings and diffusers)
-  - `floorView.furnMesh`: 6,930 triangles drawn in view (9,562 total in BufferGeometry)
+  - `floorView.furnMesh`: 6,930 triangles drawn in view (9,562 total stored in BufferGeometry)
   - Auxiliary room environment & backdrop: 1,294 triangles across 11 draw calls
   - Total Mesh Triangles: **10,498 triangles** (matching `renderer.info.render.triangles` exactly).
-- **Scene A/B P95 Verdict:** Preserving canonical thresholds without modification, Scenes A and B are honestly classified as **FAIL on the P95 criterion** ($33.3\text{ ms} > 30.0\text{ ms}$), caused by 60 Hz display quantization ($16.67\text{ ms} \rightarrow 33.33\text{ ms}$) and initial JIT warm-up during short 60s runs. Scene D achieved **PASS FOR REPORTED METRICS ONLY** ($P95 = 16.8\text{ ms}$, avg FPS 59.2, zero frames $> 100\text{ ms}$), with full 30-minute sustained performance qualification recorded as **NOT ESTABLISHED BY THIS REPORT**.
+- **Historical Delta (10,488 vs. 10,498):** The delta of $+5$ draw calls and $+10$ triangles from Phase 2.4.1 is classified as **NOT_VERIFIABLE** from historical evidence alone, as original Phase 2.4.1 records only preserved aggregate counters.
+- **Scene A/B P95 Verdict:** Preserving canonical thresholds without modification, Scenes A and B are honestly classified as **FAIL on the P95 criterion** ($33.3\text{ ms} > 30.0\text{ ms}$). Proposed explanations (60 Hz hardware VSync quantization, V8 JIT compilation, and initial shader compilation warm-up) are classified as **plausible causal hypotheses**, not proven facts. Scene D achieved **PASS FOR REPORTED METRICS ONLY** ($P95 = 16.8\text{ ms}$, avg FPS 59.2, zero frames $> 100\text{ ms}$), with full 30-minute sustained performance qualification recorded as **NOT ESTABLISHED BY THIS REPORT**.
 
 ### 2.4 Workstream D: UV Projection Implementation Truth
 - **Source Code Verification:** In `frontend/src/viewer/geo.ts` (lines 46–60), the engine evaluates polygon normal axes at vertex construction time and projects coordinates onto XZ, ZY, or XY.

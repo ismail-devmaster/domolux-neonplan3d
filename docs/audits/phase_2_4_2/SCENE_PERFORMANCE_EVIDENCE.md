@@ -45,12 +45,13 @@ In Phase 2.4.1, the reported benchmark results were:
    $$\text{Vsync miss ratio} = \frac{189}{3411} = 5.54\%$$
    Because $5.54\% > 5.00\%$, the 95th percentile necessarily falls into the $33.33\text{ ms}$ bin.
 
-3. **Initial V8 JIT & Shader Compilation:**
-   Scenes A and B were executed first in the qualification harness, immediately after browser process launch. During the initial 120 seconds of browser execution, Chrome performs runtime JIT compilation and compiles WebGL fragment and vertex shaders upon their first invocation. By the time Scenes C and D ran, all shaders were resident in the GPU driver cache, lowering the vsync miss ratio to $4.25\%$ in Scene C and $1.60\%$ in Scene D, allowing both to easily achieve $P95 = 16.8\text{ ms}$.
+3. **Initial V8 JIT & Shader Compilation (Proposed Explanatory Hypothesis):**
+   Scenes A and B were executed first in the qualification harness, immediately after browser process launch. During the initial 120 seconds of browser execution, Chrome performs runtime JIT compilation and compiles WebGL fragment and vertex shaders upon their first invocation. By the time Scenes C and D ran, all shaders were resident in the GPU driver cache, lowering the vsync miss ratio to $4.25\%$ in Scene C and $1.60\%$ in Scene D, allowing both to achieve $P95 = 16.8\text{ ms}$.
+   *(Note: While plausible and consistent with browser behavior, in the absence of raw per-frame GPU kernel driver timestamp traces, this attribution is classified as a proposed engineering explanation rather than settled causal fact).*
 
 4. **Honest Engineering Verdict:**
    Because $33.3\text{ ms} > 30.0\text{ ms}$, **Scenes A and B FAIL the strict $P95 \le 30.00\text{ ms}$ criterion**.
-   Rather than weakening the threshold or applying an unauthorized waiver, this failure is formally documented as an empirical property of 60-second runs with initial browser warm-up. In contrast, under the 300-second sustained run of Scene D, the system demonstrated solid $P95 = 16.8\text{ ms}$ compliance.
+   Rather than weakening the threshold or applying an unauthorized waiver, this failure is strictly preserved in the qualification record.
 
 ---
 
