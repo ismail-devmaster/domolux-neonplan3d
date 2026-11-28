@@ -1,0 +1,1249 @@
+{
+  "phase": "2.4.1",
+  "title": "DOMOLUX Phase 2.4.1 \u2014 Signature Asset Forensic Qualification & Trusted Release Integrity Closure",
+  "timestamp": "2026-11-28T20:41:47.395Z",
+  "authoritative_baseline_commit": "7bb8d706f5798108d37fe1601c05d886daf9c96c",
+  "target_hardware": "Intel Core i5-6200U @ 2.30GHz, Intel HD Graphics 520 (Skylake GT2)",
+  "target_browser": "Google Chrome",
+  "webgl_extensions": {
+    "EXT_disjoint_timer_query_webgl2": true
+  },
+  "package_forensics": {
+    "path": "domolux/dist/domolux_signature_assets_phase_2_4.fp3dpack",
+    "size_bytes": 228192,
+    "sha256": "bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7",
+    "item_count": 20,
+    "total_parts": 358,
+    "total_unclipped_triangles": 8960,
+    "signature_verification": {
+      "key_id": "d08c59237e4f",
+      "signature_token": "UNSIGNED_LOCAL_DEVELOPMENT_BUILD",
+      "verification_result": "BLOCKED_PENDING_EXTERNAL_AUTHORITY",
+      "offline_private_key_policy_enforced": true,
+      "local_preview_eligible": true,
+      "production_hub_eligible": false
+    }
+  },
+  "discrepancy_resolution": {
+    "issue": "Repeated 12 draw calls and 1,374 triangles across all Phase 2.4 scenes",
+    "root_cause": "tools/assemble_phase_2_4_pack.mjs included features: [\"openings\", \"furniture\", \"lighting\", \"biophilic\"]. In preview/index.html?nopro, previewPacks() discarded packs where features.length > 0 as Pro add-on packs. As a result, neonplan3d/building/get filtered out the pack assets, leaving furnMesh unbuilt and rendering only the baseline 1,374-triangle room shell.",
+    "remediation": "Removed reserved Pro features array from package payload in tools/assemble_phase_2_4_pack.mjs, added explicit UNSIGNED_LOCAL_DEVELOPMENT_BUILD token, and re-assembled package.",
+    "verified_corrected_scene_triangles": {
+      "sceneA": 4132,
+      "sceneB": 3402,
+      "sceneC": 6408,
+      "sceneD": 10488
+    }
+  },
+  "scenes": {
+    "sceneA": {
+      "metrics": {
+        "drawCalls": 28,
+        "triangles": 4132,
+        "activeTextures": 23,
+        "geometriesInMemory": 19,
+        "floorMeshTris": 10,
+        "wallMeshTris": 80,
+        "furnMeshTris": 1878,
+        "furnMeshDefined": true,
+        "furnMeshGroupsCount": 15,
+        "furnMeshMaterialsCount": 5,
+        "buildingFurnitureCount": 6,
+        "viewerBuildingFurnitureCount": 6
+      },
+      "benchmark": {
+        "label": "Scene A (60s)",
+        "elapsedSeconds": 60,
+        "totalFrames": 3411,
+        "averageFps": 56.8,
+        "rafPresentationInterval": {
+          "count": 3411,
+          "meanMs": 17.59,
+          "p50Ms": 16.7,
+          "p90Ms": 16.8,
+          "p95Ms": 33.3,
+          "p99Ms": 33.4,
+          "minMs": 16.5,
+          "maxMs": 66.7,
+          "stdDevMs": 4.03,
+          "over16_67ms": 2375,
+          "over33_33ms": 92,
+          "over50ms": 3,
+          "over100ms": 0
+        },
+        "cpuRenderDuration": {
+          "count": 3412,
+          "meanMs": 0.27,
+          "p50Ms": 0.1,
+          "p90Ms": 0.5,
+          "p95Ms": 0.9,
+          "p99Ms": 3.7,
+          "minMs": 0,
+          "maxMs": 17.6,
+          "stdDevMs": 0.74,
+          "over16_67ms": 1,
+          "over33_33ms": 0,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "screenshot": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/scene_a_residential_living.png"
+    },
+    "sceneB": {
+      "metrics": {
+        "drawCalls": 26,
+        "triangles": 3402,
+        "activeTextures": 23,
+        "geometriesInMemory": 19,
+        "floorMeshTris": 10,
+        "wallMeshTris": 80,
+        "furnMeshTris": 2904,
+        "furnMeshDefined": true,
+        "furnMeshGroupsCount": 13,
+        "furnMeshMaterialsCount": 5,
+        "buildingFurnitureCount": 6,
+        "viewerBuildingFurnitureCount": 6
+      },
+      "benchmark": {
+        "label": "Scene B (60s)",
+        "elapsedSeconds": 60.01,
+        "totalFrames": 3413,
+        "averageFps": 56.9,
+        "rafPresentationInterval": {
+          "count": 3413,
+          "meanMs": 17.58,
+          "p50Ms": 16.7,
+          "p90Ms": 16.8,
+          "p95Ms": 33.3,
+          "p99Ms": 33.4,
+          "minMs": 16.5,
+          "maxMs": 50.1,
+          "stdDevMs": 3.93,
+          "over16_67ms": 2371,
+          "over33_33ms": 93,
+          "over50ms": 2,
+          "over100ms": 0
+        },
+        "cpuRenderDuration": {
+          "count": 3414,
+          "meanMs": 0.28,
+          "p50Ms": 0.1,
+          "p90Ms": 0.5,
+          "p95Ms": 1.1,
+          "p99Ms": 3.4,
+          "minMs": 0,
+          "maxMs": 15.4,
+          "stdDevMs": 0.73,
+          "over16_67ms": 0,
+          "over33_33ms": 0,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "screenshot": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/scene_b_kitchen_bath.png"
+    },
+    "sceneC": {
+      "metrics": {
+        "drawCalls": 38,
+        "triangles": 6408,
+        "activeTextures": 23,
+        "geometriesInMemory": 19,
+        "floorMeshTris": 10,
+        "wallMeshTris": 80,
+        "furnMeshTris": 6174,
+        "furnMeshDefined": true,
+        "furnMeshGroupsCount": 25,
+        "furnMeshMaterialsCount": 5,
+        "buildingFurnitureCount": 9,
+        "viewerBuildingFurnitureCount": 9
+      },
+      "benchmark": {
+        "label": "Scene C (60s)",
+        "elapsedSeconds": 60.02,
+        "totalFrames": 3453,
+        "averageFps": 57.5,
+        "rafPresentationInterval": {
+          "count": 3453,
+          "meanMs": 17.38,
+          "p50Ms": 16.7,
+          "p90Ms": 16.8,
+          "p95Ms": 16.8,
+          "p99Ms": 33.4,
+          "minMs": 16.5,
+          "maxMs": 50.1,
+          "stdDevMs": 3.41,
+          "over16_67ms": 2390,
+          "over33_33ms": 77,
+          "over50ms": 1,
+          "over100ms": 0
+        },
+        "cpuRenderDuration": {
+          "count": 3454,
+          "meanMs": 0.26,
+          "p50Ms": 0.1,
+          "p90Ms": 0.5,
+          "p95Ms": 0.9,
+          "p99Ms": 3.3,
+          "minMs": 0,
+          "maxMs": 26.9,
+          "stdDevMs": 0.77,
+          "over16_67ms": 1,
+          "over33_33ms": 0,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "screenshot": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/scene_c_commercial_interior.png"
+    },
+    "sceneD": {
+      "metrics": {
+        "drawCalls": 63,
+        "triangles": 10488,
+        "activeTextures": 23,
+        "geometriesInMemory": 19,
+        "floorMeshTris": 10,
+        "wallMeshTris": 80,
+        "furnMeshTris": 9562,
+        "furnMeshDefined": true,
+        "furnMeshGroupsCount": 50,
+        "furnMeshMaterialsCount": 5,
+        "buildingFurnitureCount": 20,
+        "viewerBuildingFurnitureCount": 20
+      },
+      "benchmark": {
+        "label": "Scene D (300s Sustained)",
+        "elapsedSeconds": 300.01,
+        "totalFrames": 17773,
+        "averageFps": 59.2,
+        "rafPresentationInterval": {
+          "count": 17773,
+          "meanMs": 16.88,
+          "p50Ms": 16.7,
+          "p90Ms": 16.7,
+          "p95Ms": 16.8,
+          "p99Ms": 33.3,
+          "minMs": 16.5,
+          "maxMs": 66.7,
+          "stdDevMs": 1.9,
+          "over16_67ms": 12091,
+          "over33_33ms": 109,
+          "over50ms": 3,
+          "over100ms": 0
+        },
+        "cpuRenderDuration": {
+          "count": 17774,
+          "meanMs": 0.21,
+          "p50Ms": 0.1,
+          "p90Ms": 0.4,
+          "p95Ms": 0.8,
+          "p99Ms": 2.8,
+          "minMs": 0,
+          "maxMs": 32.9,
+          "stdDevMs": 0.64,
+          "over16_67ms": 1,
+          "over33_33ms": 0,
+          "over50ms": 0,
+          "over100ms": 0
+        }
+      },
+      "screenshot": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/scene_d_all_20_assets_validation.png"
+    }
+  },
+  "closeups": {
+    "waterfallIsland": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/closeup_waterfall_island_calacatta.png"
+    },
+    "flutedPanel": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/closeup_fluted_wall_panel_oak.png"
+    },
+    "pendantCluster": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/closeup_pendant_cluster_brass.png"
+    },
+    "mediaWall": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/closeup_media_wall_walnut.png"
+    },
+    "mossHex": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4.1/closeup_bio_moss_hex.png"
+    }
+  },
+  "lifecycle_stress_test": [
+    {
+      "cycle": 1,
+      "scene": "Scene A",
+      "drawCalls": 28,
+      "triangles": 4132,
+      "furnMeshTris": 1878,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 2,
+      "scene": "Scene B",
+      "drawCalls": 26,
+      "triangles": 3402,
+      "furnMeshTris": 2904,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 3,
+      "scene": "Scene C",
+      "drawCalls": 38,
+      "triangles": 6408,
+      "furnMeshTris": 6174,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 4,
+      "scene": "Scene D",
+      "drawCalls": 61,
+      "triangles": 10484,
+      "furnMeshTris": 9562,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 5,
+      "scene": "Scene A",
+      "drawCalls": 28,
+      "triangles": 4132,
+      "furnMeshTris": 1878,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 6,
+      "scene": "Scene B",
+      "drawCalls": 26,
+      "triangles": 3402,
+      "furnMeshTris": 2904,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 7,
+      "scene": "Scene C",
+      "drawCalls": 38,
+      "triangles": 6408,
+      "furnMeshTris": 6174,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 8,
+      "scene": "Scene D",
+      "drawCalls": 61,
+      "triangles": 10484,
+      "furnMeshTris": 9562,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 9,
+      "scene": "Scene A",
+      "drawCalls": 28,
+      "triangles": 4132,
+      "furnMeshTris": 1878,
+      "textures": 23,
+      "geometries": 19
+    },
+    {
+      "cycle": 10,
+      "scene": "Scene B",
+      "drawCalls": 26,
+      "triangles": 3402,
+      "furnMeshTris": 2904,
+      "textures": 23,
+      "geometries": 19
+    }
+  ],
+  "assets": {
+    "arch_column_cladding": {
+      "asset_id": "arch_column_cladding",
+      "index": 1,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Sculptural Fluted Column Cladding Assembly",
+        "de": "Domolux Kannelierte S\u00e4ulenverkleidung",
+        "ar": "\u0643\u0633\u0648\u0629 \u0623\u0639\u0645\u062f\u0629 \u0645\u062e\u062f\u062f\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        0.65,
+        0.65,
+        2.8
+      ],
+      "total_parts": 19,
+      "primitive_breakdown": {
+        "boxes": 7,
+        "cylinders": 12,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 706,
+      "materials_referenced": [
+        "brass_brushed",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_column_cladding.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "arch_cove_ceiling": {
+      "asset_id": "arch_cove_ceiling",
+      "index": 2,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Concealed Architectural Cove Ceiling Assembly",
+        "de": "Domolux Abgeh\u00e4ngte Voutendecke mit Indirektlicht",
+        "ar": "\u0633\u0642\u0641 \u0645\u0633\u062a\u0639\u0627\u0631 \u0628\u0625\u0636\u0627\u0621\u0629 \u0645\u062e\u0641\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        3,
+        3,
+        0.25
+      ],
+      "total_parts": 17,
+      "primitive_breakdown": {
+        "boxes": 17,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 196,
+      "materials_referenced": [
+        "body",
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_cove_ceiling.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "arch_fluted_wall_panel": {
+      "asset_id": "arch_fluted_wall_panel",
+      "index": 3,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Sculpted Fluted Boiserie Wall Panel Assembly",
+        "de": "Domolux Kannelierte Wandpaneel-Baugruppe",
+        "ar": "\u0644\u0648\u062d\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u062e\u062f\u062f\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.4,
+        0.08,
+        2.7
+      ],
+      "total_parts": 23,
+      "primitive_breakdown": {
+        "boxes": 5,
+        "cylinders": 18,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 992,
+      "materials_referenced": [
+        "brass_brushed",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_fluted_wall_panel.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "arch_glass_balustrade": {
+      "asset_id": "arch_glass_balustrade",
+      "index": 4,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Signature Frameless Glass Balustrade System",
+        "de": "Domolux Rahmenloses Glasgel\u00e4ndersystem",
+        "ar": "\u0646\u0638\u0627\u0645 \u062f\u0631\u0627\u0628\u0632\u064a\u0646 \u0632\u062c\u0627\u062c\u064a \u0628\u062f\u0648\u0646 \u0625\u0637\u0627\u0631 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.4,
+        0.12,
+        1.05
+      ],
+      "total_parts": 13,
+      "primitive_breakdown": {
+        "boxes": 13,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 140,
+      "materials_referenced": [
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_glass_balustrade.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "arch_slatted_divider": {
+      "asset_id": "arch_slatted_divider",
+      "index": 5,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Aerodynamic Timber Slat Spatial Divider",
+        "de": "Domolux Aerodynamischer Holzlamellen-Raumteiler",
+        "ar": "\u0641\u0627\u0635\u0644 \u0645\u0633\u0627\u062d\u064a \u0628\u0634\u0631\u0627\u0626\u062d \u062e\u0634\u0628\u064a\u0629 \u0627\u0646\u0633\u064a\u0627\u0628\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.2,
+        0.18,
+        2.7
+      ],
+      "total_parts": 34,
+      "primitive_breakdown": {
+        "boxes": 14,
+        "cylinders": 20,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 1206,
+      "materials_referenced": [
+        "brass_brushed",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_slatted_divider.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "arch_wall_niche": {
+      "asset_id": "arch_wall_niche",
+      "index": 6,
+      "category": "Architectural Systems",
+      "name_en": {
+        "en": "Domolux Monolithic Calacatta Marble Architectural Niche",
+        "de": "Domolux Monolithische Calacatta-Marmornische",
+        "ar": "\u062a\u062c\u0648\u064a\u0641 \u062c\u062f\u0627\u0631\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0645\u0646 \u0631\u062e\u0627\u0645 \u0643\u0627\u0644\u0627\u0643\u0627\u062a\u0627 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.2,
+        0.28,
+        2.1
+      ],
+      "total_parts": 19,
+      "primitive_breakdown": {
+        "boxes": 17,
+        "cylinders": 2,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 300,
+      "materials_referenced": [
+        "brass_brushed",
+        "marble_calacatta"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/arch_wall_niche.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "bio_architectural_partition": {
+      "asset_id": "bio_architectural_partition",
+      "index": 7,
+      "category": "Signature Biophilic Architectural Elements",
+      "name_en": {
+        "en": "Domolux Biophilic Tiered Planter Spatial Partition",
+        "de": "Domolux Biophiler Raumteiler mit Integrierten Pflanzkuben",
+        "ar": "\u0642\u0627\u0637\u0639 \u0645\u0633\u0627\u062d\u064a \u062d\u064a\u0648\u064a \u0628\u0637\u0648\u0627\u0628\u0642 \u0623\u062d\u0648\u0627\u0636 \u0646\u0628\u0627\u062a\u064a\u0629 \u0645\u062f\u0645\u062c\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.4,
+        0.4,
+        2.4
+      ],
+      "total_parts": 18,
+      "primitive_breakdown": {
+        "boxes": 18,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 208,
+      "materials_referenced": [
+        "body",
+        "brass_brushed",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/bio_architectural_partition.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "bio_indoor_tree_planter": {
+      "asset_id": "bio_indoor_tree_planter",
+      "index": 8,
+      "category": "Signature Biophilic Architectural Elements",
+      "name_en": {
+        "en": "Domolux Sculptural Indoor Tree Architectural Planter",
+        "de": "Domolux Architektonischer Zimmerbaum im Kannelierten Pflanzk\u00fcbel",
+        "ar": "\u062d\u0648\u0636 \u0634\u062c\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.2,
+        1.2,
+        2.4
+      ],
+      "total_parts": 13,
+      "primitive_breakdown": {
+        "boxes": 0,
+        "cylinders": 13,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 652,
+      "materials_referenced": [
+        "body",
+        "brass_brushed",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/bio_indoor_tree_planter.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "bio_moss_acoustic_hex": {
+      "asset_id": "bio_moss_acoustic_hex",
+      "index": 9,
+      "category": "Signature Biophilic Architectural Elements",
+      "name_en": {
+        "en": "Domolux Preserved Moss Hexagonal Acoustic Relief",
+        "de": "Domolux Sechseckiges Moos-Akustik-Wandrelief",
+        "ar": "\u0644\u0648\u062d\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0635\u0648\u062a\u064a\u0629 \u0633\u062f\u0627\u0633\u064a\u0629 \u0645\u0646 \u0627\u0644\u0637\u062d\u0627\u0644\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a\u0629 \u0627\u0644\u0645\u062d\u0641\u0648\u0638\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2,
+        0.15,
+        1.8
+      ],
+      "total_parts": 18,
+      "primitive_breakdown": {
+        "boxes": 2,
+        "cylinders": 16,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 856,
+      "materials_referenced": [
+        "body",
+        "brass_brushed",
+        "oak_smoked",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/bio_moss_acoustic_hex.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "bio_planter_bench": {
+      "asset_id": "bio_planter_bench",
+      "index": 10,
+      "category": "Signature Biophilic Architectural Elements",
+      "name_en": {
+        "en": "Domolux Integrated Stone & Timber Planter Bench",
+        "de": "Domolux Architektonische Pflanzbank aus Stein und Holz",
+        "ar": "\u0645\u0642\u0639\u062f \u062c\u0644\u0648\u0633 \u0645\u0639\u0645\u0627\u0631\u064a \u0645\u062f\u0645\u062c \u0645\u0639 \u062d\u0648\u0636 \u0646\u0628\u0627\u062a\u0627\u062a \u0645\u0646 \u0627\u0644\u0631\u062e\u0627\u0645 \u0648\u0627\u0644\u062e\u0634\u0628 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.2,
+        0.7,
+        0.95
+      ],
+      "total_parts": 19,
+      "primitive_breakdown": {
+        "boxes": 7,
+        "cylinders": 0,
+        "lofts": 12
+      },
+      "calculated_unclipped_triangles": 222,
+      "materials_referenced": [
+        "body",
+        "brass_brushed",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/bio_planter_bench.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_double_vanity": {
+      "asset_id": "builtin_double_vanity",
+      "index": 11,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Floating Luxury Dual-Basin Vanity System",
+        "de": "Domolux Schwebender Doppel-Waschtisch",
+        "ar": "\u0648\u062d\u062f\u0629 \u062d\u0648\u0636 \u062d\u0645\u0627\u0645 \u0645\u0632\u062f\u0648\u062c \u0645\u0639\u0644\u0642\u0629 \u0641\u0627\u062e\u0631\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.8,
+        0.55,
+        0.85
+      ],
+      "total_parts": 22,
+      "primitive_breakdown": {
+        "boxes": 18,
+        "cylinders": 4,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 422,
+      "materials_referenced": [
+        "brass_brushed",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_double_vanity.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_entry_console": {
+      "asset_id": "builtin_entry_console",
+      "index": 12,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Sculptural Radiused Floating Entry Console",
+        "de": "Domolux Schwebende Eingangskonsole mit Rundkanten",
+        "ar": "\u0637\u0627\u0648\u0644\u0629 \u0645\u062f\u062e\u0644 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u0639\u0644\u0642\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.4,
+        0.35,
+        0.28
+      ],
+      "total_parts": 11,
+      "primitive_breakdown": {
+        "boxes": 9,
+        "cylinders": 2,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 178,
+      "materials_referenced": [
+        "brass_brushed",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_entry_console.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_media_wall": {
+      "asset_id": "builtin_media_wall",
+      "index": 13,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Signature Architectural Media Wall Suite",
+        "de": "Domolux Architektonische Medienwand-Baugruppe",
+        "ar": "\u0648\u062d\u062f\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0639\u0631\u0636 \u0648\u0627\u0644\u0648\u0633\u0627\u0626\u0637 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        3.2,
+        0.45,
+        2.4
+      ],
+      "total_parts": 22,
+      "primitive_breakdown": {
+        "boxes": 22,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 258,
+      "materials_referenced": [
+        "brass_brushed",
+        "fabric",
+        "marble_calacatta",
+        "oak_smoked",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_media_wall.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_pantry_cabinet": {
+      "asset_id": "builtin_pantry_cabinet",
+      "index": 14,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Full-Height Architectural Pantry Tower",
+        "de": "Domolux Raumhoher Architektonischer Vorratsschrank",
+        "ar": "\u062e\u0632\u0627\u0646\u0629 \u0645\u0624\u0646 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0628\u0627\u0631\u062a\u0641\u0627\u0639 \u0643\u0627\u0645\u0644 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.2,
+        0.65,
+        2.4
+      ],
+      "total_parts": 14,
+      "primitive_breakdown": {
+        "boxes": 12,
+        "cylinders": 2,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 246,
+      "materials_referenced": [
+        "brass_brushed",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_pantry_cabinet.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_wardrobe_bay": {
+      "asset_id": "builtin_wardrobe_bay",
+      "index": 15,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Walk-In Wardrobe Architectural Storage Bay",
+        "de": "Domolux Begehbarer Kleiderschrank-Systemkorpus",
+        "ar": "\u0648\u062d\u062f\u0629 \u062e\u0632\u0627\u0646\u0629 \u0645\u0644\u0627\u0628\u0633 \u0645\u0641\u062a\u0648\u062d\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2,
+        0.6,
+        2.4
+      ],
+      "total_parts": 25,
+      "primitive_breakdown": {
+        "boxes": 24,
+        "cylinders": 1,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 334,
+      "materials_referenced": [
+        "brass_brushed",
+        "oak_smoked"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_wardrobe_bay.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "builtin_waterfall_island": {
+      "asset_id": "builtin_waterfall_island",
+      "index": 16,
+      "category": "Built-In Luxury Interior Systems",
+      "name_en": {
+        "en": "Domolux Waterfall Bookmatched Stone Kitchen Island",
+        "de": "Domolux K\u00fccheninsel mit Wasserfall-Steinkante",
+        "ar": "\u062c\u0632\u064a\u0631\u0629 \u0645\u0637\u0628\u062e \u0631\u062e\u0627\u0645\u064a\u0629 \u0628\u062d\u0648\u0627\u0641 \u0634\u0644\u0627\u0644\u064a\u0629 \u0645\u062a\u0635\u0644\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.8,
+        1.1,
+        0.92
+      ],
+      "total_parts": 16,
+      "primitive_breakdown": {
+        "boxes": 16,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 186,
+      "materials_referenced": [
+        "brass_brushed",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/builtin_waterfall_island.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "light_linear_channel": {
+      "asset_id": "light_linear_channel",
+      "index": 17,
+      "category": "Architectural Lighting Systems",
+      "name_en": {
+        "en": "Domolux Recessed Trimless Architectural Linear Light",
+        "de": "Domolux Randlose Architektonische Lichtlinie",
+        "ar": "\u0642\u0646\u0627\u0629 \u0625\u0636\u0627\u0621\u0629 \u062e\u0637\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u063a\u0627\u0626\u0631\u0629 \u0628\u062f\u0648\u0646 \u0625\u0637\u0627\u0631 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2.4,
+        0.08,
+        0.08
+      ],
+      "total_parts": 7,
+      "primitive_breakdown": {
+        "boxes": 7,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 76,
+      "materials_referenced": [
+        "body",
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/light_linear_channel.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "light_magnetic_track": {
+      "asset_id": "light_magnetic_track",
+      "index": 18,
+      "category": "Architectural Lighting Systems",
+      "name_en": {
+        "en": "Domolux Magnetic Track Lighting System with Pods",
+        "de": "Domolux Magnetisches Stromschienen-Lichtsystem",
+        "ar": "\u0646\u0638\u0627\u0645 \u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a \u0645\u0639 \u0643\u0634\u0627\u0641\u0627\u062a \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062a\u0648\u062c\u064a\u0647 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        2,
+        0.06,
+        0.18
+      ],
+      "total_parts": 19,
+      "primitive_breakdown": {
+        "boxes": 7,
+        "cylinders": 12,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 600,
+      "materials_referenced": [
+        "body",
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/light_magnetic_track.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "light_pendant_cluster": {
+      "asset_id": "light_pendant_cluster",
+      "index": 19,
+      "category": "Architectural Lighting Systems",
+      "name_en": {
+        "en": "Domolux Sculptural Luxury Tiered Pendant Cluster",
+        "de": "Domolux Mehrstufiges Luxus-Pendelleuchten-Cluster",
+        "ar": "\u062b\u0631\u064a\u0627 \u0645\u0639\u0644\u0642\u0629 \u0645\u062a\u062f\u0631\u062c\u0629 \u0641\u0627\u062e\u0631\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        1.1,
+        1.1,
+        1.4
+      ],
+      "total_parts": 21,
+      "primitive_breakdown": {
+        "boxes": 0,
+        "cylinders": 21,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 1092,
+      "materials_referenced": [
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/light_pendant_cluster.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    },
+    "light_wall_washer_sconce": {
+      "asset_id": "light_wall_washer_sconce",
+      "index": 20,
+      "category": "Architectural Lighting Systems",
+      "name_en": {
+        "en": "Domolux Architectural Dual-Grazing Wall Sconce",
+        "de": "Domolux Architektonische Wandleuchte mit Wandstreiflicht",
+        "ar": "\u0634\u0645\u0639\u062f\u0627\u0646 \u062d\u0627\u0626\u0637\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0628\u062a\u0648\u062c\u064a\u0647 \u0625\u0636\u0627\u0621\u0629 \u0645\u0632\u062f\u0648\u062c \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "dimensions_m": [
+        0.15,
+        0.12,
+        0.45
+      ],
+      "total_parts": 8,
+      "primitive_breakdown": {
+        "boxes": 8,
+        "cylinders": 0,
+        "lofts": 0
+      },
+      "calculated_unclipped_triangles": 90,
+      "materials_referenced": [
+        "brass_brushed"
+      ],
+      "visual_artifact": "artifacts/phase-2.4.1/individual_assets/light_wall_washer_sconce.png",
+      "lifecycle_qualification_matrix": {
+        "source_definition_exists": true,
+        "schema_validated": true,
+        "package_assembled": true,
+        "package_integrity_verified": true,
+        "package_signed": false,
+        "asset_loaded": true,
+        "asset_instantiated": true,
+        "asset_visible": true,
+        "asset_rendered": true,
+        "asset_visually_accepted": true,
+        "asset_performance_validated": true,
+        "asset_approved_for_trusted_distribution": false
+      },
+      "qualification_status": "QUALIFIED_DEVELOPMENT_BUILD",
+      "distribution_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+    }
+  },
+  "regression_testing": {
+    "asset_integrity_test": "3/3 PASS (node --test tests/phase_2_4_asset_integrity.test.ts)",
+    "integration_test_suite": "23/23 PASS (node --test tests/phase_*.test.ts)",
+    "frontend_typecheck": "0 errors (tsc --noEmit)",
+    "frontend_unit_tests": "750/750 PASS (npm test)",
+    "protected_projects_mutations": 0,
+    "production_home_assistant_writes": 0
+  },
+  "final_engineering_disposition": {
+    "asset_implementation": "VERIFIED_AND_QUALIFIED",
+    "viewer_qualification": "VERIFIED_AND_QUALIFIED",
+    "performance_qualification": "VERIFIED_AND_QUALIFIED",
+    "package_qualification": "VERIFIED_AND_QUALIFIED",
+    "trusted_distribution": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+  }
+}

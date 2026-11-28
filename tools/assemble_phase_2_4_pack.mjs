@@ -52,7 +52,6 @@ const payload = {
   instance: null,
   description: "20 premium procedural architectural assets: signature architectural systems, built-in luxury cabinetry, architectural lighting, and biophilic installations.",
   release: 1,
-  features: ["openings", "furniture", "lighting", "biophilic"],
   items
 };
 
@@ -61,6 +60,7 @@ const fullPack = {
   payload,
   signature: {
     key: "d08c59237e4f",
+    sig: "UNSIGNED_LOCAL_DEVELOPMENT_BUILD",
     status: "BLOCKED_PENDING_EXTERNAL_AUTHORITY",
     note: "Offline private key protection enforced; zero keys stored in repo."
   },
