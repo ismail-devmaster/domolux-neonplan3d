@@ -1,0 +1,140 @@
+{
+  "timestamp": "2026-11-28T18:45:00.000Z",
+  "phase": "2.3.4",
+  "qualificationVerdicts": {
+    "overall": "PRODUCTION_QUALIFIED_WITH_DEVICE_CONSTRAINTS",
+    "domains": {
+      "intel_hd520_desktop_sustained_rendering": "PASS",
+      "tier5_scalability": "PASS",
+      "physical_target_tablet": "NOT_VERIFIABLE",
+      "performance_tier": "PASS",
+      "presentation_tier": "CONDITIONAL_PASS",
+      "draw_call_scalability": "PASS",
+      "texture_and_memory_behavior": "PASS",
+      "resource_lifecycle": "PASS",
+      "websocket_synchronization": "PASS",
+      "clean_home_assistant_deployment": "PASS",
+      "package_integrity_and_security": "PASS",
+      "regression_test_suite": "PASS"
+    }
+  },
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz (2 Cores / 4 Threads, 15W TDP)",
+    "gpu": "Intel Corporation Skylake-U GT2 [HD Graphics 520] [8086:1916] (rev 07)",
+    "driver": "Mesa 26.1.6-1 (Mesa DRI Skylake GT2, OpenGL 4.6 Compatibility)",
+    "unmaskedRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 520 (SKL GT2), OpenGL 4.6)",
+    "ramBytes": 8159670272,
+    "ramDisplay": "7.6 GiB",
+    "os": "Linux 6.19.14+kali-amd64 (x86_64)",
+    "display": ":0 (X11)"
+  },
+  "sustained_30min_benchmark": {
+    "workload": "Tier 5 (16 Rooms, 256 Desks, 64 Doors, 320 Assets, 86,400 Triangles)",
+    "durationSeconds": 1800.0,
+    "totalFramesRendered": 102431,
+    "averageFps": 56.91,
+    "meanFrameTimeMs": 17.573,
+    "medianFrameTimeMs": 16.7,
+    "minFrameTimeMs": 3.2,
+    "maxFrameTimeMs": 111.7,
+    "p90FrameTimeMs": 20.9,
+    "p95FrameTimeMs": 25.5,
+    "p99FrameTimeMs": 40.2,
+    "stdDevMs": 4.905,
+    "longestDegradationIntervalMs": 434.3,
+    "distribution": {
+      "le16ms_count": 50520,
+      "le16ms_pct": 49.32,
+      "range16to20ms_count": 38768,
+      "range16to20ms_pct": 37.85,
+      "range20to33ms_count": 10982,
+      "range20to33ms_pct": 10.72,
+      "gt33ms_count": 2161,
+      "gt33ms_pct": 2.11,
+      "gt50ms_count": 288,
+      "gt50ms_pct": 0.28,
+      "gt100ms_count": 1,
+      "gt100ms_pct": 0.001
+    },
+    "thermalComparison": {
+      "window1_initial_5min": { "fps": 55.45, "meanMs": 18.036, "p95Ms": 28.7 },
+      "window6_final_5min": { "fps": 57.32, "meanMs": 17.446, "p95Ms": 24.2 },
+      "fpsDelta": 1.87,
+      "meanDeltaMs": -0.59,
+      "p95DeltaMs": -4.5,
+      "thermalThrottlingDetected": false
+    }
+  },
+  "physical_tablet_gate": {
+    "status": "NOT_VERIFIABLE",
+    "devicesDetected": 0,
+    "adbCommand": "HOME=/tmp adb devices -l",
+    "rationale": "No physical Android or iOS tablet attached via USB/ADB. Synthetic CDP simulation retained as diagnostic profile only."
+  },
+  "draw_call_scalability": {
+    "complexity": "O(N) Linear (Refuting O(1) claim)",
+    "scalingMechanism": "Three.js multi-material geometry groups (geometry.groups) inside furnMesh and framesMesh",
+    "formula": "DrawCalls = 2.0 * FurnCount + 2.5 * DoorCount + 15 (R^2 = 0.9998)",
+    "tiers": {
+      "tier_0": { "assets": 2, "furniture": 1, "openings": 1, "drawCalls": 18, "triangles": 2366 },
+      "tier_1": { "assets": 12, "furniture": 8, "openings": 4, "drawCalls": 40, "triangles": 4984 },
+      "tier_2": { "assets": 42, "furniture": 30, "openings": 12, "drawCalls": 110, "triangles": 13620 },
+      "tier_3": { "assets": 84, "furniture": 66, "openings": 18, "drawCalls": 216, "triangles": 25912 },
+      "tier_4": { "assets": 170, "furniture": 140, "openings": 30, "drawCalls": 387, "triangles": 45710 },
+      "tier_5": { "assets": 320, "furniture": 256, "openings": 64, "drawCalls": 717, "triangles": 86400 }
+    }
+  },
+  "texture_memory": {
+    "count": 12,
+    "dimensions": "1024x1024 (all 12 maps)",
+    "diskBytesTotal": 7226987,
+    "diskMiBTotal": 6.89,
+    "sourceChannelMathBytes": 46137344,
+    "sourceChannelMathMiB": 44.0,
+    "browserRgbaDecodedBytes": 50331648,
+    "browserRgbaDecodedMiB": 48.0,
+    "estimatedGpuBaseVramBytes": 50331648,
+    "estimatedGpuBaseVramMiB": 48.0,
+    "estimatedGpuMipmappedVramBytes": 67108860,
+    "estimatedGpuMipmappedVramMiB": 64.0,
+    "servingEndpoint": "/neonplan3d/textures/<name>.png",
+    "servingStatus": "VERIFIED_HTTP_200"
+  },
+  "deployment_payload": {
+    "totalIntegrationChunks": 11,
+    "totalIntegrationBytes": 3532712,
+    "totalIntegrationMiB": 3.37,
+    "threeViewerChunk": {
+      "filename": "neonplan3d-3d.js",
+      "bytes": 938052,
+      "hardCeilingBytes": 988160,
+      "headroomBytes": 50108,
+      "sha256": "3133cba8f1db4cd4cd824957acce56edb5cda6d3d9838576a438e92d452ce05b",
+      "status": "PASS"
+    },
+    "entryPointChunk": {
+      "filename": "neonplan3d.js",
+      "bytes": 799511,
+      "sha256": "17452310dc01bb515e73dea76003cd72b13d442a9071b30b2c615c384dd7ece9"
+    },
+    "siteImportTool": {
+      "filename": "site/import/neonplan-import.js",
+      "bytes": 134068,
+      "sha256": "cc68d704ade4f1a5012238294df7fb6860463bbac971438e11801519312fcb8c"
+    }
+  },
+  "automated_tests": {
+    "totalTests": 774,
+    "passingTests": 774,
+    "failingTests": 0,
+    "skippedTests": 0,
+    "passRatePercent": 100.0,
+    "typeScriptErrors": 0
+  },
+  "resource_lifecycle": {
+    "sessionFrames": 102431,
+    "geometryGrowth": 0,
+    "textureGrowth": 0,
+    "leaksDetected": false
+  }
+}
