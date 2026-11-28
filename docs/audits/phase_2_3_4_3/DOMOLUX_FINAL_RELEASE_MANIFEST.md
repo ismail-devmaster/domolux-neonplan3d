@@ -34,18 +34,14 @@
 The release candidate is evaluated and authorized across discrete hardware classes based strictly on empirical evidence:
 
 ### 2.1 Directly Qualified Desktop Workstation Profile
-- **Hardware Architecture:** Intel(R) Core(TM) i3-6100U CPU @ 2.30 GHz (2 physical cores / 4 logical threads).
-- **GPU Accelerator:** Intel Corporation Skylake-U GT2 [HD Graphics 520] (PCI ID `8086:1916`, rev 07).
-- **Driver & Subsystem:** Mesa 26.1.6-1 (Mesa DRI Skylake GT2, OpenGL 4.6 Compatibility / ANGLE).
-- **RAM:** 7.6 GiB Available System Memory.
-- **Operating System:** Linux x86_64.
-- **Browser Runtime:** Google Chrome 149.0.7827.200 (Hardware-accelerated WebGL 2.0).
-- **Qualification Status:** **`QUALIFIED FOR PRODUCTION (DESKTOP)`**. Both Performance and Presentation (Batched PBR) tiers are fully approved.
+- **Scope Classification:** **`CONDITIONALLY QUALIFIED — TESTED INTEL HD 520 DESKTOP PROFILE`** (Pending Executive Performance Waiver).
+- **Directly Qualified Configuration:** Intel(R) Core(TM) i3-6100U CPU @ 2.30 GHz (2 physical cores / 4 logical threads) with Intel Corporation Skylake-U GT2 [HD Graphics 520] (PCI ID `8086:1916`, rev 07), Mesa 26.1.6-1 (Mesa DRI Skylake GT2, OpenGL 4.6 Compatibility / ANGLE), 7.6 GiB RAM, Linux x86_64, Google Chrome 149.0.7827.200, and hardware-accelerated WebGL 2.0 under the documented Tier 5 stress workload.
+- **Qualification Status:** **`QUALIFIED FOR PRODUCTION (TESTED DESKTOP PROFILE)`**. Both Performance and Presentation (Batched PBR) tiers are fully approved for this configuration.
 
 ### 2.2 Unverified Physical Hardware Classes
+- **Untested Desktop GPUs:** **`NOT DIRECTLY TESTED / EXPECTED COMPATIBLE`**. Untested desktop or laptop GPUs are unverified against the 30-minute Tier 5 sustained stress benchmark; expected compatible under standard WebGL 2.0 conformance.
 - **Low-Power Wall Tablets (ARM SoC, $\le 3\text{ GB RAM}$):** **`CONDITIONALLY RESTRICTED`**. Must operate strictly in Performance Tier. Presentation Tier uncertified.
 - **High-End Tablets (iPad Pro / Samsung Galaxy Tab S):** **`PROVISIONAL PREVIEW`**. Physical touch latency and Safari WebGL memory limits unverified.
-- **Untested Desktop GPUs:** Supported under standard WebGL 2.0 conformance.
 
 ---
 

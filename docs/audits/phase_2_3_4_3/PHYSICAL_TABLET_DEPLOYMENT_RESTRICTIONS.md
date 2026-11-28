@@ -32,9 +32,10 @@ With zero physical Android or iOS tablets connected to the test harness:
 Until on-device physical validation is performed on dedicated hardware, the following deployment policies are mandatory for all DOMOLUX NeonPlan 3D installations:
 
 ### 2.1 Restriction 1: Desktop / Workstation Qualification Boundary
-- **Status:** **`QUALIFIED FOR PRODUCTION`**.
-- **Scope:** Directly qualified on Intel Skylake GT2 (HD Graphics 520, PCI ID `8086:1916`) and equivalent or higher modern desktop/laptop GPUs supporting hardware-accelerated WebGL 2.0.
-- **Tiers Authorized:** Both **Performance Tier** and **Presentation Tier (Batched PBR)** are approved for production use on qualified desktop hardware.
+- **Status:** **`CONDITIONALLY QUALIFIED — TESTED INTEL HD 520 DESKTOP PROFILE`** (Pending Executive Performance Waiver).
+- **Directly Qualified Configuration:** Intel Core i3-6100U @ 2.30 GHz with Intel Skylake GT2 (HD Graphics 520, PCI ID `8086:1916`), Mesa 26.1.6-1, Linux x86_64, Chrome 149.0.7827.200, and hardware-accelerated WebGL 2.0 under the documented Tier 5 workload.
+- **Untested Desktop GPUs:** Other desktop/laptop GPU configurations are not directly verified against the 30-minute Tier 5 stress test; expected compatible under standard WebGL 2.0 conformance.
+- **Tiers Authorized:** Both **Performance Tier** and **Presentation Tier (Batched PBR)** are approved for production use on the directly qualified desktop configuration.
 
 ### 2.2 Restriction 2: Low-Power Wall-Mounted Tablets (ARM Architecture)
 - **Status:** **`CONDITIONALLY RESTRICTED — PERFORMANCE TIER ONLY`**.

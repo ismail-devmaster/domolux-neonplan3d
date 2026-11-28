@@ -8,6 +8,7 @@
   "parentCommit": "0340d1ede4aba17b3b8422543319c0b0adf3745b",
   "mergeBaseMain": "c1e970c07345e9eff7c379a2c7c23d47d70a5291",
   "overallDisposition": "CONDITIONALLY_QUALIFIED_FOR_PRODUCTION_DEPLOYMENT",
+  "approvedDesktopScope": "CONDITIONALLY_QUALIFIED_TESTED_INTEL_HD_520_DESKTOP_PROFILE",
   "waiverRequest": {
     "status": "PENDING_PROJECT_AUTHORITY_DECISION",
     "document": "docs/audits/phase_2_3_4_3/EXECUTIVE_PERFORMANCE_WAIVER_REQUEST.md",
@@ -22,17 +23,22 @@
   "supportedHardwareScope": {
     "directlyQualified": [
       {
-        "class": "Desktop / Workstation",
+        "class": "Desktop / Workstation (Tested Intel HD 520 Profile)",
         "cpu": "Intel Core i3-6100U @ 2.30GHz",
         "gpu": "Intel HD Graphics 520 (PCI 8086:1916)",
         "driver": "Mesa 26.1.6-1",
         "os": "Linux x86_64",
         "browser": "Google Chrome 149",
-        "status": "QUALIFIED_FOR_PRODUCTION",
+        "status": "QUALIFIED_FOR_PRODUCTION_TESTED_PROFILE",
         "authorizedTiers": ["Performance Tier", "Presentation Tier (Batched PBR)"]
       }
     ],
     "unverifiedHardwareClasses": [
+      {
+        "class": "Untested Desktop GPUs",
+        "status": "NOT_DIRECTLY_TESTED_EXPECTED_COMPATIBLE",
+        "restriction": "Unverified against 30-minute Tier 5 benchmark; expected compatible under WebGL 2.0 conformance."
+      },
       {
         "class": "Low-Power Wall Tablets (ARM SoC)",
         "status": "CONDITIONALLY_RESTRICTED",

@@ -16,7 +16,8 @@
 Following comprehensive forensic investigation across Phases 2.3.4, 2.3.4.1, 2.3.4.2, and 2.3.4.3, the DOMOLUX NeonPlan 3D rendering engine and architectural packaging system is officially evaluated as:
 
 ### **Overall Disposition: CONDITIONALLY_QUALIFIED FOR PRODUCTION DEPLOYMENT**
-*(Subject to Executive Waiver Approval for Single 111.7 ms Warm-up Frame & Physical Tablet Gate)*
+*(Subject to Executive Waiver Approval for Single 111.7 ms Warm-up Frame & Physical Tablet Gate)*  
+*(Approved Scope: CONDITIONALLY QUALIFIED — TESTED INTEL HD 520 DESKTOP PROFILE)*
 
 ---
 
