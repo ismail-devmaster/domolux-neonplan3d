@@ -17,12 +17,15 @@ DOMOLUX Phase 2.4.2 was commissioned as the final contractual and evidential clo
 ### FINAL ENGINEERING VERDICT:
 $$\mathbf{ENGINEERING\ CLOSURE\ APPROVED\ WITH\ DOCUMENTED\ LIMITATIONS}$$
 
-- **Technical Closure:** The 20 signature architectural assets are contractually, geometrically, visually, and architecturally **CLOSED** for engineering review.
-- **Documented Limitations:**
-  1. **60-Second Run P95 Vsync Quantization:** Scenes A and B recorded $P95 = 33.3\text{ ms}$ under 60-second runs, exceeding the $30.0\text{ ms}$ canonical threshold due to 60 Hz display hardware quantization and initial browser JIT/shader warm-up. (Scene D satisfied the threshold with $P95 = 16.8\text{ ms}$ over 300 seconds).
-  2. **Distribution Status:** The package remains strictly:
-     $$\mathbf{BLOCKED\_PENDING\_EXTERNAL\_AUTHORITY}$$
-     Production distribution is gated entirely on the return and verification of the external Ed25519 signature from the authorized custodian of key `d08c59237e4f`.
+### Authoritative Final Qualification Decisions:
+- **Engineering closure:** **APPROVED WITH DOCUMENTED LIMITATIONS**
+- **Scene A/B P95 qualification:** **FAIL** (33.3 ms recorded against the unchanged 30.0 ms maximum threshold due to 60 Hz display hardware quantization and initial JIT/shader warm-up).
+- **Scene D five-minute performance result:** **PASS FOR REPORTED METRICS ONLY** (59.2 avg FPS, 16.8 ms P95, 66.7 ms max, zero frames > 100 ms).
+- **Complete sustained performance qualification:** **NOT ESTABLISHED BY THIS REPORT** (The 5-minute / 300-second run demonstrates favorable short-run performance, but does not constitute a complete 30-minute / 1,800-second sustained qualification, and the currently summarized evidence does not establish every canonical statistical criterion).
+- **Trusted production distribution:** **BLOCKED_PENDING_EXTERNAL_AUTHORITY** (Gated entirely on external Ed25519 signing by the authorized custodian of key `d08c59237e4f`).
+
+> [!IMPORTANT]
+> These limitations do not automatically require another asset-development phase. They remain permanently visible in the release records and are not represented as full performance compliance.
 
 ---
 
@@ -46,7 +49,7 @@ $$\mathbf{ENGINEERING\ CLOSURE\ APPROVED\ WITH\ DOCUMENTED\ LIMITATIONS}$$
   - `floorView.furnMesh`: 6,930 triangles drawn in view (9,562 total in BufferGeometry)
   - Auxiliary room environment & backdrop: 1,294 triangles across 11 draw calls
   - Total Mesh Triangles: **10,498 triangles** (matching `renderer.info.render.triangles` exactly).
-- **Scene A/B P95 Verdict:** Preserving canonical thresholds without modification, Scenes A and B are honestly classified as **FAIL on the P95 criterion** ($33.3\text{ ms} > 30.0\text{ ms}$), caused by 60 Hz display quantization ($16.67\text{ ms} \rightarrow 33.33\text{ ms}$) and initial JIT warm-up during short 60s runs. Scene D passed all criteria ($P95 = 16.8\text{ ms}$, avg FPS 59.2, zero frames $> 100\text{ ms}$).
+- **Scene A/B P95 Verdict:** Preserving canonical thresholds without modification, Scenes A and B are honestly classified as **FAIL on the P95 criterion** ($33.3\text{ ms} > 30.0\text{ ms}$), caused by 60 Hz display quantization ($16.67\text{ ms} \rightarrow 33.33\text{ ms}$) and initial JIT warm-up during short 60s runs. Scene D achieved **PASS FOR REPORTED METRICS ONLY** ($P95 = 16.8\text{ ms}$, avg FPS 59.2, zero frames $> 100\text{ ms}$), with full 30-minute sustained performance qualification recorded as **NOT ESTABLISHED BY THIS REPORT**.
 
 ### 2.4 Workstream D: UV Projection Implementation Truth
 - **Source Code Verification:** In `frontend/src/viewer/geo.ts` (lines 46–60), the engine evaluates polygon normal axes at vertex construction time and projects coordinates onto XZ, ZY, or XY.
@@ -77,7 +80,7 @@ $$\mathbf{ENGINEERING\ CLOSURE\ APPROVED\ WITH\ DOCUMENTED\ LIMITATIONS}$$
 | **G2 — Asset Contract** | Semantic finish roles vs. physical PBR materials | 4 semantic roles (`wood/fabric/front/body`) validated; 4 PBR materials resolved | **PASS** |
 | **G3 — Geometry Accounting** | Reconciled parts & base triangle calculations | 358 parts (223 boxes, 123 cyls, 12 lofts) = 8,960 base triangles | **PASS** |
 | **G4 — Scene D Geometry** | Real viewer evidence & complete scene breakdown | 10,498 triangles broken down into floor, wall, lamp, furn, and shell | **PASS** |
-| **G5 — Performance Evidence** | Scene A/B P95 investigation & Scene D benchmark | Canonical thresholds preserved; P95 quantization limitation documented | **PASS** |
+| **G5 — Performance Evidence** | Scene A/B P95 investigation & Scene D benchmark | Canonical thresholds preserved; Scene A/B P95 FAIL documented; Scene D PASS FOR REPORTED METRICS ONLY | **PASS WITH DOCUMENTED LIMITATIONS** |
 | **G6 — Projection Truth** | Source-backed UV projection classification | Dominant-Axis Planar Projection verified in `geo.ts`; triplanar claim retracted | **PASS** |
 | **G7 — Package Freeze** | Exact package hash, size, and unsigned state | 228,192 bytes, SHA-256 `bef07c16...` frozen as unsigned development build | **PASS** |
 | **G8 — Signing Handoff** | Precise Ed25519 signing instructions for custodian | `EXTERNAL_SIGNING_HANDOFF.md` complete for key `d08c59237e4f` | **PASS** |

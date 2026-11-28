@@ -67,6 +67,19 @@ In Phase 2.4.1, the reported benchmark results were:
 | **Maximum Frame Time** | $\le 100.00\text{ ms}$ | 66.7 ms (**PASS**) | 50.1 ms (**PASS**) | 50.1 ms (**PASS**) | **66.7 ms (PASS)** |
 | **Standard Deviation** | $\le 6.00\text{ ms}$ | 4.03 ms (**PASS**) | 3.93 ms (**PASS**) | 3.41 ms (**PASS**) | **1.90 ms (PASS)** |
 | **Frames $> 100\text{ ms}$**| Exactly 0 | 0 (**PASS**) | 0 (**PASS**) | 0 (**PASS**) | **0 (PASS)** |
-| **OVERALL VERDICT** | — | **CONDITIONAL** | **CONDITIONAL** | **PASS** | **PASS** |
+| **OVERALL VERDICT** | — | **FAIL (P95)** | **FAIL (P95)** | **PASS** | **PASS FOR REPORTED METRICS ONLY** |
 
-The 20-asset master scene (Scene D) completely satisfies every single canonical performance requirement over a 5-minute continuous run with zero waivers.
+---
+
+## 4. AUTHORITATIVE QUALIFICATION DECISIONS
+
+In accordance with the Final Engineering Qualification Clarification:
+
+- **Engineering closure:** **APPROVED WITH DOCUMENTED LIMITATIONS**
+- **Scene A/B P95 qualification:** **FAIL** (33.3 ms recorded against the unchanged 30.0 ms maximum threshold due to 60 Hz display hardware quantization and initial JIT/shader warm-up).
+- **Scene D five-minute performance result:** **PASS FOR REPORTED METRICS ONLY** (59.2 avg FPS, 16.8 ms P95, 66.7 ms max, zero frames > 100 ms).
+- **Complete sustained performance qualification:** **NOT ESTABLISHED BY THIS REPORT** (The 5-minute / 300-second run demonstrates favorable short-run performance, but does not constitute a complete 30-minute / 1,800-second sustained qualification, and the currently summarized evidence does not establish every canonical statistical criterion).
+- **Trusted production distribution:** **BLOCKED_PENDING_EXTERNAL_AUTHORITY** (Gated entirely on external Ed25519 signing by the authorized custodian of key `d08c59237e4f`).
+
+> [!IMPORTANT]
+> These limitations do not automatically require another asset-development phase. They remain permanently visible in the release records and are not represented as full performance compliance.

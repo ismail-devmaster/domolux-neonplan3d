@@ -17,6 +17,13 @@
     "max_frame_ms_max": 100.0,
     "std_dev_ms_max": 6.0
   },
+  "authoritative_qualification": {
+    "engineering_closure": "APPROVED WITH DOCUMENTED LIMITATIONS",
+    "scene_a_b_p95_qualification": "FAIL",
+    "scene_d_five_minute_result": "PASS FOR REPORTED METRICS ONLY",
+    "complete_sustained_performance_qualification": "NOT ESTABLISHED BY THIS REPORT",
+    "trusted_production_distribution": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+  },
   "scenes": {
     "sceneA": {
       "name": "Scene A: Penthouse Living",
@@ -40,7 +47,7 @@
         "p99": "PASS",
         "max_frame": "PASS",
         "std_dev": "PASS",
-        "overall_scene_verdict": "CONDITIONALLY_QUALIFIED_WITH_DOCUMENTED_P95_LIMITATION"
+        "overall_scene_verdict": "FAIL"
       }
     },
     "sceneB": {
@@ -65,7 +72,7 @@
         "p99": "PASS",
         "max_frame": "PASS",
         "std_dev": "PASS",
-        "overall_scene_verdict": "CONDITIONALLY_QUALIFIED_WITH_DOCUMENTED_P95_LIMITATION"
+        "overall_scene_verdict": "FAIL"
       }
     },
     "sceneC": {
@@ -115,7 +122,7 @@
         "p99": "PASS",
         "max_frame": "PASS",
         "std_dev": "PASS",
-        "overall_scene_verdict": "PASS"
+        "overall_scene_verdict": "PASS FOR REPORTED METRICS ONLY"
       }
     }
   }
