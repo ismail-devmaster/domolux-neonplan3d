@@ -1,0 +1,222 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "arch_cove_ceiling",
+      "name": {
+        "en": "Domolux Concealed Architectural Cove Ceiling Assembly",
+        "de": "Domolux Abgeh\u00e4ngte Voutendecke mit Indirektlicht",
+        "ar": "\u0633\u0642\u0641 \u0645\u0633\u062a\u0639\u0627\u0631 \u0628\u0625\u0636\u0627\u0621\u0629 \u0645\u062e\u0641\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "ceiling",
+      "room": [
+        "living",
+        "dining",
+        "bedroom"
+      ],
+      "size": [
+        3.0,
+        3.0,
+        0.25
+      ],
+      "mount": "ceiling",
+      "light": "ceiling",
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.42,
+          "w": 1.0,
+          "d": 0.16,
+          "y": 0.0,
+          "h": 0.8,
+          "color": "#dedbd5",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.42,
+          "w": 1.0,
+          "d": 0.16,
+          "y": 0.0,
+          "h": 0.8,
+          "color": "#dedbd5",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.42,
+          "z": 0,
+          "w": 0.16,
+          "d": 0.68,
+          "y": 0.0,
+          "h": 0.8,
+          "color": "#dedbd5",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.42,
+          "z": 0,
+          "w": 0.16,
+          "d": 0.68,
+          "y": 0.0,
+          "h": 0.8,
+          "color": "#dedbd5",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.32,
+          "w": 0.8,
+          "d": 0.08,
+          "y": 0.5,
+          "h": 0.1,
+          "color": "#dedbd5",
+          "finish": "body"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.32,
+          "w": 0.8,
+          "d": 0.08,
+          "y": 0.5,
+          "h": 0.1,
+          "color": "#dedbd5",
+          "finish": "body"
+        },
+        {
+          "shape": "box",
+          "x": -0.32,
+          "z": 0,
+          "w": 0.08,
+          "d": 0.56,
+          "y": 0.5,
+          "h": 0.1,
+          "color": "#dedbd5",
+          "finish": "body"
+        },
+        {
+          "shape": "box",
+          "x": 0.32,
+          "z": 0,
+          "w": 0.08,
+          "d": 0.56,
+          "y": 0.5,
+          "h": 0.1,
+          "color": "#dedbd5",
+          "finish": "body"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.32,
+          "w": 0.78,
+          "d": 0.04,
+          "y": 0.62,
+          "h": 0.06,
+          "color": "#fff5e6",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.32,
+          "w": 0.78,
+          "d": 0.04,
+          "y": 0.62,
+          "h": 0.06,
+          "color": "#fff5e6",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": -0.32,
+          "z": 0,
+          "w": 0.04,
+          "d": 0.54,
+          "y": 0.62,
+          "h": 0.06,
+          "color": "#fff5e6",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0.32,
+          "z": 0,
+          "w": 0.04,
+          "d": 0.54,
+          "y": 0.62,
+          "h": 0.06,
+          "color": "#fff5e6",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 0.6,
+          "d": 0.6,
+          "y": 0.85,
+          "h": 0.15,
+          "color": "#f5f3f0",
+          "finish": "body",
+          "edges": "faint"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.3,
+          "w": 0.62,
+          "d": 0.02,
+          "y": 0.83,
+          "h": 0.04,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.3,
+          "w": 0.62,
+          "d": 0.02,
+          "y": 0.83,
+          "h": 0.04,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.02,
+          "d": 0.62,
+          "y": 0.83,
+          "h": 0.04,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.02,
+          "d": 0.62,
+          "y": 0.83,
+          "h": 0.04,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "bio_indoor_tree_planter",
+      "name": {
+        "en": "Domolux Sculptural Indoor Tree Architectural Planter",
+        "de": "Domolux Architektonischer Zimmerbaum im Kannelierten Pflanzk\u00fcbel",
+        "ar": "\u062d\u0648\u0636 \u0634\u062c\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Signature Biophilic Architectural Elements",
+      "group": "living",
+      "room": [
+        "living",
+        "dining",
+        "hall",
+        "office"
+      ],
+      "size": [
+        1.2,
+        1.2,
+        2.4
+      ],
+      "mount": "floor",
+      "parts": [
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.7,
+          "d": 0.7,
+          "y": 0.0,
+          "h": 0.35,
+          "color": "#dedbd5",
+          "axis": "y",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.74,
+          "d": 0.74,
+          "y": 0.0,
+          "h": 0.04,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.72,
+          "d": 0.72,
+          "y": 0.33,
+          "h": 0.03,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.66,
+          "d": 0.66,
+          "y": 0.32,
+          "h": 0.02,
+          "color": "#1c1815",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.12,
+          "d": 0.12,
+          "y": 0.34,
+          "h": 0.26,
+          "color": "#30261f",
+          "axis": "y",
+          "finish": "wood",
+          "material": "oak_smoked"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.1,
+          "z": -0.08,
+          "w": 0.07,
+          "d": 0.07,
+          "y": 0.58,
+          "h": 0.22,
+          "color": "#30261f",
+          "axis": "y",
+          "finish": "wood",
+          "material": "oak_smoked",
+          "rot": 18
+        },
+        {
+          "shape": "cyl",
+          "x": 0.12,
+          "z": -0.06,
+          "w": 0.07,
+          "d": 0.07,
+          "y": 0.58,
+          "h": 0.24,
+          "color": "#30261f",
+          "axis": "y",
+          "finish": "wood",
+          "material": "oak_smoked",
+          "rot": -22
+        },
+        {
+          "shape": "cyl",
+          "x": 0.02,
+          "z": 0.1,
+          "w": 0.06,
+          "d": 0.06,
+          "y": 0.6,
+          "h": 0.2,
+          "color": "#30261f",
+          "axis": "y",
+          "finish": "wood",
+          "material": "oak_smoked",
+          "rot": 10
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.76,
+          "d": 0.76,
+          "y": 0.82,
+          "h": 0.16,
+          "color": "#2d5234",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.18,
+          "z": -0.14,
+          "w": 0.52,
+          "d": 0.52,
+          "y": 0.74,
+          "h": 0.18,
+          "color": "#36613e",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.18,
+          "z": -0.12,
+          "w": 0.52,
+          "d": 0.52,
+          "y": 0.76,
+          "h": 0.18,
+          "color": "#284b2f",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.04,
+          "z": 0.18,
+          "w": 0.5,
+          "d": 0.5,
+          "y": 0.72,
+          "h": 0.17,
+          "color": "#36613e",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.46,
+          "d": 0.46,
+          "y": 0.92,
+          "h": 0.08,
+          "color": "#42754c",
+          "axis": "y",
+          "finish": "body"
+        }
+      ]
+    }
+  ]
+}

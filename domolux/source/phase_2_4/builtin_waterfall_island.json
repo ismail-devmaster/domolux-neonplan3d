@@ -1,0 +1,218 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "builtin_waterfall_island",
+      "name": {
+        "en": "Domolux Waterfall Bookmatched Stone Kitchen Island",
+        "de": "Domolux K\u00fccheninsel mit Wasserfall-Steinkante",
+        "ar": "\u062c\u0632\u064a\u0631\u0629 \u0645\u0637\u0628\u062e \u0631\u062e\u0627\u0645\u064a\u0629 \u0628\u062d\u0648\u0627\u0641 \u0634\u0644\u0627\u0644\u064a\u0629 \u0645\u062a\u0635\u0644\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "kitchen",
+      "room": [
+        "kitchen",
+        "dining"
+      ],
+      "size": [
+        2.8,
+        1.1,
+        0.92
+      ],
+      "mount": "floor",
+      "surface": true,
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 1.0,
+          "d": 1.0,
+          "y": 0.94,
+          "h": 0.06,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.475,
+          "z": 0,
+          "w": 0.05,
+          "d": 1.0,
+          "y": 0.0,
+          "h": 0.94,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.475,
+          "z": 0,
+          "w": 0.05,
+          "d": 1.0,
+          "y": 0.0,
+          "h": 0.94,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.05,
+          "w": 0.9,
+          "d": 0.85,
+          "y": 0.92,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.12,
+          "w": 0.9,
+          "d": 0.68,
+          "y": 0.08,
+          "h": 0.84,
+          "color": "#28201a",
+          "finish": "wood",
+          "material": "walnut_american"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.1,
+          "w": 0.88,
+          "d": 0.6,
+          "y": 0.0,
+          "h": 0.08,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.3375,
+          "z": -0.47,
+          "w": 0.21,
+          "d": 0.03,
+          "y": 0.1,
+          "h": 0.8,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.3375,
+          "z": -0.475,
+          "w": 0.16,
+          "d": 0.015,
+          "y": 0.87,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.1125,
+          "z": -0.47,
+          "w": 0.21,
+          "d": 0.03,
+          "y": 0.1,
+          "h": 0.8,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.1125,
+          "z": -0.475,
+          "w": 0.16,
+          "d": 0.015,
+          "y": 0.87,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.1125,
+          "z": -0.47,
+          "w": 0.21,
+          "d": 0.03,
+          "y": 0.1,
+          "h": 0.8,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.1125,
+          "z": -0.475,
+          "w": 0.16,
+          "d": 0.015,
+          "y": 0.87,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.3375,
+          "z": -0.47,
+          "w": 0.21,
+          "d": 0.03,
+          "y": 0.1,
+          "h": 0.8,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.3375,
+          "z": -0.475,
+          "w": 0.16,
+          "d": 0.015,
+          "y": 0.87,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.28,
+          "w": 0.9,
+          "d": 0.36,
+          "y": 0.92,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.1,
+          "w": 0.88,
+          "d": 0.03,
+          "y": 0.08,
+          "h": 0.84,
+          "color": "#28201a",
+          "finish": "wood",
+          "material": "walnut_american"
+        }
+      ]
+    }
+  ]
+}

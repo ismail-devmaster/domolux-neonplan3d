@@ -1,0 +1,248 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "light_magnetic_track",
+      "name": {
+        "en": "Domolux Magnetic Track Lighting System with Pods",
+        "de": "Domolux Magnetisches Stromschienen-Lichtsystem",
+        "ar": "\u0646\u0638\u0627\u0645 \u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a \u0645\u0639 \u0643\u0634\u0627\u0641\u0627\u062a \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062a\u0648\u062c\u064a\u0647 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "living",
+        "kitchen",
+        "gallery",
+        "office"
+      ],
+      "size": [
+        2.0,
+        0.06,
+        0.18
+      ],
+      "mount": "ceiling",
+      "light": "spot",
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 1.0,
+          "d": 0.6,
+          "y": 0.8,
+          "h": 0.2,
+          "color": "#18181c",
+          "finish": "body",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 0.96,
+          "d": 0.35,
+          "y": 0.7,
+          "h": 0.1,
+          "color": "#0d0d0f"
+        },
+        {
+          "shape": "box",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.4,
+          "y": 0.65,
+          "h": 0.15,
+          "color": "#18181c"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.02,
+          "d": 0.02,
+          "y": 0.55,
+          "h": 0.1,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.05,
+          "y": 0.15,
+          "h": 0.4,
+          "color": "#18181c",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.052,
+          "d": 0.052,
+          "y": 0.12,
+          "h": 0.06,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.3,
+          "z": 0,
+          "w": 0.04,
+          "d": 0.04,
+          "y": 0.1,
+          "h": 0.02,
+          "color": "#fff5e0",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.4,
+          "y": 0.65,
+          "h": 0.15,
+          "color": "#18181c"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0,
+          "w": 0.02,
+          "d": 0.02,
+          "y": 0.55,
+          "h": 0.1,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.05,
+          "y": 0.15,
+          "h": 0.4,
+          "color": "#18181c",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0,
+          "w": 0.052,
+          "d": 0.052,
+          "y": 0.12,
+          "h": 0.06,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0,
+          "w": 0.04,
+          "d": 0.04,
+          "y": 0.1,
+          "h": 0.02,
+          "color": "#fff5e0",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.4,
+          "y": 0.65,
+          "h": 0.15,
+          "color": "#18181c"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.02,
+          "d": 0.02,
+          "y": 0.55,
+          "h": 0.1,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.05,
+          "d": 0.05,
+          "y": 0.15,
+          "h": 0.4,
+          "color": "#18181c",
+          "axis": "y",
+          "finish": "body"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.052,
+          "d": 0.052,
+          "y": 0.12,
+          "h": 0.06,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.3,
+          "z": 0,
+          "w": 0.04,
+          "d": 0.04,
+          "y": 0.1,
+          "h": 0.02,
+          "color": "#fff5e0",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0.15,
+          "z": 0,
+          "w": 0.18,
+          "d": 0.35,
+          "y": 0.65,
+          "h": 0.12,
+          "color": "#18181c"
+        },
+        {
+          "shape": "box",
+          "x": 0.15,
+          "z": 0,
+          "w": 0.17,
+          "d": 0.3,
+          "y": 0.6,
+          "h": 0.05,
+          "color": "#ffffff",
+          "glow": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "timestamp": "2026-11-28T20:16:11.068Z",
+  "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+  "browser": "Google Chrome",
+  "scenes": {
+    "sceneA": {
+      "metrics": {
+        "drawCalls": 12,
+        "triangles": 1374,
+        "activeTextures": 14,
+        "furnMeshGroups": 0,
+        "furnMeshMaterials": 1,
+        "materialTypes": [
+          "unknown"
+        ]
+      },
+      "performance": {
+        "sampleCount": 100,
+        "avgFrameTimeMs": 17.03,
+        "minFrameTimeMs": 0.4,
+        "maxFrameTimeMs": 38.7,
+        "calculatedFps": 58.7
+      }
+    },
+    "sceneB": {
+      "metrics": {
+        "drawCalls": 12,
+        "triangles": 1374,
+        "activeTextures": 17,
+        "furnMeshGroups": 0,
+        "furnMeshMaterials": 1,
+        "materialTypes": [
+          "unknown"
+        ]
+      },
+      "performance": {
+        "sampleCount": 100,
+        "avgFrameTimeMs": 18.06,
+        "minFrameTimeMs": 0.3,
+        "maxFrameTimeMs": 57.1,
+        "calculatedFps": 55.4
+      }
+    },
+    "sceneC": {
+      "metrics": {
+        "drawCalls": 12,
+        "triangles": 1374,
+        "activeTextures": 20,
+        "furnMeshGroups": 0,
+        "furnMeshMaterials": 1,
+        "materialTypes": [
+          "unknown"
+        ]
+      },
+      "performance": {
+        "sampleCount": 100,
+        "avgFrameTimeMs": 16.54,
+        "minFrameTimeMs": 0.2,
+        "maxFrameTimeMs": 36.5,
+        "calculatedFps": 60.5
+      }
+    },
+    "sceneD": {
+      "metrics": {
+        "drawCalls": 12,
+        "triangles": 1374,
+        "activeTextures": 20,
+        "furnMeshGroups": 0,
+        "furnMeshMaterials": 1,
+        "materialTypes": [
+          "unknown"
+        ]
+      },
+      "performance": {
+        "sampleCount": 100,
+        "avgFrameTimeMs": 16.72,
+        "minFrameTimeMs": 0.5,
+        "maxFrameTimeMs": 30.9,
+        "calculatedFps": 59.8
+      }
+    }
+  },
+  "closeups": {
+    "waterfallIsland": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4/closeup_waterfall_island_calacatta.png"
+    },
+    "flutedPanel": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4/closeup_fluted_wall_panel_oak.png"
+    },
+    "pendantCluster": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4/closeup_pendant_cluster_brass.png"
+    },
+    "mediaWall": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4/closeup_media_wall_walnut.png"
+    },
+    "mossHex": {
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/phase-2.4/closeup_bio_moss_hex.png"
+    }
+  },
+  "performance": {},
+  "errors": [],
+  "textureRequests": [
+    {
+      "texture": "oak_smoked_diffuse.png",
+      "bytes": 378463,
+      "status": 200
+    },
+    {
+      "texture": "oak_smoked_roughness.png",
+      "bytes": 6522,
+      "status": 200
+    },
+    {
+      "texture": "oak_smoked_normal.png",
+      "bytes": 1021464,
+      "status": 200
+    },
+    {
+      "texture": "calacatta_diffuse.png",
+      "bytes": 981878,
+      "status": 200
+    },
+    {
+      "texture": "calacatta_roughness.png",
+      "bytes": 368381,
+      "status": 200
+    },
+    {
+      "texture": "calacatta_normal.png",
+      "bytes": 1700273,
+      "status": 200
+    },
+    {
+      "texture": "walnut_diffuse.png",
+      "bytes": 488733,
+      "status": 200
+    },
+    {
+      "texture": "walnut_roughness.png",
+      "bytes": 6522,
+      "status": 200
+    },
+    {
+      "texture": "walnut_normal.png",
+      "bytes": 1262074,
+      "status": 200
+    }
+  ]
+}
