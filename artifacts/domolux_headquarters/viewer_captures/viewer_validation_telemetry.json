@@ -1,0 +1,859 @@
+{
+  "timestamp": "2026-12-01T10:21:44.921Z",
+  "source_building": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/domolux_hq_master_building.json",
+  "package_sha256": "bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7",
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "page_errors": [
+    "HTTP 404 http://127.0.0.1:35965/private/packs/starter.json",
+    "HTTP 404 http://127.0.0.1:35965/private/packs/src/index.json",
+    "HTTP 404 http://127.0.0.1:35965/favicon.ico"
+  ],
+  "textures_loaded": {
+    "calacatta_diffuse.png": {
+      "status": 200,
+      "bytes": 981878,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_diffuse.png"
+    },
+    "calacatta_roughness.png": {
+      "status": 200,
+      "bytes": 368381,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_roughness.png"
+    },
+    "calacatta_normal.png": {
+      "status": 200,
+      "bytes": 1700273,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_normal.png"
+    },
+    "oak_smoked_diffuse.png": {
+      "status": 200,
+      "bytes": 378463,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_diffuse.png"
+    },
+    "oak_smoked_roughness.png": {
+      "status": 200,
+      "bytes": 6522,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_roughness.png"
+    },
+    "oak_smoked_normal.png": {
+      "status": 200,
+      "bytes": 1021464,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_normal.png"
+    },
+    "brass_brushed_diffuse.png": {
+      "status": 200,
+      "bytes": 63656,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_diffuse.png"
+    },
+    "brass_brushed_roughness.png": {
+      "status": 200,
+      "bytes": 728546,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_roughness.png"
+    },
+    "brass_brushed_normal.png": {
+      "status": 200,
+      "bytes": 220475,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_normal.png"
+    },
+    "walnut_diffuse.png": {
+      "status": 200,
+      "bytes": 488733,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_diffuse.png"
+    },
+    "walnut_roughness.png": {
+      "status": 200,
+      "bytes": 6522,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_roughness.png"
+    },
+    "walnut_normal.png": {
+      "status": 200,
+      "bytes": 1262074,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_normal.png"
+    }
+  },
+  "views": [
+    {
+      "name": "Exterior 3/4 Perspective",
+      "file": "01_exterior_3_4_perspective.png",
+      "floorId": null,
+      "floorStack": "stacked",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": false,
+      "tx": -7.2,
+      "ty": 7.4,
+      "tz": 1.5,
+      "radius": 66,
+      "theta": 0.72,
+      "phi": 1.08,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/01_exterior_3_4_perspective.png",
+      "metrics": {
+        "drawCalls": 543,
+        "renderedTris": 170862,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Full Isometric View",
+      "file": "02_full_isometric_view.png",
+      "floorId": null,
+      "floorStack": "stacked",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": false,
+      "tx": -7.2,
+      "ty": 7.5,
+      "tz": 1.5,
+      "radius": 68,
+      "theta": 0.785,
+      "phi": 0.88,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/02_full_isometric_view.png",
+      "metrics": {
+        "drawCalls": 543,
+        "renderedTris": 170862,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Four-Floor Cutaway / Exploded House View",
+      "file": "03_four_floor_cutaway_exploded.png",
+      "floorId": null,
+      "floorStack": "stacked",
+      "wallMode": "auto",
+      "explode": true,
+      "hideRoof": false,
+      "tx": -7.2,
+      "ty": 10.5,
+      "tz": 1.5,
+      "radius": 70,
+      "theta": 0.65,
+      "phi": 1.02,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/03_four_floor_cutaway_exploded.png",
+      "metrics": {
+        "drawCalls": 543,
+        "renderedTris": 170862,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Roof-Inclusive Overview",
+      "file": "04_roof_inclusive_overview.png",
+      "floorId": null,
+      "floorStack": "stacked",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": false,
+      "tx": -7.2,
+      "ty": 14.8,
+      "tz": 1.5,
+      "radius": 60,
+      "theta": -0.58,
+      "phi": 0.72,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/04_roof_inclusive_overview.png",
+      "metrics": {
+        "drawCalls": 541,
+        "renderedTris": 170290,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 01 — Premium Medical Clinic",
+      "file": "05_level_01_medical_clinic.png",
+      "floorId": "floor_level_01_clinic",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -7.2,
+      "ty": 1.2,
+      "tz": 1.5,
+      "radius": 64,
+      "theta": 0.72,
+      "phi": 0.76,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/05_level_01_medical_clinic.png",
+      "metrics": {
+        "drawCalls": 110,
+        "renderedTris": 36182,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 02 — Contemporary Design Startup",
+      "file": "06_level_02_design_startup.png",
+      "floorId": "floor_level_02_design",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -7.2,
+      "ty": 5.2,
+      "tz": 1.5,
+      "radius": 64,
+      "theta": 0.72,
+      "phi": 0.76,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/06_level_02_design_startup.png",
+      "metrics": {
+        "drawCalls": 116,
+        "renderedTris": 33865,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 — DOMOLUX Flagship Headquarters",
+      "file": "07_level_03_domolux_headquarters.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -7.2,
+      "ty": 8.8,
+      "tz": 1.5,
+      "radius": 64,
+      "theta": 0.72,
+      "phi": 0.76,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/07_level_03_domolux_headquarters.png",
+      "metrics": {
+        "drawCalls": 167,
+        "renderedTris": 43963,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 04 — Premium Law Firm",
+      "file": "08_level_04_law_firm.png",
+      "floorId": "floor_level_04_law",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -7.2,
+      "ty": 12.4,
+      "tz": 1.5,
+      "radius": 64,
+      "theta": 0.72,
+      "phi": 0.76,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/08_level_04_law_firm.png",
+      "metrics": {
+        "drawCalls": 104,
+        "renderedTris": 39283,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Roof — Landscaped Terrace & Sky Pavilion",
+      "file": "09_level_05_rooftop_terrace.png",
+      "floorId": "floor_level_05_rooftop",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": false,
+      "tx": -7.2,
+      "ty": 15.6,
+      "tz": 1.5,
+      "radius": 62,
+      "theta": 0.65,
+      "phi": 0.74,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/09_level_05_rooftop_terrace.png",
+      "metrics": {
+        "drawCalls": 69,
+        "renderedTris": 19695,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone A — Executive Reception & Stair Spine",
+      "file": "10_l3_zone_a_executive_reception.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -3.4,
+      "ty": 8.7,
+      "tz": -0.2,
+      "radius": 9.8,
+      "theta": 0.65,
+      "phi": 1.04,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/10_l3_zone_a_executive_reception.png",
+      "metrics": {
+        "drawCalls": 163,
+        "renderedTris": 43393,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone B — Smart-Home Architecture Showroom",
+      "file": "11_l3_zone_b_smart_home_showroom.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -3,
+      "ty": 8.7,
+      "tz": -14.2,
+      "radius": 10.5,
+      "theta": 0.72,
+      "phi": 1.02,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/11_l3_zone_b_smart_home_showroom.png",
+      "metrics": {
+        "drawCalls": 160,
+        "renderedTris": 42805,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone C — Boardroom & Strategic Briefing",
+      "file": "12_l3_zone_c_boardroom.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -3.7,
+      "ty": 8.8,
+      "tz": -23,
+      "radius": 9.6,
+      "theta": 0.68,
+      "phi": 1.02,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/12_l3_zone_c_boardroom.png",
+      "metrics": {
+        "drawCalls": 160,
+        "renderedTris": 42805,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone D — Flagship Executive Office",
+      "file": "13_l3_zone_d_executive_office.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -3.2,
+      "ty": 8.7,
+      "tz": 13,
+      "radius": 10,
+      "theta": 0.65,
+      "phi": 1.02,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/13_l3_zone_d_executive_office.png",
+      "metrics": {
+        "drawCalls": 165,
+        "renderedTris": 43959,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone E — Client Hospitality & Restroom Suites",
+      "file": "14_l3_zone_e_collaboration_hospitality.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -9.8,
+      "ty": 8.7,
+      "tz": 4.5,
+      "radius": 10.2,
+      "theta": 2.35,
+      "phi": 1,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/14_l3_zone_e_collaboration_hospitality.png",
+      "metrics": {
+        "drawCalls": 163,
+        "renderedTris": 43957,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Level 03 Zone F — Culinary Tasting Bar & Tech Lab",
+      "file": "15_l3_zone_f_tech_lab_tasting_bar.png",
+      "floorId": "floor_level_03_domolux",
+      "floorStack": "single",
+      "wallMode": "auto",
+      "explode": false,
+      "hideRoof": true,
+      "tx": -9.5,
+      "ty": 8.7,
+      "tz": 20.5,
+      "radius": 12.2,
+      "theta": 0.75,
+      "phi": 1,
+      "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/viewer_captures/15_l3_zone_f_tech_lab_tasting_bar.png",
+      "metrics": {
+        "drawCalls": 164,
+        "renderedTris": 43959,
+        "floors": [
+          {
+            "id": "floor_level_01_clinic",
+            "furnTris": 17894,
+            "lampTris": 5120,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_02_design",
+            "furnTris": 15864,
+            "lampTris": 6000,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_03_domolux",
+            "furnTris": 22946,
+            "lampTris": 7836,
+            "roomCount": 8
+          },
+          {
+            "id": "floor_level_04_law",
+            "furnTris": 23300,
+            "lampTris": 4284,
+            "roomCount": 9
+          },
+          {
+            "id": "floor_level_05_rooftop",
+            "furnTris": 6718,
+            "lampTris": 2340,
+            "roomCount": 2
+          }
+        ]
+      }
+    }
+  ]
+}

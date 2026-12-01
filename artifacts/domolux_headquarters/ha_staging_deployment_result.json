@@ -1,0 +1,169 @@
+{
+  "timestamp": "2026-12-01T10:21:43.464Z",
+  "staging_url": "http://127.0.0.1:8125",
+  "container": "domolux-ha-test",
+  "action": "updated_existing_staging_plan",
+  "plan_id": "padd70d65e8",
+  "project_name": "DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+  "saved_revision": 5,
+  "post_restart_revision": 5,
+  "integration_version": "4.0.2.2b1",
+  "main_plan_untouched": {
+    "revision": 0,
+    "floors": 0,
+    "rooms": 0
+  },
+  "plans_list_post_restart": [
+    {
+      "id": "main",
+      "name": null,
+      "icon": null,
+      "site": null,
+      "created": null,
+      "revision": 0,
+      "floors": 0,
+      "rooms": 0,
+      "furniture": 0
+    },
+    {
+      "id": "padd70d65e8",
+      "name": "DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+      "icon": "🏢",
+      "site": null,
+      "created": 1796119536.2551818,
+      "revision": 5,
+      "floors": 5,
+      "rooms": 37,
+      "furniture": 260
+    }
+  ],
+  "summary_saved": {
+    "floors": [
+      {
+        "id": "floor_level_01_clinic",
+        "name": "Level 01 — Premium Medical Clinic",
+        "elevation": 0,
+        "height": 3.8,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 48,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_02_design",
+        "name": "Level 02 — Contemporary Design Startup",
+        "elevation": 4,
+        "height": 3.4,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 52,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_03_domolux",
+        "name": "Level 03 — DOMOLUX Headquarters",
+        "elevation": 7.6,
+        "height": 3.4,
+        "rooms": 8,
+        "openings": 15,
+        "furniture": 80,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_04_law",
+        "name": "Level 04 — Premium Law Firm",
+        "elevation": 11.2,
+        "height": 3.4,
+        "rooms": 9,
+        "openings": 15,
+        "furniture": 50,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_05_rooftop",
+        "name": "Roof — Landscaped Terrace & Sky Pavilion",
+        "elevation": 14.8,
+        "height": 3,
+        "rooms": 2,
+        "openings": 4,
+        "furniture": 30,
+        "outdoor": 11
+      }
+    ],
+    "total_rooms": 37,
+    "total_openings": 66,
+    "total_furniture": 260,
+    "total_outdoor": 11,
+    "signature_assets_count": 20
+  },
+  "summary_post_restart": {
+    "floors": [
+      {
+        "id": "floor_level_01_clinic",
+        "name": "Level 01 — Premium Medical Clinic",
+        "elevation": 0,
+        "height": 3.8,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 48,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_02_design",
+        "name": "Level 02 — Contemporary Design Startup",
+        "elevation": 4,
+        "height": 3.4,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 52,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_03_domolux",
+        "name": "Level 03 — DOMOLUX Headquarters",
+        "elevation": 7.6,
+        "height": 3.4,
+        "rooms": 8,
+        "openings": 15,
+        "furniture": 80,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_04_law",
+        "name": "Level 04 — Premium Law Firm",
+        "elevation": 11.2,
+        "height": 3.4,
+        "rooms": 9,
+        "openings": 15,
+        "furniture": 50,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_05_rooftop",
+        "name": "Roof — Landscaped Terrace & Sky Pavilion",
+        "elevation": 14.8,
+        "height": 3,
+        "rooms": 2,
+        "openings": 4,
+        "furniture": 30,
+        "outdoor": 11
+      }
+    ],
+    "total_rooms": 37,
+    "total_openings": 66,
+    "total_furniture": 260,
+    "total_outdoor": 11,
+    "signature_assets_count": 20
+  },
+  "ui_capture": {
+    "switched": {
+      "ok": true,
+      "switchedByApi": true,
+      "activePlan": "padd70d65e8",
+      "version": null,
+      "floorCount": 5
+    },
+    "screenshot": "/home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/ha_staging_project_reopened.png",
+    "url": "http://127.0.0.1:8125/neonplan3d"
+  }
+}
