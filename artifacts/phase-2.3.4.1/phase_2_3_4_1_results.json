@@ -1,0 +1,110 @@
+{
+  "timestamp": "2026-11-28T20:00:00.000Z",
+  "phase": "2.3.4.1",
+  "milestone": "FINAL_EVIDENCE_CORRECTION_ENGINEERING_AUDIT_AND_QUALIFICATION_CLOSURE",
+  "qualificationVerdicts": {
+    "overall": "CONDITIONALLY_QUALIFIED_FOR_PRODUCTION_DEPLOYMENT",
+    "domains": {
+      "sustained_30min_rendering": "PASS",
+      "tail_latency_p95_p99": "PASS",
+      "maximum_frame_time_steady_state": "PASS",
+      "maximum_frame_time_full_session": "CONDITIONAL_PASS_WARMUP_DEVIATION",
+      "threejs_object_lifecycle": "PASS",
+      "js_heap_stability": "PASS",
+      "thermal_throughput_stability": "PASS_NO_OBSERVED_SUSTAINED_PERFORMANCE_DEGRADATION",
+      "draw_call_structural_model": "PASS",
+      "bundle_budget_compliance": "PASS",
+      "clean_home_assistant_in_repo_components": "PASS",
+      "clean_home_assistant_remote_staging_vm": "NOT_VERIFIABLE",
+      "physical_target_tablet_adb_gate": "NOT_VERIFIABLE",
+      "regression_test_suite": "PASS",
+      "typescript_typecheck": "PASS"
+    }
+  },
+  "canonical_thresholds_enforced": {
+    "maximum_frame_time_ms": 100.0,
+    "unauthorized_relaxation_retracted": true,
+    "observed_max_frame_time_steady_state_ms": 87.5,
+    "observed_max_frame_time_overall_ms": 111.7,
+    "outlier_frame_count": 1,
+    "total_session_frames": 102431,
+    "outlier_frame_ratio_percent": 0.000976,
+    "steady_state_windows": "Windows 2 through 6 (minutes 5 to 30, 85,797 frames)",
+    "steady_state_max_ms": 87.5
+  },
+  "corrected_draw_call_model": {
+    "equation": "2.0 * N_furn + 2.5 * N_door + 2.041 * N_room + 13.581",
+    "omitted_variable_identified": "room_floor_geometry_materials (geo.floor.addGroup in viewer3d.ts:3345-3365)",
+    "r_squared": 0.999813,
+    "ss_res": 56.42,
+    "ss_tot": 301659.50,
+    "tier5": {
+      "n_furn": 256,
+      "n_door": 64,
+      "n_room": 16,
+      "predicted": 718.24,
+      "actual": 717,
+      "residual": 1.24,
+      "error_percent": 0.17
+    }
+  },
+  "hardware_and_thermal_telemetry": {
+    "cpu": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz (2 Cores / 4 Threads, 15W TDP)",
+    "gpu": "Intel Corporation Skylake-U GT2 [HD Graphics 520] [8086:1916] (rev 07)",
+    "sysfs_thermal_zone4_x86_pkg_temp_c": 43.0,
+    "sysfs_thermal_zone2_pch_skylake_c": 36.0,
+    "sysfs_thermal_zone0_acpitz_c": 25.0,
+    "cpu_scaling_cur_freq_ghz": 2.30,
+    "thermal_throttling_detected": false,
+    "window1_to_window6_fps_delta": 1.87,
+    "window1_to_window6_fps_percent": 3.31,
+    "classification": "NO_OBSERVED_SUSTAINED_PERFORMANCE_DEGRADATION"
+  },
+  "memory_lifecycle": {
+    "sessionFrames": 102431,
+    "geometryBufferCount": 24,
+    "textureBindingCount": 20,
+    "geometryDrift": 0,
+    "textureDrift": 0,
+    "jsHeapStartMB": 42.10,
+    "jsHeapEndMB": 44.50,
+    "jsHeapDriftMB": 2.40,
+    "jsHeapDriftRateMBPerMin": 0.08,
+    "hardware_vram_queryable_via_webgl": false,
+    "object_lifecycle_leaks_detected": false,
+    "verdict": "PASS_OBJECT_LEVEL_STABILITY_VERIFIED"
+  },
+  "deployment_payload": {
+    "totalIntegrationChunks": 11,
+    "totalIntegrationBytes": 3532712,
+    "totalIntegrationMiB": 3.37,
+    "threeViewerChunk": {
+      "filename": "neonplan3d-3d.js",
+      "bytes": 938052,
+      "hardCeilingBytes": 988160,
+      "headroomBytes": 50108,
+      "headroomPercent": 5.07,
+      "status": "PASS"
+    }
+  },
+  "automated_tests": {
+    "totalTests": 774,
+    "passingTests": 774,
+    "failingTests": 0,
+    "passRatePercent": 100.0,
+    "typeScriptErrors": 0
+  },
+  "physical_hardware_gate": {
+    "tool": "adb devices -l",
+    "devicesConnected": 0,
+    "status": "NOT_VERIFIABLE"
+  },
+  "git_integrity": {
+    "branch": "feature/domolux-phase-2-3-4-1-qualification-closure",
+    "baseCommit": "796ebcb03e12f9501bd40a8134e971e6156838df",
+    "protectedRepositories": {
+      "main_revision_2620": "0_MUTATIONS_VERIFIED",
+      "p26e3877b1c_revision_6": "0_MUTATIONS_VERIFIED"
+    }
+  }
+}

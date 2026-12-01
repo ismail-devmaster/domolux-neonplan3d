@@ -1,0 +1,283 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "builtin_double_vanity",
+      "name": {
+        "en": "Domolux Floating Luxury Dual-Basin Vanity System",
+        "de": "Domolux Schwebender Doppel-Waschtisch",
+        "ar": "\u0648\u062d\u062f\u0629 \u062d\u0648\u0636 \u062d\u0645\u0627\u0645 \u0645\u0632\u062f\u0648\u062c \u0645\u0639\u0644\u0642\u0629 \u0641\u0627\u062e\u0631\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "bath",
+      "room": [
+        "bath"
+      ],
+      "size": [
+        1.8,
+        0.55,
+        0.85
+      ],
+      "mount": "wall",
+      "wall_y": 0.4,
+      "surface": true,
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.04,
+          "w": 0.96,
+          "d": 0.88,
+          "y": 0.08,
+          "h": 0.54,
+          "color": "#28201a",
+          "finish": "wood",
+          "material": "walnut_american"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 1.0,
+          "d": 1.0,
+          "y": 0.62,
+          "h": 0.08,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.47,
+          "w": 1.0,
+          "d": 0.06,
+          "y": 0.62,
+          "h": 0.12,
+          "color": "#ffffff",
+          "material": "marble_calacatta"
+        },
+        {
+          "shape": "box",
+          "x": -0.27,
+          "z": 0.02,
+          "w": 0.28,
+          "d": 0.55,
+          "y": 0.54,
+          "h": 0.08,
+          "color": "#ffffff",
+          "material": "marble_calacatta"
+        },
+        {
+          "shape": "box",
+          "x": -0.27,
+          "z": 0.02,
+          "w": 0.24,
+          "d": 0.48,
+          "y": 0.55,
+          "h": 0.06,
+          "color": "#1a1a1a"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.27,
+          "z": -0.32,
+          "w": 0.03,
+          "d": 0.03,
+          "y": 0.7,
+          "h": 0.22,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.27,
+          "z": -0.22,
+          "w": 0.025,
+          "d": 0.2,
+          "y": 0.9,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.17,
+          "z": -0.32,
+          "w": 0.04,
+          "d": 0.04,
+          "y": 0.7,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.27,
+          "z": 0.02,
+          "w": 0.28,
+          "d": 0.55,
+          "y": 0.54,
+          "h": 0.08,
+          "color": "#ffffff",
+          "material": "marble_calacatta"
+        },
+        {
+          "shape": "box",
+          "x": 0.27,
+          "z": 0.02,
+          "w": 0.24,
+          "d": 0.48,
+          "y": 0.55,
+          "h": 0.06,
+          "color": "#1a1a1a"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.27,
+          "z": -0.32,
+          "w": 0.03,
+          "d": 0.03,
+          "y": 0.7,
+          "h": 0.22,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.27,
+          "z": -0.22,
+          "w": 0.025,
+          "d": 0.2,
+          "y": 0.9,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.37,
+          "z": -0.32,
+          "w": 0.04,
+          "d": 0.04,
+          "y": 0.7,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.245,
+          "z": 0.43,
+          "w": 0.465,
+          "d": 0.04,
+          "y": 0.1,
+          "h": 0.24,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.245,
+          "z": 0.46,
+          "w": 0.3,
+          "d": 0.02,
+          "y": 0.3,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.245,
+          "z": 0.43,
+          "w": 0.465,
+          "d": 0.04,
+          "y": 0.1,
+          "h": 0.24,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.245,
+          "z": 0.46,
+          "w": 0.3,
+          "d": 0.02,
+          "y": 0.3,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.245,
+          "z": 0.43,
+          "w": 0.465,
+          "d": 0.04,
+          "y": 0.36,
+          "h": 0.24,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.245,
+          "z": 0.46,
+          "w": 0.3,
+          "d": 0.02,
+          "y": 0.56,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.245,
+          "z": 0.43,
+          "w": 0.465,
+          "d": 0.04,
+          "y": 0.36,
+          "h": 0.24,
+          "color": "#3d2d22",
+          "finish": "front",
+          "material": "walnut_american",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.245,
+          "z": 0.46,
+          "w": 0.3,
+          "d": 0.02,
+          "y": 0.56,
+          "h": 0.025,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0,
+          "w": 0.9,
+          "d": 0.04,
+          "y": 0.04,
+          "h": 0.02,
+          "color": "#fff2db",
+          "glow": true
+        }
+      ]
+    }
+  ]
+}

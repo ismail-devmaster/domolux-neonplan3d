@@ -1,0 +1,208 @@
+{
+  "path": "/home/ismabeast/Desktop/ponglearn/neonplan3d/domolux/dist/domolux_signature_assets_phase_2_4.fp3dpack",
+  "sizeBytes": 228192,
+  "sha256": "bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7",
+  "itemCount": 20,
+  "items": [
+    {
+      "id": "arch_column_cladding",
+      "name": "Domolux Sculptural Fluted Column Cladding Assembly",
+      "parts": 19,
+      "size": [
+        0.65,
+        0.65,
+        2.8
+      ]
+    },
+    {
+      "id": "arch_cove_ceiling",
+      "name": "Domolux Concealed Architectural Cove Ceiling Assembly",
+      "parts": 17,
+      "size": [
+        3,
+        3,
+        0.25
+      ]
+    },
+    {
+      "id": "arch_fluted_wall_panel",
+      "name": "Domolux Sculpted Fluted Boiserie Wall Panel Assembly",
+      "parts": 23,
+      "size": [
+        2.4,
+        0.08,
+        2.7
+      ]
+    },
+    {
+      "id": "arch_glass_balustrade",
+      "name": "Domolux Signature Frameless Glass Balustrade System",
+      "parts": 13,
+      "size": [
+        2.4,
+        0.12,
+        1.05
+      ]
+    },
+    {
+      "id": "arch_slatted_divider",
+      "name": "Domolux Aerodynamic Timber Slat Spatial Divider",
+      "parts": 34,
+      "size": [
+        2.2,
+        0.18,
+        2.7
+      ]
+    },
+    {
+      "id": "arch_wall_niche",
+      "name": "Domolux Monolithic Calacatta Marble Architectural Niche",
+      "parts": 19,
+      "size": [
+        1.2,
+        0.28,
+        2.1
+      ]
+    },
+    {
+      "id": "bio_architectural_partition",
+      "name": "Domolux Biophilic Tiered Planter Spatial Partition",
+      "parts": 18,
+      "size": [
+        2.4,
+        0.4,
+        2.4
+      ]
+    },
+    {
+      "id": "bio_indoor_tree_planter",
+      "name": "Domolux Sculptural Indoor Tree Architectural Planter",
+      "parts": 13,
+      "size": [
+        1.2,
+        1.2,
+        2.4
+      ]
+    },
+    {
+      "id": "bio_moss_acoustic_hex",
+      "name": "Domolux Preserved Moss Hexagonal Acoustic Relief",
+      "parts": 18,
+      "size": [
+        2,
+        0.15,
+        1.8
+      ]
+    },
+    {
+      "id": "bio_planter_bench",
+      "name": "Domolux Integrated Stone & Timber Planter Bench",
+      "parts": 19,
+      "size": [
+        2.2,
+        0.7,
+        0.95
+      ]
+    },
+    {
+      "id": "builtin_double_vanity",
+      "name": "Domolux Floating Luxury Dual-Basin Vanity System",
+      "parts": 22,
+      "size": [
+        1.8,
+        0.55,
+        0.85
+      ]
+    },
+    {
+      "id": "builtin_entry_console",
+      "name": "Domolux Sculptural Radiused Floating Entry Console",
+      "parts": 11,
+      "size": [
+        1.4,
+        0.35,
+        0.28
+      ]
+    },
+    {
+      "id": "builtin_media_wall",
+      "name": "Domolux Signature Architectural Media Wall Suite",
+      "parts": 22,
+      "size": [
+        3.2,
+        0.45,
+        2.4
+      ]
+    },
+    {
+      "id": "builtin_pantry_cabinet",
+      "name": "Domolux Full-Height Architectural Pantry Tower",
+      "parts": 14,
+      "size": [
+        1.2,
+        0.65,
+        2.4
+      ]
+    },
+    {
+      "id": "builtin_wardrobe_bay",
+      "name": "Domolux Walk-In Wardrobe Architectural Storage Bay",
+      "parts": 25,
+      "size": [
+        2,
+        0.6,
+        2.4
+      ]
+    },
+    {
+      "id": "builtin_waterfall_island",
+      "name": "Domolux Waterfall Bookmatched Stone Kitchen Island",
+      "parts": 16,
+      "size": [
+        2.8,
+        1.1,
+        0.92
+      ]
+    },
+    {
+      "id": "light_linear_channel",
+      "name": "Domolux Recessed Trimless Architectural Linear Light",
+      "parts": 7,
+      "size": [
+        2.4,
+        0.08,
+        0.08
+      ]
+    },
+    {
+      "id": "light_magnetic_track",
+      "name": "Domolux Magnetic Track Lighting System with Pods",
+      "parts": 19,
+      "size": [
+        2,
+        0.06,
+        0.18
+      ]
+    },
+    {
+      "id": "light_pendant_cluster",
+      "name": "Domolux Sculptural Luxury Tiered Pendant Cluster",
+      "parts": 21,
+      "size": [
+        1.1,
+        1.1,
+        1.4
+      ]
+    },
+    {
+      "id": "light_wall_washer_sconce",
+      "name": "Domolux Architectural Dual-Grazing Wall Sconce",
+      "parts": 8,
+      "size": [
+        0.15,
+        0.12,
+        0.45
+      ]
+    }
+  ]
+}

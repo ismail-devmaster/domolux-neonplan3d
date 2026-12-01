@@ -1,0 +1,100 @@
+{
+  "phase": "2.2",
+  "name": "Pack-Aware Architectural Openings System",
+  "status": "ACCEPTED",
+  "timestamp": "2026-11-27T21:34:00Z",
+  "git": {
+    "branch": "feature/domolux-phase-2-2-pack-aware-openings",
+    "base_commit": "ca9eb1e0f3f1cc03e4902badcf34536a9d13d831"
+  },
+  "package": {
+    "filename": "domolux_architectural_doors_2_2.fp3dpack",
+    "path": "domolux/dist/domolux_architectural_doors_2_2.fp3dpack",
+    "size_bytes": 30134,
+    "sha256": "3c66fa273130de075b79c1e5704efa65ac4deaf8fd9841077d423926fc19aa51",
+    "publisher_key_id": "d08c59237e4f",
+    "signature_status": "VALID",
+    "items_count": 2,
+    "items": [
+      {
+        "id": "door_flush_concealed",
+        "name": "Flush Concealed Minimalist Interior Door",
+        "nominal_size": [1.0, 0.15, 2.4],
+        "parts_count": 17,
+        "reveal_gap_mm": 5.0,
+        "finish_metal_count": 0
+      },
+      {
+        "id": "door_grand_pivot",
+        "name": "Grand Monumental Pivot Entrance Door",
+        "nominal_size": [1.4, 0.25, 2.8],
+        "parts_count": 29,
+        "pivot_axis_offset": 0.25,
+        "finish_metal_count": 0
+      }
+    ]
+  },
+  "openings_integration": {
+    "schema_fields_added": ["pack", "pack_asset"],
+    "backend_schema": "custom_components/neonplan3d/schema.py",
+    "frontend_interface": "frontend/src/model.ts",
+    "wall_void_generator": "frontend/src/viewer/build.ts",
+    "assembly_builder": "frontend/src/viewer/openings.ts",
+    "wall_void_triangles_inside": 0,
+    "genuine_cutout_verified": true
+  },
+  "runtime_metrics": {
+    "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+    "draw_calls": 13,
+    "triangles": 1580,
+    "active_textures": 11,
+    "js_console_errors": 0,
+    "screenshots": [
+      {
+        "filename": "candidate_concealed_door_viewer.png",
+        "size_bytes": 113607,
+        "sha256": "dd53ff07fe66d848b57316b08efff15437c66aa8d84324d5b784aab83e85ef2e"
+      },
+      {
+        "filename": "candidate_pivot_door_viewer.png",
+        "size_bytes": 115824,
+        "sha256": "1f5971a2bc87947eb1b6662e8be374a3134e4dde3fb2299ce72468f4eb9694a1"
+      }
+    ]
+  },
+  "bundle_budget": {
+    "neonplan3d_3d_bytes": 981918,
+    "ceiling_bytes": 988160,
+    "headroom_bytes": 6242,
+    "growth_bytes": 1240,
+    "status": "PASS"
+  },
+  "test_results": {
+    "phase_2_2_tests": "8/8 PASS",
+    "root_tests": "16/16 PASS",
+    "frontend_core_tests": "748/748 PASS",
+    "total_tests": "764/764 PASS",
+    "pass_rate_percent": 100.0
+  },
+  "protected_projects": {
+    "main_rev2620": "CONFIRMED_IMMUTABLE",
+    "p26e3877b1c_rev6": "CONFIRMED_IMMUTABLE",
+    "historical_pilot_pack": "CONFIRMED_IMMUTABLE",
+    "desk_rc1_pack": "CONFIRMED_IMMUTABLE"
+  },
+  "acceptance_gates": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS",
+    "G9": "PASS",
+    "G10": "PASS",
+    "G11": "PASS",
+    "G12": "PASS"
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "schema": "neonplan3d.asset_inventory.v1",
+  "timestamp": "2026-11-28T21:20:00Z",
+  "package_id": "domolux.signature_assets_phase_2_4",
+  "package_name": "Domolux Signature Architectural Asset Ecosystem (Phase 2.4)",
+  "package_size_bytes": 228341,
+  "asset_count": 20,
+  "total_parts": 358,
+  "assets": [
+    {
+      "id": "arch_column_cladding",
+      "name": {
+        "en": "Domolux Sculptural Fluted Column Cladding Assembly",
+        "de": "Domolux Kannelierte S\u00e4ulenverkleidung",
+        "ar": "\u0643\u0633\u0648\u0629 \u0623\u0639\u0645\u062f\u0629 \u0645\u062e\u062f\u062f\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "wall",
+      "room": [
+        "living",
+        "hall",
+        "office"
+      ],
+      "dimensions_meters": [
+        0.65,
+        0.65,
+        2.8
+      ],
+      "mount": "floor",
+      "part_count": 19,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "arch_cove_ceiling",
+      "name": {
+        "en": "Domolux Concealed Architectural Cove Ceiling Assembly",
+        "de": "Domolux Abgeh\u00e4ngte Voutendecke mit Indirektlicht",
+        "ar": "\u0633\u0642\u0641 \u0645\u0633\u062a\u0639\u0627\u0631 \u0628\u0625\u0636\u0627\u0621\u0629 \u0645\u062e\u0641\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "ceiling",
+      "room": [
+        "living",
+        "dining",
+        "bedroom"
+      ],
+      "dimensions_meters": [
+        3,
+        3,
+        0.25
+      ],
+      "mount": "ceiling",
+      "part_count": 17,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [
+        "body"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "arch_fluted_wall_panel",
+      "name": {
+        "en": "Domolux Sculpted Fluted Boiserie Wall Panel Assembly",
+        "de": "Domolux Kannelierte Wandpaneel-Baugruppe",
+        "ar": "\u0644\u0648\u062d\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u062e\u062f\u062f\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "wall",
+      "room": [
+        "living",
+        "bedroom",
+        "office"
+      ],
+      "dimensions_meters": [
+        2.4,
+        0.08,
+        2.7
+      ],
+      "mount": "wall",
+      "part_count": 23,
+      "materials": [
+        "brass_brushed",
+        "walnut_american"
+      ],
+      "finishes": [
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "arch_glass_balustrade",
+      "name": {
+        "en": "Domolux Signature Frameless Glass Balustrade System",
+        "de": "Domolux Rahmenloses Glasgel\u00e4ndersystem",
+        "ar": "\u0646\u0638\u0627\u0645 \u062f\u0631\u0627\u0628\u0632\u064a\u0646 \u0632\u062c\u0627\u062c\u064a \u0628\u062f\u0648\u0646 \u0625\u0637\u0627\u0631 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "stairs",
+      "room": [
+        "living",
+        "outdoor",
+        "hall"
+      ],
+      "dimensions_meters": [
+        2.4,
+        0.12,
+        1.05
+      ],
+      "mount": "floor",
+      "part_count": 13,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [],
+      "bounds_verified": true
+    },
+    {
+      "id": "arch_slatted_divider",
+      "name": {
+        "en": "Domolux Aerodynamic Timber Slat Spatial Divider",
+        "de": "Domolux Aerodynamischer Holzlamellen-Raumteiler",
+        "ar": "\u0641\u0627\u0635\u0644 \u0645\u0633\u0627\u062d\u064a \u0628\u0634\u0631\u0627\u0626\u062d \u062e\u0634\u0628\u064a\u0629 \u0627\u0646\u0633\u064a\u0627\u0628\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "living",
+      "room": [
+        "living",
+        "dining",
+        "office",
+        "hall"
+      ],
+      "dimensions_meters": [
+        2.2,
+        0.18,
+        2.7
+      ],
+      "mount": "floor",
+      "part_count": 34,
+      "materials": [
+        "brass_brushed",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "arch_wall_niche",
+      "name": {
+        "en": "Domolux Monolithic Calacatta Marble Architectural Niche",
+        "de": "Domolux Monolithische Calacatta-Marmornische",
+        "ar": "\u062a\u062c\u0648\u064a\u0641 \u062c\u062f\u0627\u0631\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0645\u0646 \u0631\u062e\u0627\u0645 \u0643\u0627\u0644\u0627\u0643\u0627\u062a\u0627 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "wall",
+      "room": [
+        "bath",
+        "living",
+        "hall"
+      ],
+      "dimensions_meters": [
+        1.2,
+        0.28,
+        2.1
+      ],
+      "mount": "wall",
+      "part_count": 19,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta"
+      ],
+      "finishes": [],
+      "bounds_verified": true
+    },
+    {
+      "id": "bio_architectural_partition",
+      "name": {
+        "en": "Domolux Biophilic Tiered Planter Spatial Partition",
+        "de": "Domolux Biophiler Raumteiler mit Integrierten Pflanzkuben",
+        "ar": "\u0642\u0627\u0637\u0639 \u0645\u0633\u0627\u062d\u064a \u062d\u064a\u0648\u064a \u0628\u0637\u0648\u0627\u0628\u0642 \u0623\u062d\u0648\u0627\u0636 \u0646\u0628\u0627\u062a\u064a\u0629 \u0645\u062f\u0645\u062c\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Signature Biophilic Architectural Elements",
+      "group": "living",
+      "room": [
+        "living",
+        "dining",
+        "office"
+      ],
+      "dimensions_meters": [
+        2.4,
+        0.4,
+        2.4
+      ],
+      "mount": "floor",
+      "part_count": 18,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "body",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "bio_indoor_tree_planter",
+      "name": {
+        "en": "Domolux Sculptural Indoor Tree Architectural Planter",
+        "de": "Domolux Architektonischer Zimmerbaum im Kannelierten Pflanzk\u00fcbel",
+        "ar": "\u062d\u0648\u0636 \u0634\u062c\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Signature Biophilic Architectural Elements",
+      "group": "living",
+      "room": [
+        "living",
+        "dining",
+        "hall",
+        "office"
+      ],
+      "dimensions_meters": [
+        1.2,
+        1.2,
+        2.4
+      ],
+      "mount": "floor",
+      "part_count": 13,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "body",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "bio_moss_acoustic_hex",
+      "name": {
+        "en": "Domolux Preserved Moss Hexagonal Acoustic Relief",
+        "de": "Domolux Sechseckiges Moos-Akustik-Wandrelief",
+        "ar": "\u0644\u0648\u062d\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0635\u0648\u062a\u064a\u0629 \u0633\u062f\u0627\u0633\u064a\u0629 \u0645\u0646 \u0627\u0644\u0637\u062d\u0627\u0644\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a\u0629 \u0627\u0644\u0645\u062d\u0641\u0648\u0638\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Signature Biophilic Architectural Elements",
+      "group": "decor",
+      "room": [
+        "living",
+        "office",
+        "hall"
+      ],
+      "dimensions_meters": [
+        2,
+        0.15,
+        1.8
+      ],
+      "mount": "wall",
+      "part_count": 18,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "oak_smoked",
+        "walnut_american"
+      ],
+      "finishes": [
+        "body"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "bio_planter_bench",
+      "name": {
+        "en": "Domolux Integrated Stone & Timber Planter Bench",
+        "de": "Domolux Architektonische Pflanzbank aus Stein und Holz",
+        "ar": "\u0645\u0642\u0639\u062f \u062c\u0644\u0648\u0633 \u0645\u0639\u0645\u0627\u0631\u064a \u0645\u062f\u0645\u062c \u0645\u0639 \u062d\u0648\u0636 \u0646\u0628\u0627\u062a\u0627\u062a \u0645\u0646 \u0627\u0644\u0631\u062e\u0627\u0645 \u0648\u0627\u0644\u062e\u0634\u0628 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Signature Biophilic Architectural Elements",
+      "group": "living",
+      "room": [
+        "living",
+        "hall",
+        "outdoor"
+      ],
+      "dimensions_meters": [
+        2.2,
+        0.7,
+        0.95
+      ],
+      "mount": "floor",
+      "part_count": 19,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "body",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_double_vanity",
+      "name": {
+        "en": "Domolux Floating Luxury Dual-Basin Vanity System",
+        "de": "Domolux Schwebender Doppel-Waschtisch",
+        "ar": "\u0648\u062d\u062f\u0629 \u062d\u0648\u0636 \u062d\u0645\u0627\u0645 \u0645\u0632\u062f\u0648\u062c \u0645\u0639\u0644\u0642\u0629 \u0641\u0627\u062e\u0631\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "bath",
+      "room": [
+        "bath"
+      ],
+      "dimensions_meters": [
+        1.8,
+        0.55,
+        0.85
+      ],
+      "mount": "wall",
+      "part_count": 22,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "finishes": [
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_entry_console",
+      "name": {
+        "en": "Domolux Sculptural Radiused Floating Entry Console",
+        "de": "Domolux Schwebende Eingangskonsole mit Rundkanten",
+        "ar": "\u0637\u0627\u0648\u0644\u0629 \u0645\u062f\u062e\u0644 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u0639\u0644\u0642\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "hall",
+      "room": [
+        "hall",
+        "living"
+      ],
+      "dimensions_meters": [
+        1.4,
+        0.35,
+        0.28
+      ],
+      "mount": "wall",
+      "part_count": 11,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "finishes": [
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_media_wall",
+      "name": {
+        "en": "Domolux Signature Architectural Media Wall Suite",
+        "de": "Domolux Architektonische Medienwand-Baugruppe",
+        "ar": "\u0648\u062d\u062f\u0629 \u062c\u062f\u0627\u0631\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0639\u0631\u0636 \u0648\u0627\u0644\u0648\u0633\u0627\u0626\u0637 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "living",
+      "room": [
+        "living"
+      ],
+      "dimensions_meters": [
+        3.2,
+        0.45,
+        2.4
+      ],
+      "mount": "floor",
+      "part_count": 22,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "oak_smoked",
+        "walnut_american"
+      ],
+      "finishes": [
+        "fabric",
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_pantry_cabinet",
+      "name": {
+        "en": "Domolux Full-Height Architectural Pantry Tower",
+        "de": "Domolux Raumhoher Architektonischer Vorratsschrank",
+        "ar": "\u062e\u0632\u0627\u0646\u0629 \u0645\u0624\u0646 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u0628\u0627\u0631\u062a\u0641\u0627\u0639 \u0643\u0627\u0645\u0644 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "kitchen",
+      "room": [
+        "kitchen",
+        "storage"
+      ],
+      "dimensions_meters": [
+        1.2,
+        0.65,
+        2.4
+      ],
+      "mount": "floor",
+      "part_count": 14,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "marble_calacatta",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_wardrobe_bay",
+      "name": {
+        "en": "Domolux Walk-In Wardrobe Architectural Storage Bay",
+        "de": "Domolux Begehbarer Kleiderschrank-Systemkorpus",
+        "ar": "\u0648\u062d\u062f\u0629 \u062e\u0632\u0627\u0646\u0629 \u0645\u0644\u0627\u0628\u0633 \u0645\u0641\u062a\u0648\u062d\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "storage",
+      "room": [
+        "bedroom",
+        "storage"
+      ],
+      "dimensions_meters": [
+        2,
+        0.6,
+        2.4
+      ],
+      "mount": "floor",
+      "part_count": 25,
+      "materials": [
+        "brass_brushed",
+        "default",
+        "oak_smoked"
+      ],
+      "finishes": [
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "builtin_waterfall_island",
+      "name": {
+        "en": "Domolux Waterfall Bookmatched Stone Kitchen Island",
+        "de": "Domolux K\u00fccheninsel mit Wasserfall-Steinkante",
+        "ar": "\u062c\u0632\u064a\u0631\u0629 \u0645\u0637\u0628\u062e \u0631\u062e\u0627\u0645\u064a\u0629 \u0628\u062d\u0648\u0627\u0641 \u0634\u0644\u0627\u0644\u064a\u0629 \u0645\u062a\u0635\u0644\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Built-In Luxury Interior Systems",
+      "group": "kitchen",
+      "room": [
+        "kitchen",
+        "dining"
+      ],
+      "dimensions_meters": [
+        2.8,
+        1.1,
+        0.92
+      ],
+      "mount": "floor",
+      "part_count": 16,
+      "materials": [
+        "brass_brushed",
+        "marble_calacatta",
+        "walnut_american"
+      ],
+      "finishes": [
+        "front",
+        "wood"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "light_linear_channel",
+      "name": {
+        "en": "Domolux Recessed Trimless Architectural Linear Light",
+        "de": "Domolux Randlose Architektonische Lichtlinie",
+        "ar": "\u0642\u0646\u0627\u0629 \u0625\u0636\u0627\u0621\u0629 \u062e\u0637\u064a\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629 \u063a\u0627\u0626\u0631\u0629 \u0628\u062f\u0648\u0646 \u0625\u0637\u0627\u0631 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "living",
+        "hall",
+        "kitchen",
+        "office"
+      ],
+      "dimensions_meters": [
+        2.4,
+        0.08,
+        0.08
+      ],
+      "mount": "ceiling",
+      "part_count": 7,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [
+        "body"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "light_magnetic_track",
+      "name": {
+        "en": "Domolux Magnetic Track Lighting System with Pods",
+        "de": "Domolux Magnetisches Stromschienen-Lichtsystem",
+        "ar": "\u0646\u0638\u0627\u0645 \u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a \u0645\u0639 \u0643\u0634\u0627\u0641\u0627\u062a \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062a\u0648\u062c\u064a\u0647 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "living",
+        "kitchen",
+        "gallery",
+        "office"
+      ],
+      "dimensions_meters": [
+        2,
+        0.06,
+        0.18
+      ],
+      "mount": "ceiling",
+      "part_count": 19,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [
+        "body"
+      ],
+      "bounds_verified": true
+    },
+    {
+      "id": "light_pendant_cluster",
+      "name": {
+        "en": "Domolux Sculptural Luxury Tiered Pendant Cluster",
+        "de": "Domolux Mehrstufiges Luxus-Pendelleuchten-Cluster",
+        "ar": "\u062b\u0631\u064a\u0627 \u0645\u0639\u0644\u0642\u0629 \u0645\u062a\u062f\u0631\u062c\u0629 \u0641\u0627\u062e\u0631\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "dining",
+        "living",
+        "hall"
+      ],
+      "dimensions_meters": [
+        1.1,
+        1.1,
+        1.4
+      ],
+      "mount": "ceiling",
+      "part_count": 21,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [],
+      "bounds_verified": true
+    },
+    {
+      "id": "light_wall_washer_sconce",
+      "name": {
+        "en": "Domolux Architectural Dual-Grazing Wall Sconce",
+        "de": "Domolux Architektonische Wandleuchte mit Wandstreiflicht",
+        "ar": "\u0634\u0645\u0639\u062f\u0627\u0646 \u062d\u0627\u0626\u0637\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0628\u062a\u0648\u062c\u064a\u0647 \u0625\u0636\u0627\u0621\u0629 \u0645\u0632\u062f\u0648\u062c \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "hall",
+        "living",
+        "bedroom"
+      ],
+      "dimensions_meters": [
+        0.15,
+        0.12,
+        0.45
+      ],
+      "mount": "wall",
+      "part_count": 8,
+      "materials": [
+        "brass_brushed",
+        "default"
+      ],
+      "finishes": [],
+      "bounds_verified": true
+    }
+  ]
+}

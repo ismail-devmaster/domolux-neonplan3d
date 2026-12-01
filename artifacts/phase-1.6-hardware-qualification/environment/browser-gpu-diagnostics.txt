@@ -1,0 +1,18 @@
+=== CHROME BROWSER GPU DIAGNOSTICS ===
+Timestamp: 2026-11-27T17:31:44.761Z
+Browser: Google Chrome 149.0.7827.200
+Display Server: X11 (DISPLAY=:0)
+Driver: Mesa 26.1.6
+Unmasked Vendor: Google Inc. (Intel)
+Unmasked Renderer: ANGLE (Intel, Mesa Intel(R) HD Graphics 520 (SKL GT2), OpenGL 4.6)
+WebGL Version: WebGL 2.0 (OpenGL ES 3.0 Chromium)
+GLSL Version: WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)
+Max Texture Size: 16384
+Max Draw Buffers: 8
+Max MSAA Samples: 16
+EXT_disjoint_timer_query_webgl2: true
+GPU Compositing: enabled
+WebGL: enabled
+Rasterization: enabled_force
+OpenGL: enabled_on
+Software Fallback: REJECTED (Hardware GPU active: Intel HD Graphics 520)

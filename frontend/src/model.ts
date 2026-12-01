@@ -168,6 +168,10 @@ export interface Opening {
   sill_board?: SillBoard | null;
   /** Ask before moving the blind or garage door; it then does not follow a swipe either. */
   confirm?: boolean;
+  /** Pack asset reference ("pack:<pack id>:<item id>"); null = built-in procedural door/window. */
+  pack?: string | null;
+  /** Alias for pack reference for semantic flexibility. */
+  pack_asset?: string | null;
   cover: EntityRef;
   contact: EntityRef;
   tilt: EntityRef;
@@ -750,6 +754,8 @@ export const PET_FURS_OF: Record<Pet["kind"], readonly string[]> = {
 export const DOG_BREEDS = ["dachshund", "pug", "terrier", "labrador", "shepherd"] as const;
 
 export interface BuildingSettings extends StylePlan {
+  /** Presentation tier: physically based materials, tone-mapped ACES rendering and lighting. */
+  presentation_tier?: boolean | null;
   /** The outside of the house in the homely styles ("#rrggbb", null = like the walls). */
   facade_color?: string | null;
   /** Own styles: built-in ones adjusted and named (listed with the others everywhere). */
@@ -1393,7 +1399,7 @@ export const DEFAULT_ENERGY: EnergySettings = {
   tariff: null,
 };
 
-export const FLOOR_MATERIALS = ["wood", "oak", "tiles", "carpet", "stone", "concrete"] as const;
+export const FLOOR_MATERIALS = ["wood", "oak", "tiles", "carpet", "stone", "concrete", "marble_calacatta", "walnut_american"] as const;
 
 export const DEFAULT_ROOF: RoofSettings = { type: "none", pitch: 35, overhang: 0.4 };
 

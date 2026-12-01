@@ -2,7 +2,7 @@
 // of plans and switches between them.
 
 import type { ReactiveController, ReactiveControllerHost } from "lit";
-import { fetchBuilding, isStalePlan, listPacks, listPlans, MAIN_PLAN, saveBuilding, subscribeBuilding, subscribePlans, type PlanEntry } from "./api.ts";
+import { fetchBuilding, isStalePlan, listPacks, listPlans, MAIN_PLAN, saveBuilding, subscribeBuilding, subscribePacks, subscribePlans, type PlanEntry } from "./api.ts";
 import { initDiagnostics } from "./diagnostics.ts";
 import { normalizeBuilding, type Building } from "./model.ts";
 import { setPacks, type FurniturePack } from "./packs.ts";
@@ -86,6 +86,7 @@ export class BuildingController implements ReactiveController {
   /** The plan asked for before the list is known (a card's `plan`, the panel's last one, a link). */
   private wanted: string | null = null;
   private unsubscribePlans: (() => Promise<void>) | null = null;
+  private unsubscribePacks: (() => Promise<void>) | null = null;
 
   private readonly host: ReactiveControllerHost;
   private hass: HomeAssistant | null = null;
@@ -128,6 +129,8 @@ export class BuildingController implements ReactiveController {
     this.unsubscribe = null;
     void this.unsubscribePlans?.();
     this.unsubscribePlans = null;
+    void this.unsubscribePacks?.();
+    this.unsubscribePacks = null;
   }
 
   /** The plan to show; before the list is known it is remembered and taken once the list arrives. */
@@ -271,6 +274,18 @@ export class BuildingController implements ReactiveController {
         });
       } catch {
         // older backend: one plan
+      }
+    }
+    if (!this.unsubscribePacks && this.connected) {
+      try {
+        this.unsubscribePacks = await subscribePacks(this.hass, (packs) => {
+          this.packs = packs;
+          setPacks(this.packs);
+          this.packsLoaded = true;
+          this.host.requestUpdate();
+        });
+      } catch {
+        // older backend: pack updates show on reload or local import
       }
     }
   }

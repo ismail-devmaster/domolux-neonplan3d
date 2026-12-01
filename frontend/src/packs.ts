@@ -41,6 +41,8 @@ export interface PackPart {
    * colour, a table's oak top the wood colour, a track light's dark housing the carcass colour.
    */
   finish?: "wood" | "fabric" | "front" | "body";
+  /** Optional physical PBR material reference (e.g. "oak_smoked", "brass_brushed") for Presentation Tier. */
+  material?: string;
   /** Outline: true (soft blue), "glow" (cyan like the walls) or "faint". */
   edges?: boolean | "glow" | "faint";
   /** Lamps: shines in the colour and brightness of the linked light. */

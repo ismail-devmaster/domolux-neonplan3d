@@ -4,6 +4,15 @@ All notable changes to NeonPlan 3D. The full notes in German and English are on 
 [releases page](https://github.com/Mastershort/neonplan3d/releases). Ideas and votes:
 [Discussions → Ideas](https://github.com/Mastershort/neonplan3d/discussions/categories/ideas).
 
+## 4.0.3
+
+Production compatibility and presentation-tier release:
+
+### New & Fixed
+- **Live pack subscription (`neonplan3d/packs/subscribe`):** pushes pack changes to open views on import, backup restore, or removal without requiring a full page reload (`const.py`, `storage.py`, `websocket.py`).
+- **Presentation tier & PBR material pipeline:** adds optional `presentation_tier` in `SETTINGS_SCHEMA`, `PresentationMaterialRegistry` (`marble_calacatta`, `walnut_american`, `oak_smoked`, `brass_brushed`), and 12 bundled 1024×1024 PBR texture maps under `frontend/textures/`.
+- **Pack & opening schema compatibility:** `OPENING_SCHEMA` supports optional `pack` and `pack_asset` references; `PART_SCHEMA` and `ITEM_SCHEMA` in `packs.py` support optional `material` and `category` metadata while preserving strict Ed25519 signature verification.
+
 ## 4.0.2
 
 Another fix round: dormers no longer stand in the room below, a garage roof stops at the house wall, the surroundings from the map lie on solid ground, and a card can have its own start view for a screen held upright.

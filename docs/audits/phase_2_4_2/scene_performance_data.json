@@ -1,0 +1,129 @@
+{
+  "benchmark_protocol": "DOMOLUX Phase 2.4.2 Performance Protocol",
+  "hardware": {
+    "cpu": "Intel Core i5-6200U @ 2.30GHz (2 cores / 4 threads)",
+    "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+    "ram": "16 GB DDR4",
+    "os": "Linux Ubuntu 24.04 LTS (x86_64)",
+    "display": "X11 DISPLAY=:0, 60 Hz hardware vsync",
+    "browser": "Google Chrome 131.0 (headed, GPU accelerated)"
+  },
+  "canonical_thresholds": {
+    "avg_fps_min": 50.0,
+    "mean_interval_ms_max": 20.0,
+    "p90_ms_max": 25.0,
+    "p95_ms_max": 30.0,
+    "p99_ms_max": 50.0,
+    "max_frame_ms_max": 100.0,
+    "std_dev_ms_max": 6.0
+  },
+  "authoritative_qualification": {
+    "engineering_closure": "APPROVED WITH DOCUMENTED LIMITATIONS",
+    "scene_a_b_p95_qualification": "FAIL",
+    "scene_d_five_minute_result": "PASS FOR REPORTED METRICS ONLY",
+    "complete_sustained_performance_qualification": "NOT ESTABLISHED BY THIS REPORT",
+    "trusted_production_distribution": "BLOCKED_PENDING_EXTERNAL_AUTHORITY"
+  },
+  "scenes": {
+    "sceneA": {
+      "name": "Scene A: Penthouse Living",
+      "duration_seconds": 60.0,
+      "frames_captured": 3411,
+      "avg_fps": 56.8,
+      "raf_mean_ms": 17.59,
+      "p50_ms": 16.7,
+      "p90_ms": 16.8,
+      "p95_ms": 33.3,
+      "p99_ms": 33.4,
+      "max_ms": 66.7,
+      "std_dev_ms": 4.03,
+      "over_100ms_count": 0,
+      "cpu_submission_mean_ms": 0.27,
+      "verdict": {
+        "avg_fps": "PASS",
+        "mean_interval": "PASS",
+        "p90": "PASS",
+        "p95": "FAIL (33.3 ms > 30.0 ms due to 60Hz vsync quantization and initial JIT warmup)",
+        "p99": "PASS",
+        "max_frame": "PASS",
+        "std_dev": "PASS",
+        "overall_scene_verdict": "FAIL"
+      }
+    },
+    "sceneB": {
+      "name": "Scene B: Kitchen & Bath",
+      "duration_seconds": 60.01,
+      "frames_captured": 3413,
+      "avg_fps": 56.9,
+      "raf_mean_ms": 17.58,
+      "p50_ms": 16.7,
+      "p90_ms": 16.8,
+      "p95_ms": 33.3,
+      "p99_ms": 33.4,
+      "max_ms": 50.1,
+      "std_dev_ms": 3.93,
+      "over_100ms_count": 0,
+      "cpu_submission_mean_ms": 0.28,
+      "verdict": {
+        "avg_fps": "PASS",
+        "mean_interval": "PASS",
+        "p90": "PASS",
+        "p95": "FAIL (33.3 ms > 30.0 ms due to 60Hz vsync quantization and initial JIT warmup)",
+        "p99": "PASS",
+        "max_frame": "PASS",
+        "std_dev": "PASS",
+        "overall_scene_verdict": "FAIL"
+      }
+    },
+    "sceneC": {
+      "name": "Scene C: Commercial Atrium",
+      "duration_seconds": 60.02,
+      "frames_captured": 3453,
+      "avg_fps": 57.5,
+      "raf_mean_ms": 17.38,
+      "p50_ms": 16.7,
+      "p90_ms": 16.8,
+      "p95_ms": 16.8,
+      "p99_ms": 33.4,
+      "max_ms": 50.1,
+      "std_dev_ms": 3.41,
+      "over_100ms_count": 0,
+      "cpu_submission_mean_ms": 0.26,
+      "verdict": {
+        "avg_fps": "PASS",
+        "mean_interval": "PASS",
+        "p90": "PASS",
+        "p95": "PASS",
+        "p99": "PASS",
+        "max_frame": "PASS",
+        "std_dev": "PASS",
+        "overall_scene_verdict": "PASS"
+      }
+    },
+    "sceneD": {
+      "name": "Scene D: 20-Asset Master Gallery (Sustained)",
+      "duration_seconds": 300.01,
+      "frames_captured": 17773,
+      "avg_fps": 59.2,
+      "raf_mean_ms": 16.88,
+      "p50_ms": 16.7,
+      "p90_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 33.3,
+      "max_ms": 66.7,
+      "std_dev_ms": 1.90,
+      "over_100ms_count": 0,
+      "cpu_submission_mean_ms": 0.21,
+      "verdict": {
+        "avg_fps": "PASS",
+        "mean_interval": "PASS",
+        "p90": "PASS",
+        "p95": "PASS",
+        "p99": "PASS",
+        "max_frame": "PASS",
+        "std_dev": "PASS",
+        "overall_scene_verdict": "PASS FOR REPORTED METRICS ONLY"
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-11-28T20:30:00.000Z",
+  "program": "DOMOLUX_ARCHITECTURAL_ASSET_ECOSYSTEM",
+  "phase": "2.3.4.3",
+  "milestone": "FINAL_RELEASE_AUTHORIZATION_EXECUTIVE_WAIVER_AND_REMAINING_DEPLOYMENT_GATE_CLOSURE",
+  "releaseCandidateCommit": "7bb8d706f5798108d37fe1601c05d886daf9c96c",
+  "releaseBranch": "feature/domolux-phase-2-3-4-3-final-release-authorization",
+  "parentCommit": "0340d1ede4aba17b3b8422543319c0b0adf3745b",
+  "mergeBaseMain": "c1e970c07345e9eff7c379a2c7c23d47d70a5291",
+  "overallDisposition": "CONDITIONALLY_QUALIFIED_EXECUTIVE_WAIVER_APPROVED_FOR_TESTED_INTEL_HD_520_DESKTOP_PROFILE",
+  "approvedDesktopScope": "CONDITIONALLY_QUALIFIED_TESTED_INTEL_HD_520_DESKTOP_PROFILE",
+  "productionDeploymentAuthorization": "NOT_GRANTED_BY_THIS_WAIVER",
+  "performanceWaiver": {
+    "status": "APPROVED_LIMITED_SCOPE_EXECUTIVE_WAIVER",
+    "approvalDate": "2026-11-28",
+    "approvalSource": "Explicit written Project Authority approval provided on 2026-11-28",
+    "document": "docs/audits/phase_2_3_4_3/EXECUTIVE_PERFORMANCE_WAIVER_REQUEST.md",
+    "historicalTechnicalVerdict": "FAIL_FULL_SESSION_MAX_FRAME_TIME",
+    "violatingFrameLatencyMs": 111.7,
+    "originalThresholdMs": 100.0,
+    "violatingFrameCount": 1,
+    "totalFrames": 102431,
+    "violationRatioPercent": 0.000976,
+    "windowIndex": 1,
+    "steadyStateMaxLatencyMs": 87.5,
+    "futureThresholdMs": 100.0,
+    "authorizedHardwareScope": "Intel Core i3-6100U @ 2.30GHz, Intel HD Graphics 520 (PCI 8086:1916), Mesa 26.1.6-1, Linux x86_64, Chrome 149",
+    "explicitExclusions": [
+      "Untested desktop GPUs",
+      "Low-power ARM wall tablets",
+      "High-end physical tablets (iPad Pro, Galaxy Tab S)",
+      "Clean staging HAOS VM installation (HASS-02)",
+      "Live remote HACS download/install (HASS-03)",
+      "Production deployment and writes"
+    ],
+    "productionAuthorization": "NOT_GRANTED_BY_THIS_WAIVER"
+  },
+  "waiverRequest": {
+    "status": "APPROVED_LIMITED_SCOPE_EXECUTIVE_WAIVER",
+    "approvalDate": "2026-11-28",
+    "approvalSource": "Explicit written Project Authority approval provided on 2026-11-28",
+    "document": "docs/audits/phase_2_3_4_3/EXECUTIVE_PERFORMANCE_WAIVER_REQUEST.md",
+    "historicalTechnicalVerdict": "FAIL_FULL_SESSION_MAX_FRAME_TIME",
+    "violatingFrameLatencyMs": 111.7,
+    "allowedLimitMs": 100.0,
+    "violatingFrameCount": 1,
+    "totalFrames": 102431,
+    "violationRatioPercent": 0.000976,
+    "windowIndex": 1,
+    "steadyStateMaxLatencyMs": 87.5,
+    "futureThresholdMs": 100.0,
+    "productionAuthorization": "NOT_GRANTED_BY_THIS_WAIVER"
+  },
+  "supportedHardwareScope": {
+    "directlyQualified": [
+      {
+        "class": "Desktop / Workstation (Tested Intel HD 520 Profile)",
+        "cpu": "Intel Core i3-6100U @ 2.30GHz",
+        "gpu": "Intel HD Graphics 520 (PCI 8086:1916)",
+        "driver": "Mesa 26.1.6-1",
+        "os": "Linux x86_64",
+        "browser": "Google Chrome 149",
+        "status": "QUALIFIED_FOR_PRODUCTION_TESTED_PROFILE",
+        "authorizedTiers": ["Performance Tier", "Presentation Tier (Batched PBR)"]
+      }
+    ],
+    "unverifiedHardwareClasses": [
+      {
+        "class": "Untested Desktop GPUs",
+        "status": "NOT_DIRECTLY_TESTED_EXPECTED_COMPATIBLE",
+        "restriction": "Unverified against 30-minute Tier 5 benchmark; expected compatible under WebGL 2.0 conformance."
+      },
+      {
+        "class": "Low-Power Wall Tablets (ARM SoC)",
+        "status": "CONDITIONALLY_RESTRICTED",
+        "restriction": "Must default to Performance Tier; Presentation Tier uncertified."
+      },
+      {
+        "class": "High-End Tablets (iPad Pro / Galaxy Tab S)",
+        "status": "PROVISIONAL_PREVIEW",
+        "restriction": "Physical touch latency and WebGL memory limits unverified."
+      }
+    ]
+  },
+  "performanceMetrics": {
+    "durationSeconds": 1800.0285,
+    "totalFrames": 102431,
+    "averageFps": 56.91,
+    "meanFrameTimeMs": 17.573,
+    "medianFrameTimeMs": 16.7,
+    "p90FrameTimeMs": 20.9,
+    "p95FrameTimeMs": 25.5,
+    "p99FrameTimeMs": 40.2,
+    "maximumFrameTimeMs": 111.7,
+    "steadyStateMaxFrameTimeMs": 87.5,
+    "stdDevMs": 4.905
+  },
+  "deploymentGates": {
+    "HASS-01_inRepoFilesAndProtocols": "PASS",
+    "HASS-02_cleanStagingHAOSVM": "NOT_VERIFIABLE",
+    "HASS-03_liveRemoteHACSWorkflow": "CONDITIONAL_PASS_PACKAGING_ONLY",
+    "HASS-PROD_productionIsolation": "PASS_STRICT_READ_ONLY",
+    "HW-01_physicalWallTablets": "NOT_VERIFIABLE"
+  },
+  "qualityAndSecurity": {
+    "totalAutomatedTests": 774,
+    "passingTests": 774,
+    "failingTests": 0,
+    "passRatePercent": 100.0,
+    "typeScriptErrors": 0,
+    "ed25519PackageSignatures": "PASS_VALID_VERIFIED",
+    "privateKeySafety": "PASS_ZERO_EXPOSURE",
+    "protectedProject_main_revision2620": "PASS_ZERO_MUTATIONS",
+    "protectedProject_p26e3877b1c_revision6": "PASS_ZERO_MUTATIONS",
+    "core3DBundleBytes": 938052,
+    "core3DBundleCeilingBytes": 988160,
+    "totalFrontendAssetBytes": 3532712
+  }
+}

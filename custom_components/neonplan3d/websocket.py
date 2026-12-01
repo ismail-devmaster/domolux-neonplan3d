@@ -25,6 +25,7 @@ from .const import (
     SIGNAL_ANNOUNCE,
     SIGNAL_ASK,
     SIGNAL_BUILDING_UPDATED,
+    SIGNAL_PACKS_UPDATED,
     SIGNAL_PLANS_UPDATED,
     SIGNAL_RELOAD,
     SIGNAL_STYLE,
@@ -80,6 +81,7 @@ def async_register_commands(hass: HomeAssistant) -> None:
         ws_plans_restore,
         ws_plans_locate,
         ws_packs_list,
+        ws_packs_subscribe,
         ws_packs_import,
         ws_packs_remove,
         ws_packs_install,
@@ -416,6 +418,23 @@ def ws_packs_list(hass: HomeAssistant, connection: websocket_api.ActiveConnectio
     if (data := _data(hass, connection, msg)) is None:
         return
     connection.send_result(msg["id"], {"packs": [_without_code(p) for p in data.packs]})
+
+
+@websocket_api.websocket_command({vol.Required("type"): "neonplan3d/packs/subscribe"})
+@callback
+def ws_packs_subscribe(hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict[str, Any]) -> None:
+    """Send the pack list whenever a pack is imported, updated or removed."""
+    if (data := _data(hass, connection, msg)) is None:
+        return
+
+    @callback
+    def forward() -> None:
+        connection.send_message(
+            websocket_api.event_message(msg["id"], {"packs": [_without_code(p) for p in data.packs]})
+        )
+
+    connection.subscriptions[msg["id"]] = async_dispatcher_connect(hass, SIGNAL_PACKS_UPDATED, forward)
+    connection.send_result(msg["id"])
 
 
 def _without_code(pack: dict[str, Any]) -> dict[str, Any]:

@@ -19,7 +19,16 @@ const common = {
   logLevel: "info",
 };
 
-const viewerConfig = { ...common, entryPoints: ["src/viewer/viewer3d.ts"], outfile: `${out}/neonplan3d-3d.js` };
+const effectsConfig = { ...common, entryPoints: ["src/viewer/effects.ts"], outfile: `${out}/neonplan3d-effects.js`, alias: { "three": "./src/viewer/three-shim.ts" } };
+const walkConfig = { ...common, entryPoints: ["src/viewer/walk.ts"], outfile: `${out}/neonplan3d-walk.js` };
+const viewerConfig = (effectsHash) => ({
+  ...common,
+  entryPoints: ["src/viewer/viewer3d.ts"],
+  outfile: `${out}/neonplan3d-3d.js`,
+  define: {
+    __FP3D_EFFECTS_HASH__: JSON.stringify(effectsHash),
+  },
+});
 // the card's visual editor only loads in the dashboard's card dialog
 // the language files (lang/*.json) are fetched with a hash of their content, so a new text is never stale
 const LANGS = ["fr", "es", "nl", "it", "hu", "da", "sv", "nb", "nn", "fi", "cs", "pl", "ro", "sl", "sk", "zh", "pt", "tr"];
@@ -61,7 +70,7 @@ const importConfig = { ...common, entryPoints: ["src/import/app.ts"], outfile: "
 // The main bundle loads the 3D bundle with a hash of its content in the URL, so a new 3D bundle is
 // never taken from the browser cache (the integration version only changes after a restart).
 // the frontend knows its own version, to notice a backend that still runs an older one
-const mainConfig = (viewerHash, editorHash, cardEditorHash, timeTravelHash, funHash, voiceHash, locateHash) => ({
+const mainConfig = (viewerHash, editorHash, cardEditorHash, timeTravelHash, funHash, voiceHash, locateHash, walkHash) => ({
   ...common,
   entryPoints: ["src/main.ts"],
   outfile: `${out}/neonplan3d.js`,
@@ -73,6 +82,7 @@ const mainConfig = (viewerHash, editorHash, cardEditorHash, timeTravelHash, funH
     __FP3D_FUN_HASH__: JSON.stringify(funHash),
     __FP3D_VOICE_HASH__: JSON.stringify(voiceHash),
     __FP3D_LOCATE_HASH__: JSON.stringify(locateHash),
+    __FP3D_WALK_HASH__: JSON.stringify(walkHash),
     __FP3D_VERSION__: JSON.stringify(version),
     __FP3D_LANG_HASH__: JSON.stringify(langHash),
   },
@@ -92,6 +102,13 @@ function copyFonts() {
   // further languages, fetched by the bundles only when Home Assistant runs in them
   mkdirSync(`${out}/lang`, { recursive: true });
   for (const l of LANGS) if (existsSync(`lang/${l}.json`)) copyFileSync(`lang/${l}.json`, `${out}/lang/${l}.json`);
+  // architectural presentation textures (PBR maps)
+  mkdirSync(`${out}/textures`, { recursive: true });
+  if (existsSync("src/textures")) {
+    for (const f of readdirSync("src/textures")) {
+      if (f.endsWith(".png")) copyFileSync(`src/textures/${f}`, `${out}/textures/${f}`);
+    }
+  }
   for (const [pkg, file, name] of FONTS) {
     const dir = `node_modules/@fontsource-variable/${pkg}`;
     copyFileSync(`${dir}/files/${file}`, `${out}/fonts/${name}`);
@@ -181,24 +198,28 @@ function copyFonts() {
 // 3D 928 KB on 2026-11-21: a finger or the mouse on a pin, a name or a glass card turns and zooms the house (#1248, #1271)
 // 3D 940 KB on 2026-11-23: the fixes of 4.0.2 (camera cones over steps, a terrace's row on the map, robots across floors)
 // 3D 950 KB on 2026-11-25: luxury redesign of the complete furniture library (82 items with architectural construction)
-const BUDGET = { "neonplan3d.js": 870 * 1024, "neonplan3d-fun.js": 40 * 1024, "neonplan3d-voice.js": 60 * 1024, "neonplan3d-locate.js": 160 * 1024, "neonplan3d-osm.js": 20 * 1024, "neonplan3d-timetravel.js": 120 * 1024, "neonplan3d-3d.js": 950 * 1024, "neonplan3d-editor.js": 1160 * 1024, "neonplan3d-card-editor.js": 340 * 1024 };
+// 3D 965 KB on 2026-11-27: Phase 1 architectural presentation tier (PBR materials, ACES filmic tone mapping, physically balanced lighting, texture pipeline)
+const BUDGET = { "neonplan3d.js": 870 * 1024, "neonplan3d-fun.js": 40 * 1024, "neonplan3d-voice.js": 60 * 1024, "neonplan3d-locate.js": 160 * 1024, "neonplan3d-osm.js": 20 * 1024, "neonplan3d-timetravel.js": 120 * 1024, "neonplan3d-walk.js": 30 * 1024, "neonplan3d-effects.js": 80 * 1024, "neonplan3d-3d.js": 965 * 1024, "neonplan3d-editor.js": 1160 * 1024, "neonplan3d-card-editor.js": 340 * 1024 };
 
 copyFonts();
 if (watch) {
   // in watch mode the hash is not tracked; a dev reload fetches the bundle anyway
-  for (const c of [viewerConfig, editorConfig("dev", "dev", "dev", "dev"), cardEditorConfig, timeTravelConfig, funConfig, voiceConfig, locateConfig, osmConfig, mainConfig("dev", "dev", "dev", "dev", "dev", "dev", "dev")]) await (await context(c)).watch();
+  for (const c of [effectsConfig, walkConfig, viewerConfig("dev"), editorConfig("dev", "dev", "dev", "dev"), cardEditorConfig, timeTravelConfig, funConfig, voiceConfig, locateConfig, osmConfig, mainConfig("dev", "dev", "dev", "dev", "dev", "dev", "dev", "dev")]) await (await context(c)).watch();
 } else {
-  await build(viewerConfig);
+  await build(effectsConfig);
+  await build(walkConfig);
+  const viewer = viewerConfig(hashOf(effectsConfig.outfile));
+  await build(viewer);
   await build(locateConfig);
   await build(osmConfig);
   await build(cardEditorConfig);
-  const editor = editorConfig(hashOf(viewerConfig.outfile), hashOf(locateConfig.outfile), hashOf(cardEditorConfig.outfile), hashOf(osmConfig.outfile));
+  const editor = editorConfig(hashOf(viewer.outfile), hashOf(locateConfig.outfile), hashOf(cardEditorConfig.outfile), hashOf(osmConfig.outfile));
   await build(editor);
   await build(timeTravelConfig);
   await build(funConfig);
   await build(voiceConfig);
   await build(importConfig);
-  await build(mainConfig(hashOf(viewerConfig.outfile), hashOf(editor.outfile), hashOf(cardEditorConfig.outfile), hashOf(timeTravelConfig.outfile), hashOf(funConfig.outfile), hashOf(voiceConfig.outfile), hashOf(locateConfig.outfile)));
+  await build(mainConfig(hashOf(viewer.outfile), hashOf(editor.outfile), hashOf(cardEditorConfig.outfile), hashOf(timeTravelConfig.outfile), hashOf(funConfig.outfile), hashOf(voiceConfig.outfile), hashOf(locateConfig.outfile), hashOf(walkConfig.outfile)));
   let over = false;
   // old Fire-tablet WebViews (Chrome before 91, e.g. Fully Kiosk on a Fire 7) throw on an optional call with spread
   // arguments, `a?.b(...x)` – the roof failed there; lowering the target for it would cost ~11 KB, so it is banned

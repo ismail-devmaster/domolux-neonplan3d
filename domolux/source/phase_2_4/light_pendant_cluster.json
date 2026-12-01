@@ -1,0 +1,278 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "light_pendant_cluster",
+      "name": {
+        "en": "Domolux Sculptural Luxury Tiered Pendant Cluster",
+        "de": "Domolux Mehrstufiges Luxus-Pendelleuchten-Cluster",
+        "ar": "\u062b\u0631\u064a\u0627 \u0645\u0639\u0644\u0642\u0629 \u0645\u062a\u062f\u0631\u062c\u0629 \u0641\u0627\u062e\u0631\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "dining",
+        "living",
+        "hall"
+      ],
+      "size": [
+        1.1,
+        1.1,
+        1.4
+      ],
+      "mount": "ceiling",
+      "light": "pendant",
+      "parts": [
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0,
+          "w": 0.7,
+          "d": 0.7,
+          "y": 0.97,
+          "h": 0.03,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed",
+          "edges": true
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.012,
+          "d": 0.012,
+          "y": 0.42,
+          "h": 0.55,
+          "color": "#1a1a1a",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.34,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.28,
+          "d": 0.28,
+          "y": 0.1,
+          "h": 0.24,
+          "color": "#e0f0f8",
+          "axis": "y",
+          "edges": "faint"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.126,
+          "d": 0.126,
+          "y": 0.13,
+          "h": 0.16,
+          "color": "#fff4db",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "cyl",
+          "x": -0.2,
+          "z": -0.16,
+          "w": 0.012,
+          "d": 0.012,
+          "y": 0.57,
+          "h": 0.4,
+          "color": "#1a1a1a",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.2,
+          "z": -0.16,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.49,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.2,
+          "z": -0.16,
+          "w": 0.24,
+          "d": 0.24,
+          "y": 0.25,
+          "h": 0.24,
+          "color": "#e0f0f8",
+          "axis": "y",
+          "edges": "faint"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.2,
+          "z": -0.16,
+          "w": 0.108,
+          "d": 0.108,
+          "y": 0.28,
+          "h": 0.16,
+          "color": "#fff4db",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "cyl",
+          "x": 0.2,
+          "z": -0.16,
+          "w": 0.012,
+          "d": 0.012,
+          "y": 0.7,
+          "h": 0.27,
+          "color": "#1a1a1a",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.2,
+          "z": -0.16,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.62,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.2,
+          "z": -0.16,
+          "w": 0.22,
+          "d": 0.22,
+          "y": 0.38,
+          "h": 0.24,
+          "color": "#e0f0f8",
+          "axis": "y",
+          "edges": "faint"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.2,
+          "z": -0.16,
+          "w": 0.099,
+          "d": 0.099,
+          "y": 0.41,
+          "h": 0.16,
+          "color": "#fff4db",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "cyl",
+          "x": -0.18,
+          "z": 0.18,
+          "w": 0.012,
+          "d": 0.012,
+          "y": 0.8,
+          "h": 0.17,
+          "color": "#1a1a1a",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.18,
+          "z": 0.18,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.72,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.18,
+          "z": 0.18,
+          "w": 0.24,
+          "d": 0.24,
+          "y": 0.48,
+          "h": 0.24,
+          "color": "#e0f0f8",
+          "axis": "y",
+          "edges": "faint"
+        },
+        {
+          "shape": "cyl",
+          "x": -0.18,
+          "z": 0.18,
+          "w": 0.108,
+          "d": 0.108,
+          "y": 0.51,
+          "h": 0.16,
+          "color": "#fff4db",
+          "axis": "y",
+          "glow": true
+        },
+        {
+          "shape": "cyl",
+          "x": 0.18,
+          "z": 0.18,
+          "w": 0.012,
+          "d": 0.012,
+          "y": 0.64,
+          "h": 0.33,
+          "color": "#1a1a1a",
+          "axis": "y"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.18,
+          "z": 0.18,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.56,
+          "h": 0.08,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.18,
+          "z": 0.18,
+          "w": 0.26,
+          "d": 0.26,
+          "y": 0.32,
+          "h": 0.24,
+          "color": "#e0f0f8",
+          "axis": "y",
+          "edges": "faint"
+        },
+        {
+          "shape": "cyl",
+          "x": 0.18,
+          "z": 0.18,
+          "w": 0.117,
+          "d": 0.117,
+          "y": 0.35,
+          "h": 0.16,
+          "color": "#fff4db",
+          "axis": "y",
+          "glow": true
+        }
+      ]
+    }
+  ]
+}

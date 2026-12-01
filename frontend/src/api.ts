@@ -274,6 +274,10 @@ export async function listPacks(hass: HomeAssistant): Promise<FurniturePack[]> {
   return res.packs;
 }
 
+export function subscribePacks(hass: HomeAssistant, callback: (packs: FurniturePack[]) => void): Promise<() => Promise<void>> {
+  return hass.connection.subscribeMessage<{ packs: FurniturePack[] }>((msg) => callback(msg.packs), { type: "neonplan3d/packs/subscribe" });
+}
+
 export interface ImportedPack {
   id: string;
   name: string;

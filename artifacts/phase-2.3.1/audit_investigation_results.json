@@ -1,0 +1,203 @@
+{
+  "auditPhase": "2.3.1",
+  "timestamp": "2026-11-27T21:44:42.409Z",
+  "environment": {
+    "cpu": "Intel Core i3-6100U CPU @ 2.30GHz",
+    "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+    "mesa": "26.1.6-1",
+    "chrome": "149.0.7827.200",
+    "display": ":0"
+  },
+  "scenes": {
+    "desk": {
+      "drawCalls": 12,
+      "triangles": 1382,
+      "activeTextures": 14,
+      "furnMeshExists": true,
+      "furnMeshVisible": true,
+      "geometryVertexCount": 30,
+      "hasUvAttribute": true,
+      "hasNormalAttribute": true,
+      "groups": [
+        {
+          "start": 0,
+          "count": 30,
+          "materialIndex": 0
+        }
+      ],
+      "materials": [
+        {
+          "name": "",
+          "type": "MeshBasicMaterial",
+          "hasMap": false,
+          "mapLoaded": false,
+          "hasRoughnessMap": false,
+          "hasNormalMap": false
+        }
+      ]
+    },
+    "concealedDoor": {
+      "drawCalls": 13,
+      "triangles": 1580,
+      "activeTextures": 17,
+      "framesMeshExists": true,
+      "geometryVertexCount": 396,
+      "hasUvAttribute": true,
+      "hasNormalAttribute": true,
+      "groups": [],
+      "materials": [
+        {
+          "name": "",
+          "type": "MeshBasicMaterial",
+          "hasMap": false,
+          "mapLoaded": false
+        }
+      ]
+    },
+    "pivotDoor": {
+      "drawCalls": 13,
+      "triangles": 1580,
+      "activeTextures": 20,
+      "framesMeshExists": true,
+      "geometryVertexCount": 396,
+      "hasUvAttribute": true,
+      "hasNormalAttribute": true,
+      "groups": [],
+      "materials": [
+        {
+          "name": "",
+          "type": "MeshBasicMaterial",
+          "hasMap": false,
+          "mapLoaded": false
+        }
+      ]
+    },
+    "showcase": {
+      "drawCalls": 14,
+      "triangles": 1798,
+      "activeTextures": 20,
+      "furnMeshGroups": [
+        {
+          "start": 0,
+          "count": 30,
+          "materialIndex": 0
+        }
+      ],
+      "framesMeshGroups": [],
+      "furnMeshMaterials": [
+        ""
+      ],
+      "framesMeshMaterials": [
+        ""
+      ]
+    },
+    "negativeControl": {
+      "drawCalls": 20,
+      "triangles": 1612,
+      "activeTextures": 20,
+      "furnMeshMaterialType": "MeshBasicMaterial",
+      "isBasicMaterial": true
+    }
+  },
+  "scaling": {
+    "desksCount": 5,
+    "doorsCount": 4,
+    "drawCalls": 20,
+    "triangles": 2266,
+    "furnMeshGroups": 5,
+    "framesMeshGroups": 0
+  },
+  "extendedBenchmark": {
+    "runs": [
+      {
+        "sampleCount": 500,
+        "meanMs": 17.39,
+        "medianMs": 16.6,
+        "p90Ms": 22.2,
+        "p95Ms": 28.7,
+        "p99Ms": 45.6,
+        "minMs": 1.7,
+        "maxMs": 53.2,
+        "stdDevMs": 6.07,
+        "fps": 57.5,
+        "framesOver16_67": 246,
+        "framesOver20": 91,
+        "framesOver25": 32,
+        "framesOver33_33": 11,
+        "framesOver50": 2
+      },
+      {
+        "sampleCount": 500,
+        "meanMs": 17.27,
+        "medianMs": 16.7,
+        "p90Ms": 22.9,
+        "p95Ms": 25.6,
+        "p99Ms": 36.9,
+        "minMs": 5.1,
+        "maxMs": 53.2,
+        "stdDevMs": 4.96,
+        "fps": 57.9,
+        "framesOver16_67": 256,
+        "framesOver20": 97,
+        "framesOver25": 29,
+        "framesOver33_33": 7,
+        "framesOver50": 1
+      },
+      {
+        "sampleCount": 500,
+        "meanMs": 17.42,
+        "medianMs": 16.7,
+        "p90Ms": 22.6,
+        "p95Ms": 27.3,
+        "p99Ms": 39.5,
+        "minMs": 2.7,
+        "maxMs": 106.6,
+        "stdDevMs": 6.52,
+        "fps": 57.4,
+        "framesOver16_67": 253,
+        "framesOver20": 93,
+        "framesOver25": 32,
+        "framesOver33_33": 12,
+        "framesOver50": 1
+      }
+    ],
+    "overallMeanFps": 57.6,
+    "overallMeanMs": 17.36,
+    "overallP95Ms": 27.2
+  },
+  "lifecycle": {
+    "initialTextures": 20,
+    "initialGeometries": 14,
+    "finalTextures": 20,
+    "finalGeometries": 14,
+    "stable": true
+  },
+  "packStatus": {
+    "packCount": 0,
+    "packIds": []
+  },
+  "networkErrors": [
+    {
+      "url": "http://127.0.0.1:45649/private/packs/starter.json",
+      "errorText": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:45649/private/packs/src/index.json",
+      "errorText": "net::ERR_ABORTED"
+    }
+  ],
+  "consoleLogs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

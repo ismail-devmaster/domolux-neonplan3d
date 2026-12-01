@@ -1,0 +1,117 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "light_wall_washer_sconce",
+      "name": {
+        "en": "Domolux Architectural Dual-Grazing Wall Sconce",
+        "de": "Domolux Architektonische Wandleuchte mit Wandstreiflicht",
+        "ar": "\u0634\u0645\u0639\u062f\u0627\u0646 \u062d\u0627\u0626\u0637\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0628\u062a\u0648\u062c\u064a\u0647 \u0625\u0636\u0627\u0621\u0629 \u0645\u0632\u062f\u0648\u062c \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Lighting Systems",
+      "group": "lighting",
+      "room": [
+        "hall",
+        "living",
+        "bedroom"
+      ],
+      "size": [
+        0.15,
+        0.12,
+        0.45
+      ],
+      "mount": "wall",
+      "wall_y": 1.6,
+      "light": "uplight",
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.42,
+          "w": 0.6,
+          "d": 0.16,
+          "y": 0.2,
+          "h": 0.6,
+          "color": "#1a1a1a"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.0,
+          "w": 0.85,
+          "d": 0.7,
+          "y": 0.06,
+          "h": 0.88,
+          "color": "#c8a038",
+          "material": "brass_brushed",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.65,
+          "d": 0.5,
+          "y": 0.94,
+          "h": 0.06,
+          "color": "#ffffff",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.72,
+          "d": 0.55,
+          "y": 0.92,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.65,
+          "d": 0.5,
+          "y": 0.0,
+          "h": 0.06,
+          "color": "#ffffff",
+          "glow": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.72,
+          "d": 0.55,
+          "y": 0.06,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.43,
+          "z": 0.0,
+          "w": 0.03,
+          "d": 0.4,
+          "y": 0.12,
+          "h": 0.76,
+          "color": "#1a1a1a"
+        },
+        {
+          "shape": "box",
+          "x": 0.43,
+          "z": 0.0,
+          "w": 0.03,
+          "d": 0.4,
+          "y": 0.12,
+          "h": 0.76,
+          "color": "#1a1a1a"
+        }
+      ]
+    }
+  ]
+}

@@ -41,6 +41,8 @@ PANEL_TITLE = "NeonPlan 3D"
 # a plan was saved (its revision and id), and the list of plans changed
 SIGNAL_BUILDING_UPDATED = f"{DOMAIN}_building_updated"
 SIGNAL_PLANS_UPDATED = f"{DOMAIN}_plans_updated"
+# an imported, updated or removed asset pack
+SIGNAL_PACKS_UPDATED = f"{DOMAIN}_packs_updated"
 # a sentence for the open views (see voice.py) and the hass.data key of its broker
 SIGNAL_ASK = f"{DOMAIN}_ask"
 DATA_ASK = f"{DOMAIN}_ask"

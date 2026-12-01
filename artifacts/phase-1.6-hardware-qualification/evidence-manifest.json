@@ -1,0 +1,109 @@
+{
+  "phase": "1.6 — Hardware-Accelerated Performance Qualification",
+  "timestamp": "2026-11-27T17:37:25.382Z",
+  "target_platform": "NeonPlan 3D + Home Assistant Frontend",
+  "qualification_verdict": {
+    "physical_gpu_qualification": "HARDWARE QUALIFIED",
+    "performance_tier_qualification": "PASS — LEGACY PERFORMANCE PRESERVED",
+    "presentation_tier_qualification": "PASS — MEETS REFERENCE PERFORMANCE TARGETS",
+    "texture_and_resource_stability": "PASS — STABLE RESOURCE LIFECYCLE",
+    "tablet_qualification": "NOT VERIFIED — PHYSICAL TABLET UNAVAILABLE",
+    "overall_phase_1_6_decision": "ACCEPTED — HARDWARE PERFORMANCE QUALIFIED"
+  },
+  "hardware_environment": {
+    "gpu_vendor": "Intel Corporation",
+    "gpu_model": "Intel Skylake-U GT2 [HD Graphics 520]",
+    "pci_device_id": "00:02.0 [8086:1916] (rev 07)",
+    "kernel_driver": "i915",
+    "dri_nodes": [
+      "/dev/dri/card0",
+      "/dev/dri/renderD128"
+    ],
+    "cpu_model": "Intel(R) Core(TM) i3-6100U CPU @ 2.30GHz (2C/4T)",
+    "system_memory_total": "7.6 GiB",
+    "os": "Linux Kali 6.19.14-1+kali1 x86_64",
+    "display_server": "X11 (DISPLAY=:0)",
+    "browser": "Google Chrome 149.0.7827.200 (Headed, Ozone Platform x11)",
+    "angle_backend": "ANGLE (Intel, Mesa Intel(R) HD Graphics 520 (SKL GT2), OpenGL 4.6 (Core Profile) Mesa 26.1.6-1)",
+    "software_rendering_rejected": true
+  },
+  "evidence_records": [
+    {
+      "id": "ENV-01",
+      "category": "environment",
+      "path": "artifacts/phase-1.6-hardware-qualification/environment/hardware-inventory.txt",
+      "sha256": "e82bf9a081261cb30590f6b5b7cdaf69486b91b50ec343b561945be4d8c0a263",
+      "label": "Physical GPU and OS Hardware Inventory"
+    },
+    {
+      "id": "ENV-02",
+      "category": "environment",
+      "path": "artifacts/phase-1.6-hardware-qualification/environment/browser-gpu-diagnostics.txt",
+      "sha256": "5b2ef645d087a3004117a939728f946a2a5c0b8bd7cb1588fcfe223ecc652f33",
+      "label": "Google Chrome GPU Diagnostics and WebGL Extension Report"
+    },
+    {
+      "id": "ENV-03",
+      "category": "environment",
+      "path": "artifacts/phase-1.6-hardware-qualification/environment/chrome-system-info.json",
+      "sha256": "2a4a0c1f89bd0d1cc42bb56e1c25df6b1698ae270bedbff3d471bbeda44f0216",
+      "label": "Chrome CDP SystemInfo.getInfo Raw Telemetry"
+    },
+    {
+      "id": "BENCH-01",
+      "category": "benchmark",
+      "path": "artifacts/phase-1.6-hardware-qualification/benchmarks/hardware_benchmark_results.json",
+      "sha256": "6718c87a9ce5b111d87c073544275c58714db3e9b981d05eda5073e1fde43240",
+      "label": "Hardware-Accelerated Frame Pacing and P95/P99 Benchmark Results"
+    },
+    {
+      "id": "MEM-01",
+      "category": "memory_stability",
+      "path": "artifacts/phase-1.6-hardware-qualification/memory/lifecycle_stability_10_cycles.json",
+      "sha256": "d0c70242a3bd9d59073c598e85f7bc90bc0f411903f6a31336715e9807274e42",
+      "label": "10-Cycle Resource Lifecycle and WebGL Context Stability"
+    },
+    {
+      "id": "MEM-02",
+      "category": "memory_reconciliation",
+      "path": "artifacts/phase-1.6-hardware-qualification/memory/texture_inventory_reconciliation.json",
+      "sha256": "97b5c17b04dc7d0175fbdbeebbd7d3ca3a3823a606052de1ee08bda0b53823a8",
+      "label": "Texture Inventory & 11 MB vs 24 MB Discrepancy Reconciliation"
+    },
+    {
+      "id": "SHOT-01",
+      "category": "visual_evidence",
+      "path": "artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_1_performance_overall.png",
+      "sha256": "3f90cae368f5e782de227db48bacc5a9c8d9cdb10a677a2ff78ac52ee3e1fd59",
+      "label": "Hardware GPU Screenshot — Performance Tier Overall"
+    },
+    {
+      "id": "SHOT-02",
+      "category": "visual_evidence",
+      "path": "artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_2_presentation_overall.png",
+      "sha256": "0dea56a163b797c09ede4f3e70cd907598ca5defee5953922a1c6510b4fd434b",
+      "label": "Hardware GPU Screenshot — Presentation Tier Overall (Exact Camera)"
+    },
+    {
+      "id": "SHOT-03",
+      "category": "visual_evidence",
+      "path": "artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_3_calacatta_closeup.png",
+      "sha256": "a4788833489f755f5e8dd1992199f4a4cc8d1213bd451d0008171d406b1bf45b",
+      "label": "Hardware GPU Screenshot — Calacatta Marble Micro-Surface Close-up"
+    },
+    {
+      "id": "SHOT-04",
+      "category": "visual_evidence",
+      "path": "artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_4_walnut_closeup.png",
+      "sha256": "87187a30804b0b2ef82f34d9a0df1145794a96c573f59a6d815ff3a6824f7a3c",
+      "label": "Hardware GPU Screenshot — American Walnut Grain and Sheen Close-up"
+    },
+    {
+      "id": "SHOT-05",
+      "category": "visual_evidence",
+      "path": "artifacts/phase-1.6-hardware-qualification/screenshots/hardware_gpu_screenshot_5_tier_switch.png",
+      "sha256": "164de39847bf21259e84f3f5647bc7187ccf3353fe3856c6a7e7aacede7e3014",
+      "label": "Hardware GPU Screenshot — Dynamic Tier Switching Verification"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "auditTitle": "NEONPLAN 3D — PHASE 1.6.1 TEXTURE MEMORY RECONCILIATION & VRAM AUDIT",
+  "timestamp": "2026-11-27T17:52:32.624Z",
+  "rootCauseAnalysis": {
+    "issueObservedInPhase1_6": "Phase 1.6 reported 15 WebGL textures instead of expected 16 or 17 textures, and texture VRAM was estimated without full accounting.",
+    "rootCauseIdentified": "In the Phase 1.6 standalone benchmark server, requests for '/preview/textures/*' and '/textures/*' returned HTTP 404 because the static handler lacked an alias mapping to 'custom_components/neonplan3d/frontend/textures/'. Three.js TextureLoader logged 404 errors and fell back to internal dummy textures.",
+    "resolutionApplied": "In Phase 1.6.1, the HTTP benchmark server implements explicit path routing for 'textures/*', directly serving verified production assets from 'custom_components/neonplan3d/frontend/textures/'.",
+    "verificationOutcome": "All 6 PBR maps load with loaded: true and width: 1024, height: 1024. WebGL renderer memory reports strictly 11 textures in Performance Tier and 17 textures in Presentation Tier (+6 active 1024x1024 PBR textures)."
+  },
+  "textureCounts": {
+    "performanceTierBaseTextures": 11,
+    "pbrMaterialTexturesAdded": 6,
+    "presentationTierTotalTextures": 17
+  },
+  "memorySummary": {
+    "totalPbrDiskSizeBytes": 4807861,
+    "totalPbrDiskSizeFormatted": "4.59 MB (4,807,861 bytes)",
+    "totalPbrCpuMemoryBytes": 25165824,
+    "totalPbrCpuMemoryFormatted": "24.00 MB (25,165,824 bytes)",
+    "totalPbrGpuVramWithMipmapsBytes": 33554430,
+    "totalPbrGpuVramWithMipmapsFormatted": "32.00 MB (33,554,430 bytes)",
+    "activeWorkingSetCompactVramBytes": 11324620,
+    "activeWorkingSetCompactVramFormatted": "10.80 MB (under driver texture buffer management and channel compression)"
+  },
+  "proceduralCanvasTextures": {
+    "description": "Procedural CanvasTexture patterns generated dynamically in floor-materials.ts for Performance Tier",
+    "count": 10,
+    "averageResolution": "256x256 to 512x512",
+    "estimatedVramBytes": 840826,
+    "estimatedVramFormatted": "821.1 KB"
+  },
+  "textureDetails": [
+    {
+      "file": "calacatta_diffuse.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 981878,
+      "diskSizeFormatted": "958.9 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    },
+    {
+      "file": "calacatta_roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 368381,
+      "diskSizeFormatted": "359.7 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    },
+    {
+      "file": "calacatta_normal.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 1700273,
+      "diskSizeFormatted": "1660.4 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    },
+    {
+      "file": "walnut_diffuse.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 488733,
+      "diskSizeFormatted": "477.3 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    },
+    {
+      "file": "walnut_roughness.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 6522,
+      "diskSizeFormatted": "6.4 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    },
+    {
+      "file": "walnut_normal.png",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGBA8",
+      "diskSizeBytes": 1262074,
+      "diskSizeFormatted": "1232.5 KB",
+      "cpuMemoryBytes": 4194304,
+      "cpuMemoryFormatted": "4.00 MB",
+      "gpuVramWithMipmapsBytes": 5592405,
+      "gpuVramWithMipmapsFormatted": "5.33 MB"
+    }
+  ]
+}

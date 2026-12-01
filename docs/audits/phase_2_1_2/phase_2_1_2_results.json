@@ -1,0 +1,94 @@
+{
+  "phaseMetadata": {
+    "phase": "2.1.2",
+    "name": "Foundation Pack Compatibility Remediation",
+    "branch": "feature/domolux-phase-2-1-2-compatibility",
+    "date": "2026-11-27T20:55:00Z",
+    "overallDecision": "ACCEPTED",
+    "targetCandidate": "domolux_foundation_desk_pilot_2_1_2_rc1.fp3dpack"
+  },
+  "changedFiles": [
+    "domolux/source/pilot/fur_exec_partner_desk.json",
+    "domolux/dist/domolux_foundation_desk_pilot_2_1_2_rc1.fp3dpack",
+    "tests/phase_2_1_2_contract_parity.test.ts",
+    "tests/phase_2_1_2_backend_acceptance.test.ts",
+    "tools/assemble_desk_candidate_pack.mjs",
+    "tools/verify_desk_candidate_viewer.mjs",
+    "artifacts/phase-2.1.2/candidate_desk_viewer_acceptance.png",
+    "docs/superpowers/plans/2026-11-27-phase-2-1-2-compatibility-remediation.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_IMPLEMENTATION_REPORT.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_CONTRACT_COMPATIBILITY.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_BACKEND_ACCEPTANCE.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_RUNTIME_ACCEPTANCE.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_PACK_SECURITY.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_PERFORMANCE_AND_BUILD.md",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_REPRODUCIBILITY.md",
+    "docs/audits/phase_2_1_2/phase_2_1_2_results.json",
+    "docs/audits/phase_2_1_2/PHASE_2_1_2_EVIDENCE_INDEX.md"
+  ],
+  "assetCandidate": {
+    "id": "fur_exec_partner_desk",
+    "name": "Executive Partner Desk",
+    "dimensions": [2.0, 0.9, 0.76],
+    "partCount": 28,
+    "doorPrototypesExcluded": true
+  },
+  "packageIntegrity": {
+    "path": "domolux/dist/domolux_foundation_desk_pilot_2_1_2_rc1.fp3dpack",
+    "sha256": "ba56f6be3469793f4e5c5b67793d4db902c7446d66f046ecfc2eb97962898b0b",
+    "sizeBytes": 7678,
+    "budgetBytes": 1000000,
+    "utilizationPct": 0.77,
+    "keyId": "d08c59237e4f",
+    "signatureValid": true,
+    "tamperResistant": true
+  },
+  "validationResults": {
+    "backendAcceptance": "PASS",
+    "frontendParity": "PASS",
+    "runtimeViewerAcceptance": "PASS",
+    "viewerDrawCalls": 12,
+    "viewerTriangles": 1394,
+    "viewerJavaScriptErrors": 0
+  },
+  "buildAndBudget": {
+    "neonplan3d_3d_bytes": 980678,
+    "neonplan3d_3d_kib": 957.69,
+    "neonplan3d_3d_headroom_bytes": 7482,
+    "neonplan3d_3d_headroom_pct": 0.76,
+    "neonplan3d_bytes": 798648,
+    "neonplan3d_kib": 779.93,
+    "typescriptErrors": 0,
+    "frozenEngineFilesModified": false
+  },
+  "testTotals": {
+    "discovered": 756,
+    "passed": 756,
+    "failed": 0,
+    "skipped": 0,
+    "passRatePct": 100.0
+  },
+  "gateStatuses": {
+    "gate1_asset_contract_correctness": "PASS",
+    "gate2_backend_frontend_parity": "PASS",
+    "gate3_geometry_preservation": "PASS",
+    "gate4_package_generation": "PASS",
+    "gate5_real_backend_acceptance": "PASS",
+    "gate6_real_viewer_acceptance": "PASS",
+    "gate7_digital_signature_integrity": "PASS",
+    "gate8_build_regression_safety": "PASS"
+  },
+  "finalDecision": {
+    "verdict": "ACCEPTED",
+    "authorizedScope": [
+      "domolux_foundation_desk_pilot_2_1_2_rc1.fp3dpack approved for release candidate deployment",
+      "Executive partner desk procedural geometry approved as production baseline",
+      "Official Ed25519 publisher signature d08c59237e4f verified"
+    ],
+    "prohibitedScope": [
+      "Do not market doors as functional architectural openings until dedicated schema exists",
+      "Do not represent furniture as sampling PBR normal/roughness maps in current viewer",
+      "Do not add additional built-in materials without resolving bundle headroom ceiling"
+    ]
+  }
+}

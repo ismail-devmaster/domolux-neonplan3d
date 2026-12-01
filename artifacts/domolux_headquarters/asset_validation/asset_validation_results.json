@@ -1,0 +1,597 @@
+{
+  "timestamp": "2026-12-01T09:55:39.627Z",
+  "package": {
+    "path": "domolux/dist/domolux_signature_assets_phase_2_4.fp3dpack",
+    "bytes": 228192,
+    "sha256": "bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7",
+    "id": "domolux.signature_assets_phase_2_4",
+    "signature_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY",
+    "signature_sig": "UNSIGNED_LOCAL_DEVELOPMENT_BUILD",
+    "signature_key": "d08c59237e4f",
+    "item_count": 20
+  },
+  "import_result": {
+    "res": {
+      "id": "domolux.signature_assets_phase_2_4",
+      "name": "Domolux Signature Architectural Asset Ecosystem (Phase 2.4)",
+      "publisher": "Domolux Studio",
+      "licensee": null,
+      "items": 20
+    },
+    "registeredIds": [
+      "arch_column_cladding",
+      "arch_cove_ceiling",
+      "arch_fluted_wall_panel",
+      "arch_glass_balustrade",
+      "arch_slatted_divider",
+      "arch_wall_niche",
+      "bio_architectural_partition",
+      "bio_indoor_tree_planter",
+      "bio_moss_acoustic_hex",
+      "bio_planter_bench",
+      "builtin_double_vanity",
+      "builtin_entry_console",
+      "builtin_media_wall",
+      "builtin_pantry_cabinet",
+      "builtin_wardrobe_bay",
+      "builtin_waterfall_island",
+      "light_linear_channel",
+      "light_magnetic_track",
+      "light_pendant_cluster",
+      "light_wall_washer_sconce"
+    ]
+  },
+  "registered_ids": [
+    "arch_column_cladding",
+    "arch_cove_ceiling",
+    "arch_fluted_wall_panel",
+    "arch_glass_balustrade",
+    "arch_slatted_divider",
+    "arch_wall_niche",
+    "bio_architectural_partition",
+    "bio_indoor_tree_planter",
+    "bio_moss_acoustic_hex",
+    "bio_planter_bench",
+    "builtin_double_vanity",
+    "builtin_entry_console",
+    "builtin_media_wall",
+    "builtin_pantry_cabinet",
+    "builtin_wardrobe_bay",
+    "builtin_waterfall_island",
+    "light_linear_channel",
+    "light_magnetic_track",
+    "light_pendant_cluster",
+    "light_wall_washer_sconce"
+  ],
+  "console_errors": [],
+  "textures_loaded": {
+    "calacatta_diffuse.png": {
+      "status": 200,
+      "bytes": 981878,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_diffuse.png"
+    },
+    "calacatta_roughness.png": {
+      "status": 200,
+      "bytes": 368381,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_roughness.png"
+    },
+    "calacatta_normal.png": {
+      "status": 200,
+      "bytes": 1700273,
+      "url": "/custom_components/neonplan3d/frontend/textures/calacatta_normal.png"
+    },
+    "brass_brushed_diffuse.png": {
+      "status": 200,
+      "bytes": 63656,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_diffuse.png"
+    },
+    "brass_brushed_roughness.png": {
+      "status": 200,
+      "bytes": 728546,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_roughness.png"
+    },
+    "brass_brushed_normal.png": {
+      "status": 200,
+      "bytes": 220475,
+      "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_normal.png"
+    },
+    "oak_smoked_diffuse.png": {
+      "status": 200,
+      "bytes": 378463,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_diffuse.png"
+    },
+    "oak_smoked_roughness.png": {
+      "status": 200,
+      "bytes": 6522,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_roughness.png"
+    },
+    "oak_smoked_normal.png": {
+      "status": 200,
+      "bytes": 1021464,
+      "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_normal.png"
+    },
+    "walnut_diffuse.png": {
+      "status": 200,
+      "bytes": 488733,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_diffuse.png"
+    },
+    "walnut_roughness.png": {
+      "status": 200,
+      "bytes": 6522,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_roughness.png"
+    },
+    "walnut_normal.png": {
+      "status": 200,
+      "bytes": 1262074,
+      "url": "/custom_components/neonplan3d/frontend/textures/walnut_normal.png"
+    }
+  },
+  "individual_assets": {
+    "arch_column_cladding": {
+      "index": 1,
+      "name": "Domolux Sculptural Fluted Column Cladding Assembly",
+      "size": [
+        0.65,
+        0.65,
+        2.8
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 19,
+      "renderedTris": 2964,
+      "furnMeshStoredTris": 706,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 3,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/01_arch_column_cladding.png"
+    },
+    "arch_cove_ceiling": {
+      "index": 2,
+      "name": "Domolux Concealed Architectural Cove Ceiling Assembly",
+      "size": [
+        3,
+        3,
+        0.25
+      ],
+      "mount": "ceiling",
+      "light": "ceiling",
+      "drawCalls": 16,
+      "renderedTris": 2812,
+      "furnMeshStoredTris": 0,
+      "lampMeshStoredTris": 556,
+      "furnGroups": 0,
+      "furnMaterials": [
+        "none"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/02_arch_cove_ceiling.png"
+    },
+    "arch_fluted_wall_panel": {
+      "index": 3,
+      "name": "Domolux Sculpted Fluted Boiserie Wall Panel Assembly",
+      "size": [
+        2.4,
+        0.08,
+        2.7
+      ],
+      "mount": "wall",
+      "light": null,
+      "drawCalls": 16,
+      "renderedTris": 3246,
+      "furnMeshStoredTris": 992,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 2,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/03_arch_fluted_wall_panel.png"
+    },
+    "arch_glass_balustrade": {
+      "index": 4,
+      "name": "Domolux Signature Frameless Glass Balustrade System",
+      "size": [
+        2.4,
+        0.12,
+        1.05
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 16,
+      "renderedTris": 2394,
+      "furnMeshStoredTris": 140,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 2,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/04_arch_glass_balustrade.png"
+    },
+    "arch_slatted_divider": {
+      "index": 5,
+      "name": "Domolux Aerodynamic Timber Slat Spatial Divider",
+      "size": [
+        2.2,
+        0.18,
+        2.7
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 18,
+      "renderedTris": 3464,
+      "furnMeshStoredTris": 1206,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 2,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/05_arch_slatted_divider.png"
+    },
+    "arch_wall_niche": {
+      "index": 6,
+      "name": "Domolux Monolithic Calacatta Marble Architectural Niche",
+      "size": [
+        1.2,
+        0.28,
+        2.1
+      ],
+      "mount": "wall",
+      "light": null,
+      "drawCalls": 17,
+      "renderedTris": 2562,
+      "furnMeshStoredTris": 308,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 3,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/06_arch_wall_niche.png"
+    },
+    "bio_architectural_partition": {
+      "index": 7,
+      "name": "Domolux Biophilic Tiered Planter Spatial Partition",
+      "size": [
+        2.4,
+        0.4,
+        2.4
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 20,
+      "renderedTris": 2466,
+      "furnMeshStoredTris": 208,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/07_bio_architectural_partition.png"
+    },
+    "bio_indoor_tree_planter": {
+      "index": 8,
+      "name": "Domolux Sculptural Indoor Tree Architectural Planter",
+      "size": [
+        1.2,
+        1.2,
+        2.4
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 19,
+      "renderedTris": 2910,
+      "furnMeshStoredTris": 652,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 3,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/08_bio_indoor_tree_planter.png"
+    },
+    "bio_moss_acoustic_hex": {
+      "index": 9,
+      "name": "Domolux Preserved Moss Hexagonal Acoustic Relief",
+      "size": [
+        2,
+        0.15,
+        1.8
+      ],
+      "mount": "wall",
+      "light": null,
+      "drawCalls": 17,
+      "renderedTris": 2772,
+      "furnMeshStoredTris": 856,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_smoked_oak",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/09_bio_moss_acoustic_hex.png"
+    },
+    "bio_planter_bench": {
+      "index": 10,
+      "name": "Domolux Integrated Stone & Timber Planter Bench",
+      "size": [
+        2.2,
+        0.7,
+        0.95
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 20,
+      "renderedTris": 2456,
+      "furnMeshStoredTris": 198,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/10_bio_planter_bench.png"
+    },
+    "builtin_double_vanity": {
+      "index": 11,
+      "name": "Domolux Floating Luxury Dual-Basin Vanity System",
+      "size": [
+        1.8,
+        0.55,
+        0.85
+      ],
+      "mount": "wall",
+      "light": null,
+      "drawCalls": 17,
+      "renderedTris": 2678,
+      "furnMeshStoredTris": 424,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/11_builtin_double_vanity.png"
+    },
+    "builtin_entry_console": {
+      "index": 12,
+      "name": "Domolux Sculptural Radiused Floating Entry Console",
+      "size": [
+        1.4,
+        0.35,
+        0.28
+      ],
+      "mount": "wall",
+      "light": null,
+      "drawCalls": 15,
+      "renderedTris": 1540,
+      "furnMeshStoredTris": 212,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/12_builtin_entry_console.png"
+    },
+    "builtin_media_wall": {
+      "index": 13,
+      "name": "Domolux Signature Architectural Media Wall Suite",
+      "size": [
+        3.2,
+        0.45,
+        2.4
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 21,
+      "renderedTris": 2516,
+      "furnMeshStoredTris": 258,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 5,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_smoked_oak",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/13_builtin_media_wall.png"
+    },
+    "builtin_pantry_cabinet": {
+      "index": 14,
+      "name": "Domolux Full-Height Architectural Pantry Tower",
+      "size": [
+        1.2,
+        0.65,
+        2.4
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 20,
+      "renderedTris": 2504,
+      "furnMeshStoredTris": 246,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 4,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/14_builtin_pantry_cabinet.png"
+    },
+    "builtin_wardrobe_bay": {
+      "index": 15,
+      "name": "Domolux Walk-In Wardrobe Architectural Storage Bay",
+      "size": [
+        2,
+        0.6,
+        2.4
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 19,
+      "renderedTris": 2596,
+      "furnMeshStoredTris": 338,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 3,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_smoked_oak"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/15_builtin_wardrobe_bay.png"
+    },
+    "builtin_waterfall_island": {
+      "index": 16,
+      "name": "Domolux Waterfall Bookmatched Stone Kitchen Island",
+      "size": [
+        2.8,
+        1.1,
+        0.92
+      ],
+      "mount": "floor",
+      "light": null,
+      "drawCalls": 19,
+      "renderedTris": 2444,
+      "furnMeshStoredTris": 186,
+      "lampMeshStoredTris": 352,
+      "furnGroups": 3,
+      "furnMaterials": [
+        "MeshBasicMaterial",
+        "pbr_brushed_brass",
+        "pbr_calacatta_marble",
+        "pbr_american_walnut"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/16_builtin_waterfall_island.png"
+    },
+    "light_linear_channel": {
+      "index": 17,
+      "name": "Domolux Recessed Trimless Architectural Linear Light",
+      "size": [
+        2.4,
+        0.08,
+        0.08
+      ],
+      "mount": "ceiling",
+      "light": "strip",
+      "drawCalls": 15,
+      "renderedTris": 2690,
+      "furnMeshStoredTris": 0,
+      "lampMeshStoredTris": 436,
+      "furnGroups": 0,
+      "furnMaterials": [
+        "none"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/17_light_linear_channel.png"
+    },
+    "light_magnetic_track": {
+      "index": 18,
+      "name": "Domolux Magnetic Track Lighting System with Pods",
+      "size": [
+        2,
+        0.06,
+        0.18
+      ],
+      "mount": "ceiling",
+      "light": "spot",
+      "drawCalls": 15,
+      "renderedTris": 3314,
+      "furnMeshStoredTris": 0,
+      "lampMeshStoredTris": 1060,
+      "furnGroups": 0,
+      "furnMaterials": [
+        "none"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/18_light_magnetic_track.png"
+    },
+    "light_pendant_cluster": {
+      "index": 19,
+      "name": "Domolux Sculptural Luxury Tiered Pendant Cluster",
+      "size": [
+        1.1,
+        1.1,
+        1.4
+      ],
+      "mount": "ceiling",
+      "light": "pendant",
+      "drawCalls": 15,
+      "renderedTris": 3698,
+      "furnMeshStoredTris": 0,
+      "lampMeshStoredTris": 1444,
+      "furnGroups": 0,
+      "furnMaterials": [
+        "none"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/19_light_pendant_cluster.png"
+    },
+    "light_wall_washer_sconce": {
+      "index": 20,
+      "name": "Domolux Architectural Dual-Grazing Wall Sconce",
+      "size": [
+        0.15,
+        0.12,
+        0.45
+      ],
+      "mount": "wall",
+      "light": "uplight",
+      "drawCalls": 13,
+      "renderedTris": 2364,
+      "furnMeshStoredTris": 0,
+      "lampMeshStoredTris": 448,
+      "furnGroups": 0,
+      "furnMaterials": [
+        "none"
+      ],
+      "screenshot": "artifacts/domolux_headquarters/asset_validation/20_light_wall_washer_sconce.png"
+    }
+  },
+  "catalog_20_unclipped": {
+    "drawCalls": 68,
+    "renderedTris": 13272,
+    "furnMeshStoredTris": 6930,
+    "lampMeshStoredTris": 2536,
+    "furnGroups": 50,
+    "furnMaterials": [
+      "MeshBasicMaterial",
+      "pbr_brushed_brass",
+      "pbr_smoked_oak",
+      "pbr_american_walnut",
+      "pbr_calacatta_marble"
+    ]
+  },
+  "catalog_20_cut140": {
+    "drawCalls": 68,
+    "renderedTris": 13348,
+    "furnMeshStoredTris": 9562,
+    "lampMeshStoredTris": 2536,
+    "furnGroups": 50,
+    "furnMaterials": [
+      "MeshBasicMaterial",
+      "pbr_brushed_brass",
+      "pbr_smoked_oak",
+      "pbr_american_walnut",
+      "pbr_calacatta_marble"
+    ]
+  }
+}

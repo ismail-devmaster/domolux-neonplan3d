@@ -32,6 +32,7 @@ from .const import (
     MAX_PLANS,
     PLAN_TRASH_DAYS,
     SIGNAL_BUILDING_UPDATED,
+    SIGNAL_PACKS_UPDATED,
     SIGNAL_PLANS_UPDATED,
     STORAGE_KEY_BUILDING,
     STORAGE_KEY_HISTORY,
@@ -402,9 +403,11 @@ class FloorplanData:
                 kept["pending"] = entry
                 self.packs = [kept if p["id"] == payload["id"] else p for p in self.packs]
                 await self._pack_store.async_save({"packs": self.packs})
+                async_dispatcher_send(self.hass, SIGNAL_PACKS_UPDATED)
                 return True
         self.packs = [p for p in self.packs if p["id"] != payload["id"]] + [entry]
         await self._pack_store.async_save({"packs": self.packs})
+        async_dispatcher_send(self.hass, SIGNAL_PACKS_UPDATED)
         return sha is not None and entry.get("approved") != sha
 
     async def async_approve_module(self, pack_id: str, sha: str) -> bool:
@@ -434,6 +437,7 @@ class FloorplanData:
         """Replace the packs from a backup."""
         self.packs = packs
         await self._pack_store.async_save({"packs": self.packs})
+        async_dispatcher_send(self.hass, SIGNAL_PACKS_UPDATED)
 
     async def async_restore(self, building: dict[str, Any], packs: list[dict[str, Any]]) -> int:
         """Replace the main plan and the packs from a backup; the state before becomes a restore point."""
@@ -452,6 +456,7 @@ class FloorplanData:
             return False
         self.packs = kept
         await self._pack_store.async_save({"packs": self.packs})
+        async_dispatcher_send(self.hass, SIGNAL_PACKS_UPDATED)
         return True
 
     def get_image(self, image_id: str) -> str | None:

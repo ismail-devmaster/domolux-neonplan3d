@@ -1,0 +1,267 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "id": "domolux.door_flush_concealed",
+  "name": "Domolux Flush Concealed Minimalist Interior Door",
+  "publisher": "Domolux Studio",
+  "description": "Minimalist frameless flush concealed interior door coplanar with partition wall, featuring 5mm perimeter shadow reveal gap, smoked European oak leaf, 3D concealed hinges, and recessed brushed brass magnetic latch pulls.",
+  "release": 1,
+  "licensee": null,
+  "instance": null,
+  "items": [
+    {
+      "id": "door_flush_concealed",
+      "name": {
+        "en": "Flush Concealed Minimalist Interior Door",
+        "de": "Bündige rahmenlose Innentür",
+        "ar": "باب داخلي مخفي متساوٍ مع الجدار"
+      },
+      "size": [
+        1.0,
+        0.15,
+        2.4
+      ],
+      "mount": "floor",
+      "surface": false,
+      "group": "door",
+      "room": [
+        "office",
+        "hall",
+        "living",
+        "bedroom"
+      ],
+      "tags": [
+        "door",
+        "flush",
+        "concealed",
+        "frameless",
+        "minimalist",
+        "oak",
+        "brass",
+        "luxury",
+        "domolux"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "x": -0.485,
+          "z": 0.0,
+          "w": 0.03,
+          "d": 0.96,
+          "y": 0.0,
+          "h": 1.0,
+          "color": "#231d18",
+          "edges": "faint",
+          "fix": "wd"
+        },
+        {
+          "shape": "box",
+          "x": 0.485,
+          "z": 0.0,
+          "w": 0.03,
+          "d": 0.96,
+          "y": 0.0,
+          "h": 1.0,
+          "color": "#231d18",
+          "edges": "faint",
+          "fix": "wd"
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 1.0,
+          "d": 0.96,
+          "y": 0.985,
+          "h": 0.015,
+          "color": "#231d18",
+          "edges": "faint",
+          "fix": "hd"
+        },
+        {
+          "shape": "box",
+          "x": -0.47,
+          "z": 0.0,
+          "w": 0.015,
+          "d": 0.98,
+          "y": 0.005,
+          "h": 0.99,
+          "color": "#111114",
+          "fix": "wd"
+        },
+        {
+          "shape": "box",
+          "x": 0.47,
+          "z": 0.0,
+          "w": 0.015,
+          "d": 0.98,
+          "y": 0.005,
+          "h": 0.99,
+          "color": "#111114",
+          "fix": "wd"
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.96,
+          "d": 0.98,
+          "y": 0.978,
+          "h": 0.012,
+          "color": "#111114",
+          "fix": "hd"
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.93,
+          "d": 0.385,
+          "y": 0.01,
+          "h": 0.969,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow"
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.925,
+          "d": 0.38,
+          "y": 0.012,
+          "h": 0.965,
+          "color": "#28201a",
+          "finish": "wood",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.46,
+          "z": 0.0,
+          "w": 0.02,
+          "d": 0.20,
+          "y": 0.85,
+          "h": 0.06,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": -0.46,
+          "z": 0.0,
+          "w": 0.02,
+          "d": 0.20,
+          "y": 0.50,
+          "h": 0.06,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": -0.46,
+          "z": 0.0,
+          "w": 0.02,
+          "d": 0.20,
+          "y": 0.15,
+          "h": 0.06,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.435,
+          "z": 0.19,
+          "w": 0.035,
+          "d": 0.025,
+          "y": 0.42,
+          "h": 0.12,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.435,
+          "z": 0.185,
+          "w": 0.025,
+          "d": 0.015,
+          "y": 0.43,
+          "h": 0.10,
+          "color": "#18181c",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.435,
+          "z": -0.19,
+          "w": 0.035,
+          "d": 0.025,
+          "y": 0.42,
+          "h": 0.12,
+          "color": "#c8a038",
+          "finish": "metal",
+          "edges": "glow",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.435,
+          "z": -0.185,
+          "w": 0.025,
+          "d": 0.015,
+          "y": 0.43,
+          "h": 0.10,
+          "color": "#18181c",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.462,
+          "z": 0.0,
+          "w": 0.005,
+          "d": 0.18,
+          "y": 0.44,
+          "h": 0.08,
+          "color": "#c8a038",
+          "finish": "metal",
+          "fix": "wdh"
+        },
+        {
+          "shape": "box",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 0.92,
+          "d": 0.25,
+          "y": 0.0,
+          "h": 0.012,
+          "color": "#18181c",
+          "fix": "hd"
+        }
+      ],
+      "symbol": [
+        {
+          "shape": "rect",
+          "x": 0.0,
+          "z": 0.0,
+          "w": 1.0,
+          "d": 0.96
+        },
+        {
+          "shape": "line",
+          "x1": -0.46,
+          "z1": 0.0,
+          "x2": 0.46,
+          "z2": 0.46
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "format": "fp3dpack",
+  "version": 1,
+  "items": [
+    {
+      "id": "arch_wall_niche",
+      "name": {
+        "en": "Domolux Monolithic Calacatta Marble Architectural Niche",
+        "de": "Domolux Monolithische Calacatta-Marmornische",
+        "ar": "\u062a\u062c\u0648\u064a\u0641 \u062c\u062f\u0627\u0631\u064a \u0645\u0639\u0645\u0627\u0631\u064a \u0645\u0646 \u0631\u062e\u0627\u0645 \u0643\u0627\u0644\u0627\u0643\u0627\u062a\u0627 \u062f\u0648\u0645\u0648\u0644\u0648\u0643\u0633"
+      },
+      "category": "Architectural Systems",
+      "group": "wall",
+      "room": [
+        "bath",
+        "living",
+        "hall"
+      ],
+      "size": [
+        1.2,
+        0.28,
+        2.1
+      ],
+      "mount": "wall",
+      "wall_y": 0.15,
+      "parts": [
+        {
+          "shape": "box",
+          "x": 0,
+          "z": -0.4,
+          "w": 1.0,
+          "d": 0.2,
+          "y": 0.0,
+          "h": 1.0,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.44,
+          "z": 0.1,
+          "w": 0.12,
+          "d": 0.8,
+          "y": 0.0,
+          "h": 1.0,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0.44,
+          "z": 0.1,
+          "w": 0.12,
+          "d": 0.8,
+          "y": 0.0,
+          "h": 1.0,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.1,
+          "w": 1.0,
+          "d": 0.8,
+          "y": 0.0,
+          "h": 0.08,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.1,
+          "w": 1.0,
+          "d": 0.8,
+          "y": 0.94,
+          "h": 0.06,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": -0.37,
+          "z": 0.45,
+          "w": 0.02,
+          "d": 0.1,
+          "y": 0.08,
+          "h": 0.86,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.37,
+          "z": 0.45,
+          "w": 0.02,
+          "d": 0.1,
+          "y": 0.08,
+          "h": 0.86,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.45,
+          "w": 0.76,
+          "d": 0.1,
+          "y": 0.08,
+          "h": 0.015,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.45,
+          "w": 0.76,
+          "d": 0.1,
+          "y": 0.925,
+          "h": 0.015,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.74,
+          "d": 0.7,
+          "y": 0.38,
+          "h": 0.035,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.4,
+          "w": 0.74,
+          "d": 0.04,
+          "y": 0.38,
+          "h": 0.035,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.36,
+          "z": 0.05,
+          "w": 0.02,
+          "d": 0.7,
+          "y": 0.36,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.36,
+          "z": 0.05,
+          "w": 0.02,
+          "d": 0.7,
+          "y": 0.36,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.74,
+          "d": 0.7,
+          "y": 0.68,
+          "h": 0.035,
+          "color": "#ffffff",
+          "material": "marble_calacatta",
+          "edges": true
+        },
+        {
+          "shape": "box",
+          "x": 0,
+          "z": 0.4,
+          "w": 0.74,
+          "d": 0.04,
+          "y": 0.68,
+          "h": 0.035,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": -0.36,
+          "z": 0.05,
+          "w": 0.02,
+          "d": 0.7,
+          "y": 0.66,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "box",
+          "x": 0.36,
+          "z": 0.05,
+          "w": 0.02,
+          "d": 0.7,
+          "y": 0.66,
+          "h": 0.02,
+          "color": "#c8a038",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.14,
+          "d": 0.14,
+          "y": 0.92,
+          "h": 0.02,
+          "color": "#c8a038",
+          "axis": "y",
+          "material": "brass_brushed"
+        },
+        {
+          "shape": "cyl",
+          "x": 0,
+          "z": 0.05,
+          "w": 0.08,
+          "d": 0.08,
+          "y": 0.915,
+          "h": 0.01,
+          "color": "#fff2db",
+          "axis": "y",
+          "glow": true
+        }
+      ]
+    }
+  ]
+}

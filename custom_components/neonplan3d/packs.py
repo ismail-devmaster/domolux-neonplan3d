@@ -68,6 +68,8 @@ PART_SCHEMA = vol.Schema(
         # the finish a part in a colour of its own follows (3.5, #1175): it keeps its colour until a placed item gets
         # that finish (a chair's red cover takes the fabric colour, a table's oak top the wood colour)
         vol.Optional("finish"): vol.In(["wood", "fabric", "front", "body"]),
+        # optional physical PBR material id (PresentationMaterialRegistry, e.g. oak_smoked, marble_calacatta)
+        vol.Optional("material"): _ID,
         # outline: True (soft blue), "glow" (cyan like the walls) or "faint"
         vol.Optional("edges", default=False): vol.Any(bool, vol.In(["glow", "faint"])),
         # lamps: the part shines in the colour and brightness of the linked light
@@ -159,6 +161,7 @@ ITEM_SCHEMA = vol.Schema(
         vol.Optional("symbol"): vol.All([SYMBOL_SCHEMA], vol.Length(max=40)),
         # the library (since 1.23): what the item is, the rooms it is made for, words that find it, and
         # variants of one thing (a table in three lengths) as a family with the variant's name by language
+        vol.Optional("category"): _TEXT,
         vol.Optional("group"): _ID,
         vol.Optional("room"): vol.All([_ID], vol.Length(max=12)),
         vol.Optional("tags"): vol.All([vol.All(str, vol.Length(min=1, max=30))], vol.Length(max=12)),

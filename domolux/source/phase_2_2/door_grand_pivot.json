@@ -1,0 +1,396 @@
+{
+  "id": "door_grand_pivot",
+  "name": {
+    "en": "Grand Monumental Pivot Entrance Door",
+    "de": "Monumentale Pivot-Eingangstür",
+    "ar": "باب مدخل محوري أثري فخم"
+  },
+  "size": [
+    1.4,
+    0.25,
+    2.8
+  ],
+  "mount": "floor",
+  "surface": false,
+  "group": "door",
+  "room": [
+    "hall",
+    "living",
+    "office"
+  ],
+  "tags": [
+    "door",
+    "pivot",
+    "entrance",
+    "monumental",
+    "oak",
+    "bronze",
+    "brass",
+    "luxury",
+    "domolux"
+  ],
+  "parts": [
+    {
+      "shape": "box",
+      "x": -0.47,
+      "z": 0,
+      "w": 0.06,
+      "d": 0.92,
+      "y": 0,
+      "h": 1,
+      "color": "#231d18",
+      "edges": "faint",
+      "fix": "wd"
+    },
+    {
+      "shape": "box",
+      "x": 0.47,
+      "z": 0,
+      "w": 0.06,
+      "d": 0.92,
+      "y": 0,
+      "h": 1,
+      "color": "#231d18",
+      "edges": "faint",
+      "fix": "wd"
+    },
+    {
+      "shape": "box",
+      "x": 0,
+      "z": 0,
+      "w": 1,
+      "d": 0.92,
+      "y": 0.965,
+      "h": 0.035,
+      "color": "#231d18",
+      "edges": "faint",
+      "fix": "hd"
+    },
+    {
+      "shape": "box",
+      "x": 0,
+      "z": 0,
+      "w": 0.98,
+      "d": 0.96,
+      "y": 0,
+      "h": 0.015,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "hd"
+    },
+    {
+      "shape": "box",
+      "x": 0.03,
+      "z": 0,
+      "w": 0.885,
+      "d": 0.365,
+      "y": 0.018,
+      "h": 0.944,
+      "color": "#c8a038",
+      "edges": "glow"
+    },
+    {
+      "shape": "box",
+      "x": 0.03,
+      "z": 0,
+      "w": 0.88,
+      "d": 0.36,
+      "y": 0.02,
+      "h": 0.94,
+      "color": "#28201a",
+      "finish": "wood",
+      "edges": true
+    },
+    {
+      "shape": "box",
+      "x": -0.32,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.2,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.08,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.04,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.16,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.28,
+      "z": 0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.32,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.2,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.08,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.04,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.16,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": 0.28,
+      "z": -0.095,
+      "w": 0.08,
+      "d": 0.02,
+      "y": 0.03,
+      "h": 0.92,
+      "color": "#221a15",
+      "finish": "wood",
+      "edges": "faint"
+    },
+    {
+      "shape": "box",
+      "x": -0.25,
+      "z": 0,
+      "w": 0.12,
+      "d": 0.38,
+      "y": 0.015,
+      "h": 0.015,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+    },
+    {
+      "shape": "cyl",
+      "x": -0.25,
+      "z": 0,
+      "w": 0.05,
+      "d": 0.05,
+      "y": 0.01,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": -0.25,
+      "z": 0,
+      "w": 0.12,
+      "d": 0.38,
+      "y": 0.95,
+      "h": 0.015,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": 0.14,
+      "w": 0.035,
+      "d": 0.035,
+      "y": 0.12,
+      "h": 0.76,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": 0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.82,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": 0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.5,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": 0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.18,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": -0.14,
+      "w": 0.035,
+      "d": 0.035,
+      "y": 0.12,
+      "h": 0.76,
+      "color": "#c8a038",
+      "edges": "glow",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": -0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.82,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": -0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.5,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    },
+    {
+      "shape": "box",
+      "x": 0.38,
+      "z": -0.11,
+      "w": 0.025,
+      "d": 0.05,
+      "y": 0.18,
+      "h": 0.025,
+      "color": "#c8a038",
+      "fix": "wdh"
+    }
+  ],
+  "symbol": [
+    {
+      "shape": "rect",
+      "x": 0,
+      "z": 0,
+      "w": 1,
+      "d": 0.92
+    },
+    {
+      "shape": "line",
+      "x1": -0.25,
+      "z1": 0,
+      "x2": 0.45,
+      "z2": 0.45
+    },
+    {
+      "shape": "circle",
+      "x": -0.25,
+      "z": 0,
+      "r": 0.05
+    }
+  ]
+}

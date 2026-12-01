@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-11-28T17:31:00.437Z",
+  "phase": "2.3.2",
+  "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+  "browser": "Google Chrome",
+  "texture_serving": {
+    "expectedCount": 12,
+    "servedCount": 12,
+    "allTextures200": true,
+    "total404s": 0,
+    "details": {
+      "brass_brushed_diffuse.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 63656,
+        "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_diffuse.png"
+      },
+      "brass_brushed_normal.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 220475,
+        "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_normal.png"
+      },
+      "brass_brushed_roughness.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 728546,
+        "url": "/custom_components/neonplan3d/frontend/textures/brass_brushed_roughness.png"
+      },
+      "calacatta_diffuse.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 981878,
+        "url": "/custom_components/neonplan3d/frontend/textures/calacatta_diffuse.png"
+      },
+      "calacatta_normal.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 1700273,
+        "url": "/custom_components/neonplan3d/frontend/textures/calacatta_normal.png"
+      },
+      "calacatta_roughness.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 368381,
+        "url": "/custom_components/neonplan3d/frontend/textures/calacatta_roughness.png"
+      },
+      "oak_smoked_diffuse.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 378463,
+        "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_diffuse.png"
+      },
+      "oak_smoked_normal.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 1021464,
+        "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_normal.png"
+      },
+      "oak_smoked_roughness.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 6522,
+        "url": "/custom_components/neonplan3d/frontend/textures/oak_smoked_roughness.png"
+      },
+      "walnut_diffuse.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 488733,
+        "url": "/custom_components/neonplan3d/frontend/textures/walnut_diffuse.png"
+      },
+      "walnut_normal.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 1262074,
+        "url": "/custom_components/neonplan3d/frontend/textures/walnut_normal.png"
+      },
+      "walnut_roughness.png": {
+        "served": true,
+        "status": 200,
+        "bytes": 6522,
+        "url": "/custom_components/neonplan3d/frontend/textures/walnut_roughness.png"
+      }
+    }
+  },
+  "bundle_recovery": {
+    "hardCeilingBytes": 988160,
+    "targetThresholdBytes": 938752,
+    "actualBundleBytes": 938052,
+    "netSavedBytes": 50108,
+    "headroomPercent": 5.07,
+    "targetMet": true,
+    "minHeadroomMet": true,
+    "walkBundleBytes": 18725,
+    "effectsBundleBytes": 54424
+  },
+  "live_sync": {
+    "websocket_command": "neonplan3d/packs/subscribe",
+    "backend_dispatcher_signal": "neonplan3d_packs_updated",
+    "desk_pack_imported_live": true,
+    "doors_pack_imported_live": true,
+    "pack_count_progression": [
+      4,
+      5,
+      6
+    ],
+    "live_updated_without_reload": true
+  },
+  "scenes": {
+    "scene1_desk": {
+      "drawCalls": 14,
+      "triangles": 1700,
+      "activeTextures": 17,
+      "furnMeshGroups": 3,
+      "furnMeshMaterials": 3,
+      "materialTypes": [
+        "MeshBasicMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ],
+      "toneMapping": 4,
+      "presentationTier": true
+    },
+    "scene2_flush_door": {
+      "drawCalls": 14,
+      "triangles": 1716,
+      "activeTextures": 20,
+      "framesMeshGroups": 3,
+      "framesMeshMaterials": 3,
+      "materialTypes": [
+        "MeshBasicMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ]
+    },
+    "scene3_pivot_door": {
+      "drawCalls": 14,
+      "triangles": 2256,
+      "activeTextures": 23,
+      "framesMeshGroups": 2,
+      "framesMeshMaterials": 3,
+      "materialTypes": [
+        "MeshBasicMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ]
+    },
+    "scene4_showcase": {
+      "drawCalls": 19,
+      "triangles": 2704,
+      "activeTextures": 23,
+      "furnMeshGroups": 3,
+      "framesMeshGroups": 5,
+      "furnMeshMaterials": 3,
+      "framesMeshMaterials": 3
+    },
+    "scene5_negative_control": {
+      "drawCalls": 19,
+      "triangles": 2382,
+      "activeTextures": 23,
+      "presentationTier": false,
+      "furnMeshMaterials": 1,
+      "isBasicMaterial": true
+    }
+  },
+  "performance": {
+    "totalFrames": 500,
+    "avgFps": 59.44,
+    "avgFrameTimeMs": 16.824,
+    "minFrameTimeMs": 5.9,
+    "maxFrameTimeMs": 42.3,
+    "p99FrameTimeMs": 30.2,
+    "initialGeometries": 23,
+    "finalGeometries": 23,
+    "geometryLeak": false,
+    "initialTextures": 23,
+    "finalTextures": 23,
+    "textureLeak": false
+  },
+  "runtime_errors": []
+}

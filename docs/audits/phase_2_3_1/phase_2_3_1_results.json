@@ -1,0 +1,114 @@
+{
+  "auditPhase": "2.3.1",
+  "auditTimestamp": "2026-11-27T22:50:00.000Z",
+  "verdict": "CONDITIONALLY_ACCEPTED",
+  "targetRepository": "neonplan3d",
+  "targetBranch": "feature/domolux-phase-2-3-batched-pbr-rendering",
+  "targetCommit": "8cd9570a054e6f4a832fa40a353612100b2b6fe8",
+  "baseCommit": "f46af6e536150c0f792b066d0c6f18109469d299",
+  "environment": {
+    "cpu": "Intel Core i3-6100U CPU @ 2.30GHz",
+    "gpu": "Intel HD Graphics 520 (Skylake GT2)",
+    "mesa": "26.1.6-1",
+    "display": ":0",
+    "chrome": "149.0.7827.200",
+    "node": "v20.x"
+  },
+  "gates": {
+    "gate1_forensic_pbr_pipeline": {
+      "status": "PASSED",
+      "summary": "Shared PBR material registry operational with MeshStandardMaterial, roughness, and normal maps."
+    },
+    "gate2_material_sampling_proof": {
+      "status": "CONDITIONALLY_PASSED",
+      "summary": "Verified with genuine texture routing (20 active textures), but discovered HTTP 404 texture serving disconnect in default path."
+    },
+    "gate3_uv_normals_correctness": {
+      "status": "PASSED",
+      "uvAlgorithm": "DOMINANT_AXIS_PLANAR_PROJECTION",
+      "vertexNormals": "FACETED_HARD_EDGES"
+    },
+    "gate4_geometry_batching_efficiency": {
+      "status": "PASSED",
+      "summary": "Single mesh with multi-material groups achieves 12 to 14 draw calls across composite architectural scenes."
+    },
+    "gate5_gpu_benchmark_requalification": {
+      "status": "PASSED",
+      "extendedFrames": 1500,
+      "meanMs": 17.36,
+      "medianMs": 16.67,
+      "fps": 57.6,
+      "p95Ms": 27.2,
+      "p99Ms": 40.7
+    },
+    "gate6_bundle_budget_recovery": {
+      "status": "CONDITIONALLY_PASSED",
+      "bundleBytes": 985690,
+      "ceilingBytes": 988160,
+      "headroomBytes": 2470,
+      "headroomPercent": 0.25,
+      "risk": "HIGH_HEADROOM_DEPLETION"
+    },
+    "gate7_visual_quality_acceptance": {
+      "status": "PASSED",
+      "summary": "5 photographic evidence captures generated at 1280x800 proving authentic PBR visual fidelity."
+    },
+    "gate8_resource_lifecycle_stability": {
+      "status": "PASSED",
+      "transitionsTested": 20,
+      "leakedTextures": 0,
+      "leakedGeometries": 0
+    },
+    "gate9_package_security_signing": {
+      "status": "PASSED",
+      "signatureAlgorithm": "Ed25519",
+      "publicKey": "d08c59237e4f",
+      "privateKeysLeaked": 0
+    },
+    "gate10_regression_integrity": {
+      "status": "PASSED",
+      "frontendTests": "748/748 passed",
+      "backendTests": "20/20 passed",
+      "protectedBaselinesFrozen": true
+    }
+  },
+  "bundleMetrics": {
+    "neonplan3d3dJs": 985690,
+    "ceilingBytes": 988160,
+    "headroomBytes": 2470,
+    "headroomPercent": 0.25,
+    "totalFrontendJsBytes": 3506204,
+    "chunkCount": 9
+  },
+  "findings": [
+    {
+      "id": "FINDING-01",
+      "title": "Default Texture Serving Path Disconnect",
+      "severity": "HIGH",
+      "description": "texture-loader.ts uses hardcoded 'textures/' path causing 404 errors unless setTextureBasePath() is explicitly configured.",
+      "remediationRequired": "Phase 2.3.2"
+    },
+    {
+      "id": "FINDING-02",
+      "title": "Critical Bundle Headroom Depletion",
+      "severity": "HIGH",
+      "description": "neonplan3d-3d.js has only 2,470 bytes (0.25%) headroom under the 988,160 byte ceiling.",
+      "remediationRequired": "Phase 2.3.2"
+    },
+    {
+      "id": "FINDING-03",
+      "title": "In-Memory Pack Dynamic Reload Gap",
+      "severity": "MEDIUM",
+      "description": "WebSocket pack imports did not dynamically trigger panel.building.reloadPacks(), causing runtime fallback in browser test harness.",
+      "remediationRequired": "Phase 2.3.2"
+    },
+    {
+      "id": "FINDING-04",
+      "title": "Triplanar UV Projection Classification Correction",
+      "severity": "LOW",
+      "description": "UV algorithm is dominant-axis box projection rather than true 3-axis shader-blended triplanar mapping.",
+      "remediationRequired": "Documentation Updated"
+    }
+  ],
+  "authorizedNextPhase": "Phase 2.3.2 (Texture Path Routing & Bundle Budget Recovery)"
+}

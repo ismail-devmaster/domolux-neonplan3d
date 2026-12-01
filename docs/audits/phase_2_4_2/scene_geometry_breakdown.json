@@ -1,0 +1,258 @@
+{
+  "sceneA": {
+    "name": "Scene A: Penthouse Living",
+    "rendererInfo": {
+      "calls": 33,
+      "triangles": 4142
+    },
+    "categorized": {
+      "floorView.floorMesh": {
+        "calls": 2,
+        "triangles": 10,
+        "materials": [
+          "pbr_slab_default",
+          "pbr_smoked_oak"
+        ]
+      },
+      "floorView.furnMesh": {
+        "calls": 15,
+        "triangles": 1462,
+        "materials": [
+          "pbr_smoked_oak",
+          "pbr_brushed_brass",
+          "pbr_calacatta_marble",
+          "pbr_american_walnut",
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.wallMesh": {
+        "calls": 1,
+        "triangles": 80,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.lampMesh": {
+        "calls": 1,
+        "triangles": 1296,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "LineSegments": {
+        "calls": 2,
+        "triangles": 339,
+        "materials": [
+          "LineBasicMaterial"
+        ]
+      },
+      "Mesh": {
+        "calls": 11,
+        "triangles": 1294,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "Points": {
+        "calls": 1,
+        "triangles": 3,
+        "materials": [
+          "PointsMaterial"
+        ]
+      }
+    },
+    "totalTris": 4484
+  },
+  "sceneB": {
+    "name": "Scene B: Kitchen & Bath",
+    "rendererInfo": {
+      "calls": 31,
+      "triangles": 3412
+    },
+    "categorized": {
+      "floorView.floorMesh": {
+        "calls": 2,
+        "triangles": 10,
+        "materials": [
+          "pbr_slab_default",
+          "pbr_calacatta_marble"
+        ]
+      },
+      "floorView.furnMesh": {
+        "calls": 13,
+        "triangles": 1848,
+        "materials": [
+          "pbr_smoked_oak",
+          "pbr_brushed_brass",
+          "pbr_calacatta_marble",
+          "pbr_american_walnut",
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.wallMesh": {
+        "calls": 1,
+        "triangles": 80,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.lampMesh": {
+        "calls": 1,
+        "triangles": 180,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "LineSegments": {
+        "calls": 2,
+        "triangles": 232,
+        "materials": [
+          "LineBasicMaterial"
+        ]
+      },
+      "Mesh": {
+        "calls": 11,
+        "triangles": 1294,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "Points": {
+        "calls": 1,
+        "triangles": 3,
+        "materials": [
+          "PointsMaterial"
+        ]
+      }
+    },
+    "totalTris": 3647
+  },
+  "sceneC": {
+    "name": "Scene C: Commercial Atrium",
+    "rendererInfo": {
+      "calls": 43,
+      "triangles": 6418
+    },
+    "categorized": {
+      "floorView.floorMesh": {
+        "calls": 2,
+        "triangles": 10,
+        "materials": [
+          "pbr_slab_default",
+          "pbr_american_walnut"
+        ]
+      },
+      "floorView.furnMesh": {
+        "calls": 25,
+        "triangles": 4326,
+        "materials": [
+          "pbr_smoked_oak",
+          "pbr_brushed_brass",
+          "pbr_calacatta_marble",
+          "pbr_american_walnut",
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.wallMesh": {
+        "calls": 1,
+        "triangles": 80,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.lampMesh": {
+        "calls": 1,
+        "triangles": 708,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "LineSegments": {
+        "calls": 2,
+        "triangles": 289,
+        "materials": [
+          "LineBasicMaterial"
+        ]
+      },
+      "Mesh": {
+        "calls": 11,
+        "triangles": 1294,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "Points": {
+        "calls": 1,
+        "triangles": 3,
+        "materials": [
+          "PointsMaterial"
+        ]
+      }
+    },
+    "totalTris": 6710
+  },
+  "sceneD": {
+    "name": "Scene D: 20-Asset Master Gallery",
+    "rendererInfo": {
+      "calls": 68,
+      "triangles": 10498
+    },
+    "categorized": {
+      "floorView.floorMesh": {
+        "calls": 2,
+        "triangles": 10,
+        "materials": [
+          "pbr_slab_default",
+          "pbr_smoked_oak"
+        ]
+      },
+      "floorView.furnMesh": {
+        "calls": 50,
+        "triangles": 6930,
+        "materials": [
+          "pbr_smoked_oak",
+          "pbr_brushed_brass",
+          "pbr_calacatta_marble",
+          "pbr_american_walnut",
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.wallMesh": {
+        "calls": 1,
+        "triangles": 80,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "floorView.lampMesh": {
+        "calls": 1,
+        "triangles": 2184,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "LineSegments": {
+        "calls": 2,
+        "triangles": 604,
+        "materials": [
+          "LineBasicMaterial"
+        ]
+      },
+      "Mesh": {
+        "calls": 11,
+        "triangles": 1294,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "Points": {
+        "calls": 1,
+        "triangles": 3,
+        "materials": [
+          "PointsMaterial"
+        ]
+      }
+    },
+    "totalTris": 11105
+  }
+}
