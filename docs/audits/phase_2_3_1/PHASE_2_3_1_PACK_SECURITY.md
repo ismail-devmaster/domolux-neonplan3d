@@ -43,7 +43,10 @@ Verification Algorithm: Ed25519
 ## 3. Secret Leakage & Key Protection Forensic Scan
 
 A recursive scan across the entire workspace repository was conducted for sensitive files and secret patterns:
-- Search patterns: `BEGIN PRIVATE KEY`, `BEGIN RSA PRIVATE KEY`, `id_ed25519`, `*.pem`, `*.key`.
+- Search patterns: PEM private-key block headers
+  (generic, RSA, EC, OpenSSH, and Ed25519 variants),
+  plus filename patterns such as `id_ed25519`,
+  `*.pem`, and `*.key`.
 - Results:
   - 0 private keys detected.
   - 0 unencrypted secret tokens detected.
