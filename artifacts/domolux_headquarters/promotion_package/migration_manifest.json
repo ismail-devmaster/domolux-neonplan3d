@@ -1,0 +1,241 @@
+{
+  "manifest_version": "1.0.0",
+  "generated_at": "2026-12-01T11:50:00+01:00",
+  "promotion_status": "BLOCKED",
+  "source": {
+    "staging_url": "http://127.0.0.1:8125",
+    "staging_container": "domolux-ha-test",
+    "staging_plan_id": "padd70d65e8",
+    "staging_revision": 5,
+    "project_name": "DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+    "branch": "feature/domolux-phase-3-0-headquarters-construction",
+    "commit": "82d3fd3a10463cd3cd08d0b64ddd25eea9f9d47f",
+    "master_building_path": "artifacts/domolux_headquarters/domolux_hq_master_building.json",
+    "master_building_sha256": "982d3e3aaf3593f30a065b833c470ec5f9d9dbb17e38bbfd64c9e554369550a6",
+    "master_backup_path": "artifacts/domolux_headquarters/domolux_hq_master_backup.json",
+    "master_backup_sha256": "3e663099e4f24d981dbf701cc373ec1f02b13c1d175b9f545c692880fa344159",
+    "integration_version": "4.0.2.2b1"
+  },
+  "target_production": {
+    "environment_identity": "Domolux",
+    "endpoint": "http://192.168.100.92:8123",
+    "ha_core_version": "2026.8.3",
+    "ha_os_version": "Home Assistant OS 18.4",
+    "supervisor_version": "supervisor-2026.11.0",
+    "neonplan3d_entry_id": "01M86J0QAPN9D1BVJ9N16EF1XV",
+    "neonplan3d_reported_version": "4.0.2.2b1",
+    "neonplan3d_instance_fingerprint": "df9ff66fd5111370",
+    "detected_build_origin": "tag v4.0.2.2b1 (2781d5d0) - lacks packs/subscribe, presentation_tier schema, and frontend/textures/",
+    "target_project_name": "DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+    "active_plans_count_pre_promotion": 22,
+    "max_plans_limit": 50
+  },
+  "protected_production_baseline": {
+    "backup_snapshot": {
+      "backup_id": "c781ca91",
+      "name": "Full Backup 2026-12-01 10:22:28",
+      "date": "2026-12-01T09:22:28.830005+00:00",
+      "size_bytes": 2663014400,
+      "homeassistant_included": true,
+      "database_included": true
+    },
+    "neonplan_full_export_sha256": "b51697e49d46a12356e442e0b9c4bfa918c3374bd85a0209b947f43995234f7c",
+    "protected_plans": {
+      "main": {
+        "name": null,
+        "revision": 2647,
+        "floors": 1,
+        "rooms": 8,
+        "openings": 15,
+        "furniture": 160,
+        "canonical_building_sha256": "c392b753db217f2ca31272c86ec68599f71685a29b46f4105ee806bb70044716"
+      },
+      "p26e3877b1c": {
+        "name": "DOMOLUX \u2014 SIGNATURE COMMERCIAL HEADQUARTERS",
+        "revision": 41,
+        "floors": 5,
+        "rooms": 35,
+        "openings": 34,
+        "furniture": 291,
+        "canonical_building_sha256": "0b4101c1d6acdf264ede1770ec4e822b39c6e7def99af8275e694e901fbebe5a"
+      }
+    }
+  },
+  "signature_asset_pack": {
+    "pack_id": "domolux.signature_assets_phase_2_4",
+    "release": 1,
+    "archive_path": "domolux/dist/domolux_signature_assets_phase_2_4.fp3dpack",
+    "archive_size_bytes": 228192,
+    "archive_sha256": "bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7",
+    "canonical_payload_path": "artifacts/domolux_headquarters/promotion_package/domolux_signature_assets_phase_2_4.canonical.json",
+    "canonical_payload_size_bytes": 51525,
+    "canonical_payload_sha256": "23efd3d7cac5be42b6cf5e9bf70ce91fcd80321e480ba1fb444518ba5bd6bfc2",
+    "signing_key_id": "d08c59237e4f",
+    "registered_public_key_b64": "DotaQnEA7y0HE6vIYmw7Rgn00q72tPfZqhTecf3g7r8=",
+    "current_signature_status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY",
+    "current_signature_value": "UNSIGNED_LOCAL_DEVELOPMENT_BUILD",
+    "unique_assets": 20,
+    "total_placements_in_hq": 117,
+    "asset_placement_counts": {
+      "arch_column_cladding": 5,
+      "arch_cove_ceiling": 4,
+      "arch_fluted_wall_panel": 6,
+      "arch_glass_balustrade": 8,
+      "arch_slatted_divider": 6,
+      "arch_wall_niche": 5,
+      "bio_architectural_partition": 4,
+      "bio_indoor_tree_planter": 10,
+      "bio_moss_acoustic_hex": 6,
+      "bio_planter_bench": 6,
+      "builtin_double_vanity": 5,
+      "builtin_entry_console": 4,
+      "builtin_media_wall": 3,
+      "builtin_pantry_cabinet": 6,
+      "builtin_wardrobe_bay": 4,
+      "builtin_waterfall_island": 3,
+      "light_linear_channel": 8,
+      "light_magnetic_track": 6,
+      "light_pendant_cluster": 9,
+      "light_wall_washer_sconce": 9
+    }
+  },
+  "architecture_metrics": {
+    "floors": 5,
+    "rooms": 37,
+    "openings": 66,
+    "furniture": 260,
+    "outdoor": 11,
+    "level_breakdown": [
+      {
+        "id": "floor_level_01_clinic",
+        "name": "Level 01 \u2014 Premium Medical Clinic",
+        "elevation": 0,
+        "height": 3.8,
+        "cut_height": 3.75,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 48,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_02_design",
+        "name": "Level 02 \u2014 Contemporary Design Startup",
+        "elevation": 4,
+        "height": 3.4,
+        "cut_height": 3.35,
+        "rooms": 9,
+        "openings": 16,
+        "furniture": 52,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_03_domolux",
+        "name": "Level 03 \u2014 DOMOLUX Headquarters",
+        "elevation": 7.6,
+        "height": 3.4,
+        "cut_height": 3.35,
+        "rooms": 8,
+        "openings": 15,
+        "furniture": 80,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_04_law",
+        "name": "Level 04 \u2014 Premium Law Firm",
+        "elevation": 11.2,
+        "height": 3.4,
+        "cut_height": 3.35,
+        "rooms": 9,
+        "openings": 15,
+        "furniture": 50,
+        "outdoor": 0
+      },
+      {
+        "id": "floor_level_05_rooftop",
+        "name": "Roof \u2014 Landscaped Terrace & Sky Pavilion",
+        "elevation": 14.8,
+        "height": 3,
+        "cut_height": 2.95,
+        "rooms": 2,
+        "openings": 4,
+        "furniture": 30,
+        "outdoor": 11
+      }
+    ]
+  },
+  "pbr_textures": {
+    "brass_brushed_diffuse.png": {
+      "size_bytes": 63656,
+      "sha256": "6ecaf2e44f5a65fb4df20306275e82375f2cffde7ce831b9a2d80de69764c79f"
+    },
+    "brass_brushed_normal.png": {
+      "size_bytes": 220475,
+      "sha256": "5013772e01e09e5430abdbb03277581c09df94d059ee633405a3bcf3aada0b81"
+    },
+    "brass_brushed_roughness.png": {
+      "size_bytes": 728546,
+      "sha256": "c25fa0271e3d2ace312309aca11ceaa33e16977c1df015331762fe24a6393a29"
+    },
+    "calacatta_diffuse.png": {
+      "size_bytes": 981878,
+      "sha256": "e2979702cc1d1080084ddabfbba4100a8d3119cdcb7687a7a14b37eae5c67d6f"
+    },
+    "calacatta_normal.png": {
+      "size_bytes": 1700273,
+      "sha256": "7a1445595c97e95065a4d3ca59cfec3e062453e8b24480ba2bb93e173611e005"
+    },
+    "calacatta_roughness.png": {
+      "size_bytes": 368381,
+      "sha256": "84aba68bc90be88bf3def9f684c48be4dba1d064a1cf7d667499ea149d3783a2"
+    },
+    "oak_smoked_diffuse.png": {
+      "size_bytes": 378463,
+      "sha256": "5f8054ce48a7917888609cb208199f1cd6644b4371dc391e9c69cceff3a7bfbf"
+    },
+    "oak_smoked_normal.png": {
+      "size_bytes": 1021464,
+      "sha256": "e4077b10e5abc805df884b2072be23ee8384546a074cefabbbb8c352ac6ce6fc"
+    },
+    "oak_smoked_roughness.png": {
+      "size_bytes": 6522,
+      "sha256": "1a3458f724fa528501f38a5d82057bbe326f9c5223849cb27a167ddec23e15f1"
+    },
+    "walnut_diffuse.png": {
+      "size_bytes": 488733,
+      "sha256": "9183220af189d3bc2d66192515c7fc33493915eaa7dbd974bdc5986555dcc452"
+    },
+    "walnut_normal.png": {
+      "size_bytes": 1262074,
+      "sha256": "2711861c54275c390df78d0955262fde34d0c0f1114006939189c0c3e2035857"
+    },
+    "walnut_roughness.png": {
+      "size_bytes": 6522,
+      "sha256": "88f6b6b63ec4902fdea0e39922a5aacbe364bfb9843d7e2142a9316b1ffe5c93"
+    }
+  },
+  "blockers": [
+    {
+      "id": "BLOCKER-SIGNING-01",
+      "gate": "G05",
+      "severity": "MANDATORY_RELEASE_GATE",
+      "status": "BLOCKED_PENDING_EXTERNAL_AUTHORITY",
+      "summary": "domolux_signature_assets_phase_2_4.fp3dpack is UNSIGNED_LOCAL_DEVELOPMENT_BUILD; key d08c59237e4f private signing authority is offline/external and no shop/signing service is configured."
+    },
+    {
+      "id": "BLOCKER-COMPAT-02",
+      "gate": "G04",
+      "severity": "RESOLVED_IN_RELEASE_4_0_3",
+      "status": "RESOLVED_STAGING_QUALIFIED",
+      "release_archive": "artifacts/domolux_headquarters/release/neonplan3d-4.0.3.zip",
+      "release_sha256": "2a8013382bfeac51d42f6989ffcdd3284ff95dd97fa9ce47156b46c3ca969370",
+      "summary": "Built and staging-qualified neonplan3d 4.0.3 (includes packs.py category/material compatibility fix, packs/subscribe, presentation_tier, and 12 PBR textures); awaiting G05 before production deployment."
+    },
+    {
+      "id": "BLOCKER-LICENSE-03",
+      "gate": "G08",
+      "severity": "PROVEN_NON_BLOCKING",
+      "status": "RESOLVED",
+      "summary": "license.active=false only affects shop catalog/install; packs/import, packs/subscribe, plans/create, building/save, and presentation_tier are ungated."
+    }
+  ]
+}

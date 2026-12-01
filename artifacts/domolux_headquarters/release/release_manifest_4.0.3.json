@@ -1,0 +1,393 @@
+{
+  "release_version": "4.0.3",
+  "archive_path": "artifacts/domolux_headquarters/release/neonplan3d-4.0.3.zip",
+  "archive_size_bytes": 9680228,
+  "archive_sha256": "2a8013382bfeac51d42f6989ffcdd3284ff95dd97fa9ce47156b46c3ca969370",
+  "file_count": 96,
+  "files": {
+    "__init__.py": {
+      "size_bytes": 8099,
+      "sha256": "e4ddd94fb3290692354e1e5904b8eff44e6dc464c5850af4d43fffb653050b9e"
+    },
+    "announce.py": {
+      "size_bytes": 19748,
+      "sha256": "877251e90c44909d996e812bfaed6d34f85e14ba7ade78d3bf1160f02c973f36"
+    },
+    "brand/icon.png": {
+      "size_bytes": 44573,
+      "sha256": "151ecee94eaccc696aa4c8163fc34b67468b4397ee0528499ee568013c9c7352"
+    },
+    "brand/icon@2x.png": {
+      "size_bytes": 127124,
+      "sha256": "48eb56b3b5afb8ab6e45f9930fbe6d5aeac2b0b17477abe8d1c2acc8ac0d2862"
+    },
+    "card_resource.py": {
+      "size_bytes": 5793,
+      "sha256": "59174c04b270785993a0ace450ddbd22636a95d373c0d3e7f460537dce1cb920"
+    },
+    "config_flow.py": {
+      "size_bytes": 657,
+      "sha256": "cf0fc1f0c3532af5d997965b37f9218a96cf5711101be9bcc32564ca1229c96c"
+    },
+    "const.py": {
+      "size_bytes": 2579,
+      "sha256": "4d58f0db055603f37640a2247caae5b23759690bcc8a823c045ed5ecf6494784"
+    },
+    "diagnostics_report.py": {
+      "size_bytes": 17728,
+      "sha256": "ab6741e914f540db2196698c620b9f5825eca00b1d7370c60584f5099cb081a8"
+    },
+    "frontend/fonts/bricolage-grotesque-LICENSE.txt": {
+      "size_bytes": 4401,
+      "sha256": "923f4ddf0fd39f9b7794ab0df7332f3d95dc43e8ad7ec2289d6d9e8491177f51"
+    },
+    "frontend/fonts/bricolage-grotesque.woff2": {
+      "size_bytes": 41344,
+      "sha256": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c"
+    },
+    "frontend/fonts/figtree-LICENSE.txt": {
+      "size_bytes": 4498,
+      "sha256": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d"
+    },
+    "frontend/fonts/figtree.woff2": {
+      "size_bytes": 20156,
+      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd"
+    },
+    "frontend/images/solar-pro.jpg": {
+      "size_bytes": 25816,
+      "sha256": "5e1d3e8f9b3ccf8dbdfa87baf80367d52652e5091ec3f64c41f8b53a54cb3b34"
+    },
+    "frontend/lang/cs.json": {
+      "size_bytes": 169673,
+      "sha256": "74e04d66bae01f1fcaca4180c54dfb60e1c7163ad799ef162d82edfb06da0943"
+    },
+    "frontend/lang/da.json": {
+      "size_bytes": 162110,
+      "sha256": "9ad874570fd49099479bf1b4a2a94d3070a6dae315fdcd91e77136886ea40189"
+    },
+    "frontend/lang/es.json": {
+      "size_bytes": 172483,
+      "sha256": "94d1c44770695474cb2bdd24c0dc0f21ac05c2d20e9d2dee78329b0c6916355f"
+    },
+    "frontend/lang/fi.json": {
+      "size_bytes": 169995,
+      "sha256": "ce15606a65d3704b009e57d69a7a74c747ca9e5d69eac7521199cfb53f86d810"
+    },
+    "frontend/lang/fr.json": {
+      "size_bytes": 177962,
+      "sha256": "21bde366e784a36051c3404542fc6739641f097bde977e703efdbc423a7699a0"
+    },
+    "frontend/lang/hu.json": {
+      "size_bytes": 175539,
+      "sha256": "1180211bdde68ba7a1a9c168949ba643d99133f553a56b544a8ed8d0933a8022"
+    },
+    "frontend/lang/it.json": {
+      "size_bytes": 170479,
+      "sha256": "935a686019dd21cb062657a1ab21341a8b69072ebded16e93dda0fd893d67736"
+    },
+    "frontend/lang/nb.json": {
+      "size_bytes": 162036,
+      "sha256": "6b55e21d7b8c144ada00519dd3b9c14ddc11e0b02a6928a3d93ecb0d11323221"
+    },
+    "frontend/lang/nl.json": {
+      "size_bytes": 167161,
+      "sha256": "d5e2c5b05ea2b4e379c7505c9a3193c2903e4f3dffe3fc60c7e7fdb63b58b44b"
+    },
+    "frontend/lang/nn.json": {
+      "size_bytes": 162153,
+      "sha256": "87aae552c92f5aee60780bf2a3368fea4852da9e49136ffe715527e04fb4e773"
+    },
+    "frontend/lang/pl.json": {
+      "size_bytes": 171683,
+      "sha256": "422aa6c37319404e6ca09d691455df29d8b06a7e682db2e1acd121f9f23e9c1b"
+    },
+    "frontend/lang/pt.json": {
+      "size_bytes": 173539,
+      "sha256": "f59d8518603703c255336b8fd57205abb5f3d3ddb39ba8667a619467610f7b42"
+    },
+    "frontend/lang/ro.json": {
+      "size_bytes": 174759,
+      "sha256": "fc2a3f2782c73d60f755648e853b3c46d27eb914ae001cda8387f105144760ba"
+    },
+    "frontend/lang/sk.json": {
+      "size_bytes": 173261,
+      "sha256": "a2abc1f1faed535731423198096ab98f27227976aa17549960ef840c4060128c"
+    },
+    "frontend/lang/sl.json": {
+      "size_bytes": 163122,
+      "sha256": "0656c48eeb3642247087cc9a5482d0aa5175bc04f2fb39f12a7d9bcbd7f9bc00"
+    },
+    "frontend/lang/sv.json": {
+      "size_bytes": 164448,
+      "sha256": "36d1082ba964c376822dc98d11f8921f52cf7401f6412f61aa709b36c770ef88"
+    },
+    "frontend/lang/tr.json": {
+      "size_bytes": 168483,
+      "sha256": "57821df76c07159c12246a6785f192cd90565edb997bb3427e67aa85e3863d21"
+    },
+    "frontend/lang/zh.json": {
+      "size_bytes": 158985,
+      "sha256": "475ed7a8c38fb9b003008ffffc4ea2bdf1d66ca3289e1f821e1be32cd730761c"
+    },
+    "frontend/neonplan3d-3d.js": {
+      "size_bytes": 938052,
+      "sha256": "3133cba8f1db4cd4cd824957acce56edb5cda6d3d9838576a438e92d452ce05b"
+    },
+    "frontend/neonplan3d-card-editor.js": {
+      "size_bytes": 199696,
+      "sha256": "d7fd47fd0bfb7883e1c918bf405b660ba2c29724f5677daef6709ea2e40f60f1"
+    },
+    "frontend/neonplan3d-editor.js": {
+      "size_bytes": 1182410,
+      "sha256": "35a3bffd383b7a2ab2ad2e855cc7c36f391d52cacdbca50488d2d4b56964850a"
+    },
+    "frontend/neonplan3d-effects.js": {
+      "size_bytes": 54424,
+      "sha256": "5ace5a4648d0228275fa3e3756f988aec88e90a54f53f45d571d1334f0e81ce3"
+    },
+    "frontend/neonplan3d-fun.js": {
+      "size_bytes": 21892,
+      "sha256": "8d4c44bbc5eabb35f42470821af52add2b721c6b5a31b7c14ec1278fb2393bd1"
+    },
+    "frontend/neonplan3d-locate.js": {
+      "size_bytes": 163828,
+      "sha256": "7505d366e842d3d5fd34a7cd97a24e41241efef9d219dd981fed750e3e64ec4b"
+    },
+    "frontend/neonplan3d-osm.js": {
+      "size_bytes": 11165,
+      "sha256": "d6bbe6f133f1df61dc591e420850debfc08c80c65bdf108b2725b388d5717ab7"
+    },
+    "frontend/neonplan3d-timetravel.js": {
+      "size_bytes": 106635,
+      "sha256": "f86d567ef2585b2ceabd150ef3fc3e87fca98ebaf7be0b39549ba45763988ee9"
+    },
+    "frontend/neonplan3d-voice.js": {
+      "size_bytes": 36370,
+      "sha256": "53bc0b8ae6f88a00736e7b653b3d847f244e56ca9fc1b12c73400ab8caff1712"
+    },
+    "frontend/neonplan3d-walk.js": {
+      "size_bytes": 18725,
+      "sha256": "c9064f4681851d75ec0b54ed37392470d9327dc55c106a8d66388ab92f56f7fc"
+    },
+    "frontend/neonplan3d.js": {
+      "size_bytes": 799499,
+      "sha256": "610f8f2e1af45270cf1fa79da8df2e6d0cdc2a47cd1e453979543b9922809bf0"
+    },
+    "frontend/textures/brass_brushed_diffuse.png": {
+      "size_bytes": 63656,
+      "sha256": "6ecaf2e44f5a65fb4df20306275e82375f2cffde7ce831b9a2d80de69764c79f"
+    },
+    "frontend/textures/brass_brushed_normal.png": {
+      "size_bytes": 220475,
+      "sha256": "5013772e01e09e5430abdbb03277581c09df94d059ee633405a3bcf3aada0b81"
+    },
+    "frontend/textures/brass_brushed_roughness.png": {
+      "size_bytes": 728546,
+      "sha256": "c25fa0271e3d2ace312309aca11ceaa33e16977c1df015331762fe24a6393a29"
+    },
+    "frontend/textures/calacatta_diffuse.png": {
+      "size_bytes": 981878,
+      "sha256": "e2979702cc1d1080084ddabfbba4100a8d3119cdcb7687a7a14b37eae5c67d6f"
+    },
+    "frontend/textures/calacatta_normal.png": {
+      "size_bytes": 1700273,
+      "sha256": "7a1445595c97e95065a4d3ca59cfec3e062453e8b24480ba2bb93e173611e005"
+    },
+    "frontend/textures/calacatta_roughness.png": {
+      "size_bytes": 368381,
+      "sha256": "84aba68bc90be88bf3def9f684c48be4dba1d064a1cf7d667499ea149d3783a2"
+    },
+    "frontend/textures/oak_smoked_diffuse.png": {
+      "size_bytes": 378463,
+      "sha256": "5f8054ce48a7917888609cb208199f1cd6644b4371dc391e9c69cceff3a7bfbf"
+    },
+    "frontend/textures/oak_smoked_normal.png": {
+      "size_bytes": 1021464,
+      "sha256": "e4077b10e5abc805df884b2072be23ee8384546a074cefabbbb8c352ac6ce6fc"
+    },
+    "frontend/textures/oak_smoked_roughness.png": {
+      "size_bytes": 6522,
+      "sha256": "1a3458f724fa528501f38a5d82057bbe326f9c5223849cb27a167ddec23e15f1"
+    },
+    "frontend/textures/walnut_diffuse.png": {
+      "size_bytes": 488733,
+      "sha256": "9183220af189d3bc2d66192515c7fc33493915eaa7dbd974bdc5986555dcc452"
+    },
+    "frontend/textures/walnut_normal.png": {
+      "size_bytes": 1262074,
+      "sha256": "2711861c54275c390df78d0955262fde34d0c0f1114006939189c0c3e2035857"
+    },
+    "frontend/textures/walnut_roughness.png": {
+      "size_bytes": 6522,
+      "sha256": "88f6b6b63ec4902fdea0e39922a5aacbe364bfb9843d7e2142a9316b1ffe5c93"
+    },
+    "license.py": {
+      "size_bytes": 24027,
+      "sha256": "614a7ac7d329ba5e2c0374e1681415d5ac7a0ed7e1fc38286a6bac7431fda661"
+    },
+    "locate/__init__.py": {
+      "size_bytes": 112,
+      "sha256": "ff9c31e65f5a27b06a34db3328651883681183df7e4d1cbdbb6b7b39f452d35e"
+    },
+    "locate/answers.py": {
+      "size_bytes": 15152,
+      "sha256": "b1fe419ca77a1b0cc58f13bbc632e293008a690148ea572340ee6a60a9fb3f15"
+    },
+    "locate/engine.py": {
+      "size_bytes": 9925,
+      "sha256": "163486293c285e6f2c7671d8b61862b353d31bea382a5c9b74c8a97d8f3132c7"
+    },
+    "locate/identity.py": {
+      "size_bytes": 2998,
+      "sha256": "123b7af4dbf480594dfa30bc7700eb4ec5b99c9777814339bf2a3f5370809ee6"
+    },
+    "locate/recorder.py": {
+      "size_bytes": 10271,
+      "sha256": "0dee255a7bf90926b881452ba06f66876e70fcf41686b6e981014efdbe21d0c8"
+    },
+    "locate/scanners.py": {
+      "size_bytes": 5654,
+      "sha256": "987aefe1dd8dafad6161dd9adab72b14d04f330bab839acb754e6361cf72eeba"
+    },
+    "locate/service.py": {
+      "size_bytes": 21623,
+      "sha256": "5213c81d64345c4672389d8457dcf983e6d1940852ad18b8746aec974eeab688"
+    },
+    "locate/ws.py": {
+      "size_bytes": 6685,
+      "sha256": "8e2cd63c17eb61528dc5d4bade1ca8f70923baf1ab9f369bb343a6e7dfdc122b"
+    },
+    "manifest.json": {
+      "size_bytes": 510,
+      "sha256": "46c3e33ac29d84b0c7f859290a6d7cc4e506350bf2ad51b0e67e1080254b5e8b"
+    },
+    "packs.py": {
+      "size_bytes": 17972,
+      "sha256": "e02d2129687a3bce788ed0e0a5024588e893bd0540613f2e58fe8de653e5cd53"
+    },
+    "schema.py": {
+      "size_bytes": 69619,
+      "sha256": "d4182d2cdb815fc96cecdf71fbb16e1b463f3ad223c9d84fcec3178644253b03"
+    },
+    "screens.py": {
+      "size_bytes": 2008,
+      "sha256": "a50fdcb6a7928ef455fd882c31c6e46fb247e3ae663452ea5d43975bcc5dc74f"
+    },
+    "sensor.py": {
+      "size_bytes": 4143,
+      "sha256": "fc677f56d4edd261dd9d7195dc105a08e3b5b91c0fee35b165c655722d866367"
+    },
+    "services.yaml": {
+      "size_bytes": 1924,
+      "sha256": "d8bf82440862139a29ee289c2f2877dfd97984443ae043f34371e75aa60da784"
+    },
+    "storage.py": {
+      "size_bytes": 22099,
+      "sha256": "d2ed98585b372596136474482eedfc9618149adc2f9db57c00762b391d85634c"
+    },
+    "strings.json": {
+      "size_bytes": 4258,
+      "sha256": "1e6f768615ccfcb284dece6603df4371c3508e210c749e11c88cdd8780556b22"
+    },
+    "timetravel.py": {
+      "size_bytes": 10166,
+      "sha256": "91874811bda69bf992ff623820b0ca4c1044156de6cc1497e594aaa056e851ba"
+    },
+    "timetravel_rows.py": {
+      "size_bytes": 11540,
+      "sha256": "8b938d0f03debe2cf05085fa4f0b6dbfa5e78d8e81f8e1f8ad925240dbbee1cf"
+    },
+    "translations/cs.json": {
+      "size_bytes": 300,
+      "sha256": "98587fcf0b34f0ae94d49a63b1bbc5a4abdfbf43e588bcc49e69c65d30b7f4aa"
+    },
+    "translations/da.json": {
+      "size_bytes": 287,
+      "sha256": "68535ee2c8e53728395bf2fe657d2d5ed5f067c88b3c59be6870b3a223351d7a"
+    },
+    "translations/de.json": {
+      "size_bytes": 4612,
+      "sha256": "93e52e11bffe6b944bd0e42c7c69889479859b9b0f6739a72871e735489905de"
+    },
+    "translations/en.json": {
+      "size_bytes": 4258,
+      "sha256": "1e6f768615ccfcb284dece6603df4371c3508e210c749e11c88cdd8780556b22"
+    },
+    "translations/es.json": {
+      "size_bytes": 291,
+      "sha256": "d1fb4d27b000cc28f9b37957e686a4410d9740f033bf1bdd480f6b646e89dcdf"
+    },
+    "translations/fi.json": {
+      "size_bytes": 283,
+      "sha256": "6e591f8a770c26e1e9cf63568bb5699768c6a43e8d87a932e58b939926ae94b1"
+    },
+    "translations/fr.json": {
+      "size_bytes": 302,
+      "sha256": "4e5e706811db4e45ea0d07e6706e18f2d866e84fdaf9ff1f8dd18809c2c6f555"
+    },
+    "translations/hu.json": {
+      "size_bytes": 304,
+      "sha256": "29251441b0b281666d8509b325cd1a80b6df02142973169c6bb4f5906fe9a1e5"
+    },
+    "translations/it.json": {
+      "size_bytes": 296,
+      "sha256": "5491364b73ef3d0ce550b3ca3b7e59370b3b9f80776ad6826f3b8e5d7a497fb0"
+    },
+    "translations/nb.json": {
+      "size_bytes": 291,
+      "sha256": "1c9f76a88eaaf08e6d99d87b54a9d578ef3a6e97cac2aa83b41aef362b4718bd"
+    },
+    "translations/nl.json": {
+      "size_bytes": 284,
+      "sha256": "92721ed983fd59dad275b54e6fb81509385b278879eadd5bf9b74366d0892caa"
+    },
+    "translations/nn.json": {
+      "size_bytes": 288,
+      "sha256": "90fce5a6bfa1e999646dd2c9c2f38e36a2776bac0ce223cb84f0e8b4a860c7a0"
+    },
+    "translations/pl.json": {
+      "size_bytes": 300,
+      "sha256": "3a791cd40d6cdd60ce01144baff3430751b83d3c16db03862280f59808262838"
+    },
+    "translations/pt-BR.json": {
+      "size_bytes": 292,
+      "sha256": "019e93c35b74ccdc0279f3233b2783c38dff899e1270c3b80a292bb6158c020f"
+    },
+    "translations/pt.json": {
+      "size_bytes": 292,
+      "sha256": "019e93c35b74ccdc0279f3233b2783c38dff899e1270c3b80a292bb6158c020f"
+    },
+    "translations/ro.json": {
+      "size_bytes": 301,
+      "sha256": "271011b7cde32b9ccb7a25396ab728cc295e67eca261b0595cd07541eec206da"
+    },
+    "translations/sk.json": {
+      "size_bytes": 292,
+      "sha256": "29d200d6da43985289f59d972032bc4aa2e72f4544de554be287b604b4503151"
+    },
+    "translations/sl.json": {
+      "size_bytes": 285,
+      "sha256": "b7be07fc5063470471e7817ee4270a8d6f04444ceca55c31beb9e91787c58745"
+    },
+    "translations/sv.json": {
+      "size_bytes": 292,
+      "sha256": "1361d054328ae90890eec532bc334364bf80e5af0b09814f90bcb3ce57b65f55"
+    },
+    "translations/zh-Hans.json": {
+      "size_bytes": 288,
+      "sha256": "bad5da1a05a332d66823b535ee6bbe5f690c24d8f4cdfee5e1298dd81447e591"
+    },
+    "translations/zh-Hant.json": {
+      "size_bytes": 288,
+      "sha256": "951000756789305e2ee9566a9da89f811047c3ae1b155ed324f3953e4898fd2b"
+    },
+    "voice.py": {
+      "size_bytes": 24822,
+      "sha256": "c3fd08e9a519eeb49a29ec041088505fe293a03b7325e677f31e60e919bf917b"
+    },
+    "websocket.py": {
+      "size_bytes": 43074,
+      "sha256": "52f6bd85a56a86a9bcd602465e2e968f875ef2e79276f2cd34c4ca51fceda549"
+    }
+  }
+}

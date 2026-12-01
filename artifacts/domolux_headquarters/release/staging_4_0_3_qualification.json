@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-01T15:19:11.583Z",
+  "backend_version": "4.0.3",
+  "revision": 15,
+  "trusted_pack_roundtrip": {
+    "imported_id": "domolux.foundation_desk_pilot",
+    "live_events": 2
+  },
+  "unsigned_pack_rejected": "bad_signature",
+  "textures_http_200": 12,
+  "failed_texture_requests": [],
+  "ui_state": {
+    "ok": true,
+    "planId": "padd70d65e8",
+    "backendVersion": "4.0.3",
+    "frontendVersion": "4.0.3",
+    "versionGap": null,
+    "floors": 5,
+    "presentationTier": true
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "ha_log_neonplan_errors": [],
+  "plans_count": 2
+}
