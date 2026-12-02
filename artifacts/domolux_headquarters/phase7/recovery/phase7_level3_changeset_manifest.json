@@ -1,0 +1,435 @@
+{
+  "generated_at": "2026-12-02T15:46:34.608Z",
+  "source_environment": {
+    "url": "http://127.0.0.1:8125",
+    "ha_location": "Domolux Test",
+    "ha_version": "2026.8.3",
+    "modified_project_id": "p519ad6c344",
+    "modified_project_revision": 3,
+    "baseline_project_id": "pd5670f5a05",
+    "baseline_project_revision": 11,
+    "neonplan_version_reported": "4.0.4",
+    "git_branch": "feature/domolux-phase-7-level3-interior",
+    "git_commit": "b7a68a55",
+    "served_bundles": {
+      "neonplan3d.js": {
+        "bytes": 799772,
+        "sha256": "3d977803b78d845a0dac91e6cded70213fefda5f189578630711e9fc57d9af8d",
+        "has_cozy_landmark_fix": true,
+        "has_phase7_variants": false
+      },
+      "neonplan3d-3d.js": {
+        "bytes": 974162,
+        "sha256": "835469941187aaa13c365e8898d319a482de27a5e69e91898c4d680c5857d903",
+        "has_cozy_landmark_fix": true,
+        "has_phase7_variants": true
+      }
+    }
+  },
+  "production_environment": {
+    "url": "http://192.168.100.92:8123",
+    "ha_location": "Domolux",
+    "ha_version": "2026.8.3",
+    "target_project_id": "pb644b45f7d",
+    "target_project_revision": 81,
+    "neonplan_version_reported": "4.0.4",
+    "protected_plans": {
+      "plans_count": 23,
+      "locate_plan": "p26e3877b1c",
+      "main": {
+        "revision": 2647,
+        "sha256": "83252d7069b9a51e9e4946f9eb86dfd9216c0cdc45f61af2ef8090e316df7f29"
+      },
+      "p26e3877b1c": {
+        "revision": 41,
+        "sha256": "2ab832825f7f7fa6e536900f0d0622fc5148b98eae3f70ccc09947ea5673124c"
+      }
+    },
+    "hacs_update_entities": [
+      {
+        "entity_id": "update.neonplan_3d_update_2",
+        "state": "off",
+        "installed_version": "v4.0.4",
+        "latest_version": "v4.0.4"
+      },
+      {
+        "entity_id": "update.neonplan_3d_update",
+        "state": "on",
+        "installed_version": "v4.0.1",
+        "latest_version": "v4.0.5"
+      }
+    ],
+    "served_bundles": {
+      "neonplan3d.js": {
+        "bytes": 799499,
+        "sha256": "d33b57ea4de40e50a14283e173f3d15739abc35568e0538a9db5c27c1a7bbab9",
+        "variantSupport": {
+          "dev_dual": false,
+          "ceo_command": false,
+          "reception": false,
+          "boardroom": false,
+          "service_cart": false,
+          "iot_bench": false,
+          "server_rack": false,
+          "smart_locker": false,
+          "espresso": false,
+          "whiteboard": false,
+          "pegboard": false,
+          "art": false,
+          "mirror": false,
+          "daybed": false
+        },
+        "supportedCount": 0,
+        "has_cozy_panel_default_fix": false
+      },
+      "neonplan3d-3d.js": {
+        "bytes": 968370,
+        "sha256": "84ebc5651e8eb78406a3de03b85e7458faf8344b602ad302c7a6783dbc233bd1",
+        "variantSupport": {
+          "dev_dual": false,
+          "ceo_command": false,
+          "reception": false,
+          "boardroom": false,
+          "service_cart": false,
+          "iot_bench": false,
+          "server_rack": false,
+          "smart_locker": false,
+          "espresso": false,
+          "whiteboard": false,
+          "pegboard": false,
+          "art": false,
+          "mirror": false,
+          "daybed": false
+        },
+        "supportedCount": 0,
+        "has_cozy_panel_default_fix": null
+      }
+    }
+  },
+  "changeset_scope": {
+    "level3_only": true,
+    "unchanged_segments_match_100pct": {
+      "floors[0] (floor_level_01_clinic)": true,
+      "floors[1] (floor_level_02_design)": true,
+      "floors[3] (floor_level_04_law)": true,
+      "floors[4] (floor_level_05_rooftop)": true,
+      "settings": true,
+      "energy": true,
+      "presence": true
+    },
+    "openings_changed": false,
+    "rooms_modified": 8,
+    "room_diffs": [
+      {
+        "id": "room_xtqh68ky",
+        "name_before": "DOMOLUX Flagship Boardroom",
+        "name_after": "DOMOLUX Flagship Boardroom",
+        "floor_material_before": "marble_calacatta",
+        "floor_material_after": "marble_calacatta",
+        "wall_color_before": "#EFECE4",
+        "wall_color_after": "#ECE6DC",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#ECE6DC",
+          "#ECE6DC",
+          "#2B323D",
+          "#2B323D"
+        ]
+      },
+      {
+        "id": "room_l8eb4249",
+        "name_before": "Smart-Home Experience Showroom",
+        "name_after": "Smart-Home Experience Showroom",
+        "floor_material_before": "oak_smoked",
+        "floor_material_after": "oak_smoked",
+        "wall_color_before": "#EDE9E0",
+        "wall_color_after": "#D9E2DA",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#C6D4C8",
+          "#D9E2DA",
+          "#394D43",
+          "#C6D4C8"
+        ]
+      },
+      {
+        "id": "room_x1imhc3n",
+        "name_before": "Executive Reception & Gallery Spine",
+        "name_after": "Executive Reception & Gallery Spine",
+        "floor_material_before": "marble_calacatta",
+        "floor_material_after": "marble_calacatta",
+        "wall_color_before": "#F2EEE6",
+        "wall_color_after": "#EFE9DF",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#EFE9DF",
+          "#E5DFD3",
+          "#383F4B",
+          "#EFE9DF",
+          "#383F4B",
+          "#D8CFC0",
+          "#E5DFD3",
+          "#383F4B"
+        ]
+      },
+      {
+        "id": "room_x302p2u4",
+        "name_before": "Executive Office & Client Lounge",
+        "name_after": "Executive Office & Client Lounge",
+        "floor_material_before": "walnut_american",
+        "floor_material_after": "walnut_american",
+        "wall_color_before": "#EDE8DF",
+        "wall_color_after": "#ECE5D9",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#284B52",
+          "#ECE5D9",
+          "#D7CEC0",
+          "#ECE5D9"
+        ]
+      },
+      {
+        "id": "room_r6p4p7wk",
+        "name_before": "Smart-Home Tech & Automation Lab",
+        "name_after": "Smart-Home Tech & Automation Lab",
+        "floor_material_before": "stone",
+        "floor_material_after": "stone",
+        "wall_color_before": "#EAE7E0",
+        "wall_color_after": "#DDE5EC",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#4D6B82",
+          "#DDE5EC",
+          "#DDE5EC",
+          "#374454"
+        ]
+      },
+      {
+        "id": "room_04jkxwkl",
+        "name_before": "DOMOLUX Hospitality & Tasting Bar",
+        "name_after": "DOMOLUX Hospitality & Tasting Bar",
+        "floor_material_before": "marble_calacatta",
+        "floor_material_after": "marble_calacatta",
+        "wall_color_before": "#F0ECE4",
+        "wall_color_after": "#F2E8DC",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#C6835D",
+          "#F2E8DC",
+          "#F2E8DC",
+          "#3D554B"
+        ]
+      },
+      {
+        "id": "room_g85ebnty",
+        "name_before": "Executive Washroom Suite 1",
+        "name_after": "Executive Washroom & Server Utility",
+        "floor_material_before": "marble_calacatta",
+        "floor_material_after": "tiles",
+        "wall_color_before": "#F2EFE8",
+        "wall_color_after": "#EEF1F2",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#55747B",
+          "#EEF1F2",
+          "#DCE2E4",
+          "#323A44"
+        ]
+      },
+      {
+        "id": "room_8xyhdtqp",
+        "name_before": "Executive Washroom Suite 2",
+        "name_after": "Private Rest & Recharge Suite",
+        "floor_material_before": "marble_calacatta",
+        "floor_material_after": "oak",
+        "wall_color_before": "#F2EFE8",
+        "wall_color_after": "#E8DED5",
+        "wall_colors_before": null,
+        "wall_colors_after": [
+          "#5B7566",
+          "#E8DED5",
+          "#E8DED5",
+          "#43594D"
+        ]
+      }
+    ],
+    "furniture_before": 86,
+    "furniture_after": 162,
+    "added_items_count": 78,
+    "modified_items_count": 84,
+    "retired_items_count": 2,
+    "retired_items": [
+      {
+        "id": "l3_b2_vanity",
+        "type": "pack:domolux.signature_assets_phase_2_4:builtin_double_vanity",
+        "x": -10,
+        "z": 5.25
+      },
+      {
+        "id": "l3_b2_wc",
+        "type": "wc",
+        "x": -10.6,
+        "z": 7.1
+      }
+    ],
+    "variant_dependent_items_count": 25,
+    "variant_dependent_items": [
+      {
+        "id": "l3_brd_table",
+        "type": "table",
+        "variant": "boardroom",
+        "name": "DOMOLUX Boardroom Conference Table"
+      },
+      {
+        "id": "l3_brd_cart",
+        "type": "table",
+        "variant": "service_cart",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_brd_wb",
+        "type": "tv_wall",
+        "variant": "whiteboard",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_sh_kiosk_desk",
+        "type": "desk",
+        "variant": "dev_dual",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rec_desk",
+        "type": "desk",
+        "variant": "reception",
+        "name": "DOMOLUX Flagship Reception Monolith"
+      },
+      {
+        "id": "l3_rec_art_1",
+        "type": "tv_wall",
+        "variant": "art",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rec_art_2",
+        "type": "tv_wall",
+        "variant": "art",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rec_art_3",
+        "type": "tv_wall",
+        "variant": "art",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_ceo_desk",
+        "type": "desk",
+        "variant": "ceo_command",
+        "name": "CEO Architectural Executive Desk"
+      },
+      {
+        "id": "l3_ceo_art",
+        "type": "tv_wall",
+        "variant": "art",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_dev1",
+        "type": "desk",
+        "variant": "dev_dual",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_dev2",
+        "type": "desk",
+        "variant": "dev_dual",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_dev3",
+        "type": "desk",
+        "variant": "dev_dual",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_dev4",
+        "type": "desk",
+        "variant": "dev_dual",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_bench",
+        "type": "table",
+        "variant": "iot_bench",
+        "name": "Smart-Home Hardware Test Bench"
+      },
+      {
+        "id": "l3_lab_pegboard",
+        "type": "tv_wall",
+        "variant": "pegboard",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_wb",
+        "type": "tv_wall",
+        "variant": "whiteboard",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_rack",
+        "type": "tall_cabinet",
+        "variant": "server_rack",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_lab_lockers",
+        "type": "tall_cabinet",
+        "variant": "smart_locker",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_kit_espresso",
+        "type": "kitchen",
+        "variant": "espresso",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rest_bed",
+        "type": "bed",
+        "variant": "daybed",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rest_mirror",
+        "type": "tv_wall",
+        "variant": "mirror",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_rest_art",
+        "type": "tv_wall",
+        "variant": "art",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_b1_mirror",
+        "type": "tv_wall",
+        "variant": "mirror",
+        "name": "Flagship Atrium Staircase L3-L4"
+      },
+      {
+        "id": "l3_b1_server_rack",
+        "type": "tall_cabinet",
+        "variant": "server_rack",
+        "name": "Flagship Atrium Staircase L3-L4"
+      }
+    ]
+  },
+  "compatibility_gate": {
+    "backend_schema_compatible": true,
+    "frontend_runtime_compatible": false,
+    "blocking_reason": "Production 192.168.100.92:8123 is running v4.0.4 (5c62f018), missing 14/14 Phase 7 furniture variants (tv_wall whiteboards/pegboard/art/mirrors render as black OLED TVs; desk/table/cabinet/kitchen/bed variants fall back to generic models; stairs_u renders wireframe handrails) and the panel.ts auto-cozy landmark default fix from b7a68a55.",
+    "production_write_performed": false
+  }
+}
