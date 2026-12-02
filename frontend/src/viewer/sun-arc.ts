@@ -24,11 +24,24 @@ export function sunArcFrame(b: Building | null | undefined): SunArcFrame | null 
   if (!b || !gf) return null;
   const house = b.floors.flatMap((f) => f.rooms.filter((r) => !r.outdoor).flatMap((r) => r.points));
   if (!house.length) return null;
-  const plot = b.settings.sun_arc === "plot";
-  const pts: Vec2[] = plot
-    ? [...house, ...b.floors.flatMap((f) => [...f.rooms.flatMap((r) => r.points), ...(f.outdoor ?? []).flatMap((a) => a.points), ...(f.walls ?? []).flatMap((w) => [w.a, w.b])])]
-    : house;
+  const plot = b.settings.sun_arc === "plot" || !!b.settings.landmark_site;
   let [x0, x1, z0, z1] = [Infinity, -Infinity, Infinity, -Infinity];
+  for (const [x, z] of house) {
+    x0 = Math.min(x0, x);
+    x1 = Math.max(x1, x);
+    z0 = Math.min(z0, z);
+    z1 = Math.max(z1, z);
+  }
+  const sitePts: Vec2[] = b.settings.landmark_site
+    ? [
+        [x0 - 22, z0 - 14],
+        [x1 + 29, z1 + 14],
+      ]
+    : [];
+  const pts: Vec2[] = plot
+    ? [...house, ...sitePts, ...b.floors.flatMap((f) => [...f.rooms.flatMap((r) => r.points), ...(f.outdoor ?? []).flatMap((a) => a.points), ...(f.walls ?? []).flatMap((w) => [w.a, w.b])])]
+    : house;
+  [x0, x1, z0, z1] = [Infinity, -Infinity, Infinity, -Infinity];
   for (const [x, z] of pts) {
     x0 = Math.min(x0, x);
     x1 = Math.max(x1, x);

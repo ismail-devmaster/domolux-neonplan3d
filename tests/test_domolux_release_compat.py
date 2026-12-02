@@ -129,3 +129,29 @@ async def test_packs_subscribe_emits_updates_on_import_and_remove(
         ev2, rem_res = rem_res, ev2
     assert rem_res["success"]
     assert ev2["id"] == sub_id and ev2["event"]["packs"] == []
+
+
+def test_phase_6_landmark_schema_fields() -> None:
+    """Phase 6 landmark_site and per-floor architectural archetype fields validate cleanly."""
+    from custom_components.neonplan3d.schema import BUILDING_SCHEMA, empty_building
+
+    b = empty_building()
+    b["settings"]["landmark_site"] = True
+    b["floors"] = [
+        {
+            "id": "floor_level_03_domolux",
+            "name": "DOMOLUX",
+            "elevation": 7.6,
+            "height": 3.4,
+            "cut_height": 1.2,
+            "rooms": [],
+            "openings": [],
+            "furniture": [],
+            "placements": [],
+            "background": None,
+            "archetype": "domolux_monolith",
+        }
+    ]
+    validated = BUILDING_SCHEMA(b)
+    assert validated["settings"]["landmark_site"] is True
+    assert validated["floors"][0]["archetype"] == "domolux_monolith"

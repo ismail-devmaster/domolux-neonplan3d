@@ -157,6 +157,49 @@ export class PresentationMaterialRegistry {
         });
       }
 
+      case "oak": {
+        const diffuse = loadPbrTexture("oak_smoked_diffuse.png", { sRGB: true, repeat: [0.35, 0.35] });
+        const roughness = loadPbrTexture("oak_smoked_roughness.png", { repeat: [0.35, 0.35] });
+        const normal = loadPbrTexture("oak_smoked_normal.png", { repeat: [0.35, 0.35] });
+
+        return new MeshStandardMaterial({
+          name: "pbr_natural_oak",
+          color: new Color(0xecd8bd),
+          map: diffuse,
+          roughnessMap: roughness,
+          roughness: 0.56,
+          metalness: 0.02,
+          normalMap: normal,
+          normalScale: new Vector2(0.4, 0.4),
+        });
+      }
+
+      case "tiles":
+        return new MeshPhysicalMaterial({
+          name: "pbr_honed_porcelain",
+          color: new Color(0xf3f1ec),
+          roughness: 0.32,
+          metalness: 0.0,
+          clearcoat: 0.35,
+          clearcoatRoughness: 0.2,
+        });
+
+      case "stone":
+        return new MeshStandardMaterial({
+          name: "pbr_honed_travertine",
+          color: new Color(0xe7dfd1),
+          roughness: 0.68,
+          metalness: 0.02,
+        });
+
+      case "concrete":
+        return new MeshStandardMaterial({
+          name: "pbr_architectural_concrete",
+          color: new Color(0xadb2ba),
+          roughness: 0.78,
+          metalness: 0.04,
+        });
+
       case "default_slab":
         return new MeshStandardMaterial({
           name: "pbr_slab_default",
@@ -166,7 +209,7 @@ export class PresentationMaterialRegistry {
         });
 
       default:
-        // Elegant architectural neutral floor for legacy IDs (tiles, concrete, wood) in presentation mode
+        // Elegant architectural neutral floor for legacy IDs in presentation mode
         return new MeshStandardMaterial({
           name: `pbr_standard_${id}`,
           color: new Color(0xdedbd5),
@@ -174,6 +217,34 @@ export class PresentationMaterialRegistry {
           metalness: 0.0,
         });
     }
+  }
+
+  /** Creates a reusable vertex-colored standard material calibrated for sculpted site and facade geometry. */
+  getArchitecturalVertexMaterial(opts: {
+    key: string;
+    roughness?: number;
+    metalness?: number;
+    emissiveHex?: number;
+    emissiveIntensity?: number;
+    transparent?: boolean;
+    opacity?: number;
+    side?: number;
+  }): MeshStandardMaterial {
+    const existing = this.materials.get(opts.key);
+    if (existing && existing instanceof MeshStandardMaterial) return existing;
+    const mat = new MeshStandardMaterial({
+      name: opts.key,
+      vertexColors: true,
+      roughness: opts.roughness ?? 0.62,
+      metalness: opts.metalness ?? 0.08,
+      emissive: opts.emissiveHex !== undefined ? new Color(opts.emissiveHex) : new Color(0x000000),
+      emissiveIntensity: opts.emissiveIntensity ?? 0,
+      transparent: opts.transparent ?? false,
+      opacity: opts.opacity ?? 1,
+    });
+    if (opts.side !== undefined) mat.side = opts.side as MeshStandardMaterial["side"];
+    this.materials.set(opts.key, mat);
+    return mat;
   }
 
   /** Disposes all instantiated materials. */

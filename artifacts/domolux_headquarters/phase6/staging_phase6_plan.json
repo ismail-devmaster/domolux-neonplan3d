@@ -1,0 +1,40 @@
+{
+  "plan_id": "pd5670f5a05",
+  "revision": 1,
+  "version": "4.0.3",
+  "landmark_site": true,
+  "sun_arc": "plot",
+  "archetypes": [
+    {
+      "id": "floor_level_01_clinic",
+      "name": "Medical Clinic",
+      "archetype": "clinic_travertine"
+    },
+    {
+      "id": "floor_level_02_design",
+      "name": "Positive Agency",
+      "archetype": "studio_timber_steel"
+    },
+    {
+      "id": "floor_level_03_domolux",
+      "name": "DOMOLUX",
+      "archetype": "domolux_monolith"
+    },
+    {
+      "id": "floor_level_04_law",
+      "name": "Law Firm",
+      "archetype": "law_colonnade"
+    },
+    {
+      "id": "floor_level_05_rooftop",
+      "name": "Terrace",
+      "archetype": "rooftop_sky_resort"
+    }
+  ],
+  "floors": 5,
+  "rooms": 37,
+  "openings": 66,
+  "furniture": 286,
+  "outdoor": 11,
+  "sig_placements": 117
+}

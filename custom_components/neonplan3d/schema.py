@@ -831,6 +831,19 @@ FLOOR_SCHEMA = vol.Schema(
         vol.Optional("ha_floor", default=None): vol.Any(None, vol.All(str, vol.Length(max=255))),
         # the camera this floor opens with (None = the house view's side)
         vol.Optional("start_view", default=None): vol.Any(None, START_VIEW_SCHEMA),
+        # optional architectural facade archetype for presentation landmarks
+        vol.Optional("archetype", default=None): vol.Any(
+            None,
+            vol.In(
+                [
+                    "clinic_travertine",
+                    "studio_timber_steel",
+                    "domolux_monolith",
+                    "law_colonnade",
+                    "rooftop_sky_resort",
+                ]
+            ),
+        ),
     },
     extra=vol.ALLOW_EXTRA,
 )
@@ -915,6 +928,8 @@ SETTINGS_SCHEMA = vol.Schema(
         vol.Optional("lock_plan", default=False): bool,
         # Presentation tier: physically based materials and tone-mapped presentation rendering
         vol.Optional("presentation_tier", default=False): bool,
+        # Architectural landmark site & sculpted podium composition around the building
+        vol.Optional("landmark_site", default=False): bool,
         # size of the room names in 3D (1 = as before)
         vol.Optional("label_scale"): vol.Any(None, vol.All(vol.Coerce(float), vol.Range(min=0.5, max=2))),
         vol.Optional("surroundings"): vol.Any(None, SURROUNDINGS_SCHEMA),

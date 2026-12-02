@@ -439,6 +439,13 @@ export interface Background {
   rotation?: number;
 }
 
+export type FloorArchetype =
+  | "clinic_travertine"
+  | "studio_timber_steel"
+  | "domolux_monolith"
+  | "law_colonnade"
+  | "rooftop_sky_resort";
+
 export interface Floor {
   id: string;
   name: string;
@@ -457,6 +464,8 @@ export interface Floor {
   ha_floor: string | null;
   /** The camera this floor opens with (#182): another side than the house view; null = the house view's side. */
   start_view?: StartView | null;
+  /** Optional architectural envelope archetype for bespoke multi-level identity. */
+  archetype?: FloorArchetype | null;
 }
 
 /** A wall drawn on its own, from a to b along its centre line. */
@@ -756,6 +765,8 @@ export const DOG_BREEDS = ["dachshund", "pug", "terrier", "labrador", "shepherd"
 export interface BuildingSettings extends StylePlan {
   /** Presentation tier: physically based materials, tone-mapped ACES rendering and lighting. */
   presentation_tier?: boolean | null;
+  /** Landmark site: sculpted plinth, reflecting pools, canopy, parking and layered landscape. */
+  landmark_site?: boolean | null;
   /** The outside of the house in the homely styles ("#rrggbb", null = like the walls). */
   facade_color?: string | null;
   /** Own styles: built-in ones adjusted and named (listed with the others everywhere). */
