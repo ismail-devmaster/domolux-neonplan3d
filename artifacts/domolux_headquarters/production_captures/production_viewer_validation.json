@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-02T08:02:36.375Z",
+  "target": "http://192.168.100.92:8123",
+  "planId": "pb644b45f7d",
+  "baseState": {
+    "ok": true,
+    "planId": "pb644b45f7d",
+    "backendVersion": "4.0.3",
+    "frontendVersion": "4.0.3",
+    "versionGap": null,
+    "presentationTier": true,
+    "floors": [
+      {
+        "id": "floor_level_01_clinic",
+        "name": "Level 01 — Premium Medical Clinic",
+        "elevation": 0,
+        "rooms": 9,
+        "furniture": 53
+      },
+      {
+        "id": "floor_level_02_design",
+        "name": "Level 02 — Contemporary Design Startup",
+        "elevation": 4,
+        "rooms": 9,
+        "furniture": 58
+      },
+      {
+        "id": "floor_level_03_domolux",
+        "name": "Level 03 — DOMOLUX Headquarters",
+        "elevation": 7.6,
+        "rooms": 8,
+        "furniture": 86
+      },
+      {
+        "id": "floor_level_04_law",
+        "name": "Level 04 — Premium Law Firm",
+        "elevation": 11.2,
+        "rooms": 9,
+        "furniture": 56
+      },
+      {
+        "id": "floor_level_05_rooftop",
+        "name": "Roof — Landscaped Terrace & Sky Pavilion",
+        "elevation": 14.8,
+        "rooms": 2,
+        "furniture": 33
+      }
+    ],
+    "packsCount": 105,
+    "phase24PackItems": 20,
+    "unresolvedSigAssets": [],
+    "canvasSize": {
+      "w": 1340,
+      "h": 878
+    }
+  },
+  "textureResponsesCount": 12,
+  "uniqueTexturesServed200": [
+    "brass_brushed_diffuse.png",
+    "brass_brushed_normal.png",
+    "brass_brushed_roughness.png",
+    "calacatta_diffuse.png",
+    "calacatta_normal.png",
+    "calacatta_roughness.png",
+    "oak_smoked_diffuse.png",
+    "oak_smoked_normal.png",
+    "oak_smoked_roughness.png",
+    "walnut_diffuse.png",
+    "walnut_normal.png",
+    "walnut_roughness.png"
+  ],
+  "failedRequests": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "screenshots": [
+    "01_prod_whole_building.png",
+    "02_prod_level1_clinic.png",
+    "03_prod_level2_startup.png",
+    "04_prod_level3_domolux_hq.png",
+    "05_prod_level4_law_firm.png",
+    "06_prod_roof_pavilion.png"
+  ]
+}

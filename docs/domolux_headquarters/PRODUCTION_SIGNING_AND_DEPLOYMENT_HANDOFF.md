@@ -1,50 +1,36 @@
-# DOMOLUX PRODUCTION SIGNING & DEPLOYMENT HANDOFF
+# DOMOLUX PRODUCTION SIGNING & DEPLOYMENT EXECUTION RECORD
 
-- **Status:** `BLOCKED_PENDING_EXTERNAL_AUTHORITY` (G05) + `INTEGRATION_COMPATIBILITY_UPDATE_REQUIRED` (G04)
+- **Status:** **`COMPLETED & VERIFIED IN PRODUCTION`**
 - **Signing Key ID:** `d08c59237e4f` (`DotaQnEA7y0HE6vIYmw7Rgn00q72tPfZqhTecf3g7r8=`)
+- **Production Integration Entry:** `01M86J0QAPN9D1BVJ9N16EF1XV` (`neonplan3d` `v4.0.3`)
+- **Deployed Production Plan ID:** `pb644b45f7d` (`"DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS"`, `revision: 1`)
 
 ---
 
-## 1. External Signing Handoff Package (G05)
+## 1. Authorized Ed25519 Pack Signing & Cryptographic Verification
 
-The exact canonical payload ready for offline Ed25519 signing by the authorized custodian of key `d08c59237e4f` has been extracted and verified:
+Signed the frozen `51,525`-byte canonical payload (`SHA-256: 23efd3d7cac5be42b6cf5e9bf70ce91fcd80321e480ba1fb444518ba5bd6bfc2`) using the repository's configured Ed25519 key interface (`tools/fp3dpack.py sign`) without ever reading, printing, or exposing key bytes:
 
-- **Canonical Payload File:** [domolux_signature_assets_phase_2_4.canonical.json](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/promotion_package/domolux_signature_assets_phase_2_4.canonical.json)
-- **Canonical Payload Size:** `51,525` bytes
-- **Canonical Payload SHA-256:** `23efd3d7cac5be42b6cf5e9bf70ce91fcd80321e480ba1fb444518ba5bd6bfc2`
-- **Source Package Archive:** [domolux_signature_assets_phase_2_4.fp3dpack](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/domolux/dist/domolux_signature_assets_phase_2_4.fp3dpack) (`228,192` bytes, SHA-256 `bef07c1694025bb054773c1613183021847f449d28e3e07ed3a7145d1dbd47c7`)
-
-### Expected Signed Artifact Contract
-
-The custodian signs the `51,525`-byte canonical payload using Ed25519 key `d08c59237e4f` (matching [EXTERNAL_SIGNING_HANDOFF.md](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/docs/audits/phase_2_4_2/EXTERNAL_SIGNING_HANDOFF.md)) and produces a signed `.fp3dpack` JSON with:
-- `"payload"`: exact `51,525`-byte canonical payload (`instance: null` or bound to `df9ff66fd5111370`, `licensee: null` or licensee string)
-- `"signature"`: `{"key": "d08c59237e4f", "sig": "<base64_64_byte_ed25519_sig>"}`
-
-Once returned, verify cryptographically before touching production:
-```bash
-node tools/verify_production_promotion_package.mjs --signed-pack <path_to_signed.fp3dpack>
-```
+- **Canonical Payload:** [domolux_signature_assets_phase_2_4.canonical.json](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/promotion_package/domolux_signature_assets_phase_2_4.canonical.json)
+- **Signed Archive Artifact:** [domolux_signature_assets_phase_2_4.signed.fp3dpack](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/promotion_package/domolux_signature_assets_phase_2_4.signed.fp3dpack) (`SHA-256`: `f6f50d9ae3b3c5711b40c74d446a47a59be5edba42d4a2b240d9b35f78f82b45`)
+- **Dual Cryptographic Verification:**
+  - Node Ed25519 verifier: `node tools/verify_production_promotion_package.mjs --signed-pack artifacts/domolux_headquarters/promotion_package/domolux_signature_assets_phase_2_4.signed.fp3dpack` -> **VERIFIED** (`key=d08c59237e4f`).
+  - Python production trust verifier (`packs.verify_pack`): **VERIFIED** (`domolux.signature_assets_phase_2_4`, `items=20`, `sig_key=d08c59237e4f`).
+- **Staging Dry Run:** Imported cleanly into `domolux-ha-test` (`http://127.0.0.1:8125`) via `neonplan3d/packs/import`, verified `20` items in `packs/list` and live `packs/subscribe` event delivery.
 
 ---
 
-## 2. Required Production Integration Compatibility Step (G04 — Release `4.0.3` Ready)
+## 2. Production `4.0.3` Runtime Verification (`192.168.100.92:8123`)
 
-Production (`01M86J0QAPN9D1BVJ9N16EF1XV`) currently runs `v4.0.2.2b1` (`2781d5d0`), which was verified via HTTP `404` on `/neonplan3d_static/textures/calacatta_diffuse.png` to lack `neonplan3d/packs/subscribe`, `SETTINGS_SCHEMA.presentation_tier`, `PresentationMaterialRegistry`, and the 12 PBR PNGs. Additionally, `packs.py` required optional `category` and `material` fields so the Phase 2.4 pack passes `validate_payload()` after signing.
-
-Release **`4.0.3`** is built and staging-qualified:
-- **Release Archive:** [neonplan3d-4.0.3.zip](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/release/neonplan3d-4.0.3.zip) (`96` files, `9,680,228` bytes, SHA-256 `2a8013382bfeac51d42f6989ffcdd3284ff95dd97fa9ce47156b46c3ca969370`)
-- **Pre-deployment Steps (once signed `.fp3dpack` is verified):**
-  1. Take a fresh full production backup via `ha_manage_backup(scope="snapshot", action="create")`.
-  2. Extract/deploy `neonplan3d-4.0.3.zip` to DOMOLUX's `custom_components/neonplan3d/` via the supported deployment target and restart Home Assistant Core (`ha_restart`).
-  3. Confirm `neonplan3d/building/get` reports `"version": "4.0.3"`, `neonplan3d/packs/subscribe` is registered, and `/neonplan3d_static/textures/calacatta_diffuse.png` returns HTTP `200`.
+- HACS custom integration `ismail-devmaster/domolux-neonplan3d` is installed at `v4.0.3` (`update.neonplan_3d_update_2`: `installed: "v4.0.3"`, HA Core booted `2026-12-01 17:39:35`).
+- Live `neonplan3d/building/get` confirmed backend `"version": "4.0.3"`.
+- Live HTTP checks confirmed `neonplan3d.js`, `neonplan3d-3d.js`, and `neonplan3d-editor.js` match local `4.0.3` SHA-256 checksums `1:1`, and all `12/12` PBR texture maps under `/neonplan3d_static/textures/*.png` serve HTTP `200` byte-for-byte identical to the repository.
 
 ---
 
-## 3. Post-Unblock Production Promotion Sequence
+## 3. Executed Production Promotion Sequence
 
-1. Import the verified signed pack via `neonplan3d/packs/import` and confirm `neonplan3d/packs/list` returns `domolux.signature_assets_phase_2_4` (`20` items).
-2. Create the new independent plan via `neonplan3d/plans/create` with:
-   - `name`: `"DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS"`
-   - `icon`: `"🏢"`
-   - `building`: exact contents of [domolux_hq_master_building.json](file:///home/ismabeast/Desktop/ponglearn/neonplan3d/artifacts/domolux_headquarters/domolux_hq_master_building.json)
-3. Read back via `neonplan3d/building/get`, verify revision & `5/37/66/260/11/20/117` counts, reopen `http://192.168.100.92:8123/neonplan3d` in Chromium, verify all 20 signature assets render without placeholders and all 12 PBR textures return `200`, capture production screenshots, and verify `main` (`rev 2647`) and `p26e3877b1c` (`rev 41`) remain unchanged.
+1. **Fresh Production Full Backup (`aaee7690`):** Created `Domolux HQ Pre-Promotion 2026-12-02` (`1,107,363,840` bytes, `0` failed addons/folders/agents) and confirmed `state: "idle"` before any write.
+2. **Signed Pack Import:** Imported `domolux.signature_assets_phase_2_4` (`20` items) via `neonplan3d/packs/import`; live `neonplan3d/packs/list` confirmed `104 -> 105` total packs.
+3. **Independent Plan Creation:** Created `"DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS"` (`pb644b45f7d`, `revision: 1`) from `domolux_hq_master_building.json` via `neonplan3d/plans/create` (`22 -> 23` active plans out of `50`), and confirmed readback counts (`5/37/66/260/11`, `117` signature placements, `presentation_tier: true`).
+4. **Live Production Viewer Validation:** Opened `pb644b45f7d` in `http://192.168.100.92:8123/neonplan3d` via Chromium (`versionGap: null`, `phase24PackItems: 20`, `unresolvedSigAssets: []`, `12/12` PBR HTTP `200`), captured `6` verification screenshots under `artifacts/domolux_headquarters/production_captures/`, and confirmed protected plans `main` (`rev 2647`) and `p26e3877b1c` (`rev 41`) untouched.

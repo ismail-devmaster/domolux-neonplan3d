@@ -6,7 +6,7 @@
 // animated independently.
 
 import type { HassEntity } from "../types.ts";
-import { AdditiveBlending, CustomBlending, DstColorFactor, OneMinusDstColorFactor, NormalBlending, OneFactor, OneMinusSrcAlphaFactor, RingGeometry, Fog, CircleGeometry, Box3, CanvasTexture, ClampToEdgeWrapping, Color, BackSide, DoubleSide, FrontSide, Group, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MultiplyBlending, OrthographicCamera, PerspectiveCamera, Points, PointsMaterial, PlaneGeometry, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, TextureLoader, type Texture, Float32BufferAttribute, Uint32BufferAttribute, DynamicDrawUsage, BufferGeometry as Geometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, type Material, BufferGeometry, ACESFilmicToneMapping, NoToneMapping, DirectionalLight, HemisphereLight } from "three";
+import { AdditiveBlending, CustomBlending, DstColorFactor, OneMinusDstColorFactor, NormalBlending, OneFactor, OneMinusSrcAlphaFactor, RingGeometry, Fog, CircleGeometry, Box3, CanvasTexture, ClampToEdgeWrapping, Color, BackSide, DoubleSide, FrontSide, Group, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MultiplyBlending, OrthographicCamera, PCFSoftShadowMap, PerspectiveCamera, Points, PointsMaterial, PlaneGeometry, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, TextureLoader, type Texture, Float32BufferAttribute, Uint32BufferAttribute, DynamicDrawUsage, BufferGeometry as Geometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, type Material, BufferGeometry, ACESFilmicToneMapping, NoToneMapping, DirectionalLight, HemisphereLight } from "three";
 (globalThis as any).__NEONPLAN3D_THREE__ = { AdditiveBlending, CustomBlending, DstColorFactor, OneMinusDstColorFactor, NormalBlending, OneFactor, OneMinusSrcAlphaFactor, RingGeometry, Fog, CircleGeometry, Box3, CanvasTexture, ClampToEdgeWrapping, Color, BackSide, DoubleSide, FrontSide, Group, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MultiplyBlending, OrthographicCamera, PerspectiveCamera, Points, PointsMaterial, PlaneGeometry, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, TextureLoader, Float32BufferAttribute, Uint32BufferAttribute, DynamicDrawUsage, BufferGeometry: Geometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, ACESFilmicToneMapping, NoToneMapping, DirectionalLight, HemisphereLight, LinearFilter: 1006, NoBlending: 0 };
 import type { Building, Floor, Furniture, Room, StartView, Vec2 } from "../model.ts";
 import { markLit, recolorLamps, SHADE_SENTINEL, shadeFactors } from "./lamp-colors.ts";
@@ -25,6 +25,8 @@ import { pushPipeTube, type PipeTube } from "./pipes.ts";
 import { pushGate } from "./outdoor.ts";
 import { pinKey } from "./pin-key.ts";
 import { PresentationMaterialRegistry } from "./presentation-materials.ts";
+import { buildLandmarkSiteGroup } from "./landmark-site.ts";
+import { buildFloorFacadeEnvelope } from "./facade-envelopes.ts";
 export { getTextureBasePath, setTextureBasePath } from "./texture-loader.ts";
 // the walk through the house at eye height (lives with the viewer it drives)
 export type { WalkState } from "./walk.ts";
@@ -521,6 +523,11 @@ interface FloorView {
   furnMesh?: Mesh;
   wallMesh: Mesh;
   screenMesh: Mesh;
+  archGroup?: Group;
+  siteGroup?: Group;
+  archGlowMaterials?: MeshBasicMaterial[];
+  archExtraTextures?: CanvasTexture[];
+  archExtraMaterials?: Material[];
   screenSig: string;
   /** Klang & Kino: rings around playing speakers and lines between grouped ones (made when first needed). */
   soundGroup?: Group;
@@ -847,6 +854,7 @@ export class FloorplanViewer {
   private presentationTier = false;
   private presRegistry: PresentationMaterialRegistry | null = null;
   private presKeyLight: DirectionalLight | null = null;
+  private presRimLight: DirectionalLight | null = null;
   private presHemiLight: HemisphereLight | null = null;
 
   constructor(host: HTMLElement, options: ViewerOptions = {}) {
@@ -1023,25 +1031,66 @@ export class FloorplanViewer {
   }
 
   private applyPresentationTier(): void {
+    const useShadows = this.presentationTier && !this.lowQuality;
+    this.renderer.shadowMap.enabled = useShadows;
+    this.renderer.shadowMap.type = PCFSoftShadowMap;
     if (this.presentationTier) {
       this.renderer.toneMapping = ACESFilmicToneMapping;
-      this.renderer.toneMappingExposure = 1.15;
       if (!this.presKeyLight) {
-        this.presKeyLight = new DirectionalLight(0xfff5eb, 1.3);
-        this.presKeyLight.position.set(15, 25, 12);
-        this.scene.add(this.presKeyLight);
+        this.presKeyLight = new DirectionalLight(0xfff5e8, 1.45);
+        this.presKeyLight.position.set(28, 42, 22);
+        this.presKeyLight.target.position.set(-3, 0, 1);
+        this.presKeyLight.castShadow = true;
+        this.presKeyLight.shadow.mapSize.set(2048, 2048);
+        this.presKeyLight.shadow.camera.near = 4;
+        this.presKeyLight.shadow.camera.far = 160;
+        this.presKeyLight.shadow.camera.left = -54;
+        this.presKeyLight.shadow.camera.right = 54;
+        this.presKeyLight.shadow.camera.top = 54;
+        this.presKeyLight.shadow.camera.bottom = -54;
+        this.presKeyLight.shadow.bias = -0.0006;
+        this.scene.add(this.presKeyLight, this.presKeyLight.target);
+      }
+      if (!this.presRimLight) {
+        this.presRimLight = new DirectionalLight(0xd2e3ff, 0.52);
+        this.presRimLight.position.set(-28, 24, -24);
+        this.presRimLight.target.position.set(-3, 4, 1);
+        this.scene.add(this.presRimLight, this.presRimLight.target);
       }
       if (!this.presHemiLight) {
-        this.presHemiLight = new HemisphereLight(0xfff8f0, 0x1e2433, 0.65);
+        this.presHemiLight = new HemisphereLight(0xfff8f0, 0x263142, 0.72);
         this.scene.add(this.presHemiLight);
       }
       this.presKeyLight.visible = true;
+      this.presKeyLight.castShadow = useShadows;
+      this.presRimLight.visible = true;
       this.presHemiLight.visible = true;
+      this.syncPresentationLighting();
     } else {
       this.renderer.toneMapping = NoToneMapping;
       this.renderer.toneMappingExposure = 1.0;
-      if (this.presKeyLight) this.presKeyLight.visible = false;
+      if (this.presKeyLight) {
+        this.presKeyLight.visible = false;
+        this.presKeyLight.castShadow = false;
+      }
+      if (this.presRimLight) this.presRimLight.visible = false;
       if (this.presHemiLight) this.presHemiLight.visible = false;
+    }
+  }
+
+  private syncPresentationLighting(): void {
+    if (!this.presentationTier) return;
+    const dim = this.style.dim ?? 0;
+    const eve = dim > 0.2 ? dim : 0;
+    this.renderer.toneMappingExposure = 1.15 - eve * 0.28;
+    if (this.presKeyLight) this.presKeyLight.intensity = 1.45 * (1 - eve * 0.92);
+    if (this.presRimLight) this.presRimLight.intensity = 0.52 * (1 - eve * 0.72);
+    if (this.presHemiLight) this.presHemiLight.intensity = 0.72 * (1 - eve * 0.78);
+    const glowMul = eve > 0 ? 1.65 : 1.0;
+    for (const fv of this.floors) {
+      for (const gm of fv.archGlowMaterials ?? []) {
+        gm.color.setScalar(glowMul);
+      }
     }
   }
 
@@ -1877,6 +1926,7 @@ export class FloorplanViewer {
     else this.styleFloors();
     this.placeGround();
     this.placeRealSky();
+    this.syncPresentationLighting();
     this.invalidate();
   }
 
@@ -2793,6 +2843,7 @@ export class FloorplanViewer {
     this.presRegistry?.dispose();
     this.presRegistry = null;
     this.presKeyLight?.dispose?.();
+    this.presRimLight?.dispose?.();
     this.presHemiLight?.dispose?.();
     this.renderer.dispose();
     // frees the GPU context now instead of when the garbage collector gets to it
@@ -2890,9 +2941,10 @@ export class FloorplanViewer {
     const mode = style.natural && !style.dim ? "full" : "overlay";
     const w = this.weather;
     const now = new Date();
+    const sun = style.dim && style.dim > 0.2 && this.sun ? { ...this.sun, elevation: Math.min(this.sun.elevation, -2.2) } : this.sun;
     const input = off
       ? null
-      : { sun: this.sun, north: b.settings.north ?? 0, cloud: w?.cloud ?? 0, wind: w?.wind ?? 0, mode: mode as "full" | "overlay", date: now };
+      : { sun, north: b.settings.north ?? 0, cloud: w?.cloud ?? 0, wind: w?.wind ?? 0, mode: mode as "full" | "overlay", date: now };
     // set again only when something changed (the minute keeps the stars turning and the moon's phase current)
     const key = input ? JSON.stringify({ ...input, date: Math.floor(now.getTime() / 60_000), q: this.lowQuality }) : "off";
     this.lastSkyInput = input;
@@ -2921,6 +2973,8 @@ export class FloorplanViewer {
         (pic.mesh.material as Material).dispose();
         pic.texture?.dispose();
       }
+      for (const t of fv.archExtraTextures ?? []) t.dispose();
+      for (const m of fv.archExtraMaterials ?? []) this.retired.push(m);
       fv.group.traverse((o) => {
         const g = (o as Mesh).geometry as BufferGeometry | undefined;
         g?.dispose();
@@ -3465,6 +3519,39 @@ export class FloorplanViewer {
           this.invalidate();
         }
       });
+      if (this.presentationTier) {
+        floorMesh.receiveShadow = true;
+        wallMesh.castShadow = true;
+        wallMesh.receiveShadow = true;
+        if (furnMesh) {
+          furnMesh.castShadow = true;
+          furnMesh.receiveShadow = true;
+        }
+      }
+      let archGroup: Group | undefined;
+      let siteGroup: Group | undefined;
+      const archGlowMaterials: MeshBasicMaterial[] = [];
+      const archExtraTextures: CanvasTexture[] = [];
+      const archExtraMaterials: Material[] = [];
+      if (this.presentationTier && (b.settings.presentation_tier || b.settings.landmark_site || floor.archetype)) {
+        if (!this.presRegistry) this.presRegistry = new PresentationMaterialRegistry();
+        archGroup = new Group();
+        archGroup.name = `arch-envelope-${floor.id}`;
+        const envRes = buildFloorFacadeEnvelope(b, floor, ordered.indexOf(floor), geo.walls2d, geo.wallBuckets, geo.openings, archGroup, this.presRegistry);
+        archGlowMaterials.push(...envRes.glowMaterials);
+        archExtraTextures.push(...envRes.extraTextures);
+        archExtraMaterials.push(...envRes.extraMaterials);
+        group.add(archGroup);
+        if (b.settings.landmark_site && floor.id === groundId) {
+          siteGroup = new Group();
+          siteGroup.name = "landmark-site-root";
+          const siteRes = buildLandmarkSiteGroup(b, siteGroup, this.presRegistry);
+          archGlowMaterials.push(...siteRes.glowMaterials);
+          archExtraTextures.push(...siteRes.extraTextures);
+          archExtraMaterials.push(...siteRes.extraMaterials);
+          group.add(siteGroup);
+        }
+      }
       group.add(
         floorMesh,
         shadowMesh,
@@ -3573,6 +3660,11 @@ export class FloorplanViewer {
         blindTris: [],
         furnMesh,
         wallMesh,
+        archGroup,
+        siteGroup,
+        archGlowMaterials,
+        archExtraTextures,
+        archExtraMaterials,
         screenMesh,
         screenSig: "",
         screenPics: new Map(),
@@ -3624,6 +3716,7 @@ export class FloorplanViewer {
     this.buildSunFx();
     this.updateGhost();
     this.styleFloors();
+    this.syncPresentationLighting();
   }
 
   private buildRoofMesh(): void {
@@ -3904,6 +3997,8 @@ export class FloorplanViewer {
     fv.group.visible = fv.o > 0.02;
     // a multiply layer cannot fade, so it goes with the first step; the tablet level leaves it out
     fv.shadowMesh.visible = fv.o > 0.98 && !this.lowQuality;
+    if (fv.archGroup) fv.archGroup.visible = fv.to > 0.85;
+    if (fv.siteGroup) fv.siteGroup.visible = fv.o > 0.1;
     if (Math.abs(fv.appliedO - fv.o) < 1e-3) return;
     fv.appliedO = fv.o;
     const m = fv.materials;
@@ -5182,7 +5277,8 @@ export class FloorplanViewer {
     // the texture has 32 cells: 1 m each for a normal house, 2 m for a very large one
     const span = GROUND_CELLS * Math.ceil((Math.max(s.x, s.z) + 16) / GROUND_CELLS);
     this.ground.scale.set(span, span, 1);
-    this.ground.position.set(c.x, y - SLAB - 0.02, c.z);
+    const groundDropY = this.building?.settings.landmark_site ? y - 0.36 : y - SLAB - 0.02;
+    this.ground.position.set(c.x, groundDropY, c.z);
   }
 
   /** Camera distance at which a box of this size fits the view (bounding sphere against the narrower field of view). */
