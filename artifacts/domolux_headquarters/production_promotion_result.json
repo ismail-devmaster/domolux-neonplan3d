@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-02T08:01:13.265Z",
+  "target": "http://192.168.100.92:8123",
+  "backup_id": "aaee7690",
+  "backend_version": "4.0.3",
+  "imported_pack": {
+    "id": "domolux.signature_assets_phase_2_4",
+    "name": "Domolux Signature Architectural Asset Ecosystem (Phase 2.4)",
+    "publisher": "Domolux Studio",
+    "licensee": null,
+    "items": 20
+  },
+  "total_packs_before": 104,
+  "total_packs_after": 105,
+  "created_plan": {
+    "plan_id": "pb644b45f7d",
+    "name": "DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+    "revision": 1,
+    "canonical_sha256": "0d669b17d7c6bcbdc9c4be75958fb216f66d0079fa99ce25dd3cc48fdc544e27",
+    "stats": {
+      "floors": 5,
+      "rooms": 37,
+      "openings": 66,
+      "furniture": 260,
+      "outdoor": 11,
+      "sig_placements": 117,
+      "presentation_tier": true
+    }
+  },
+  "protected_plans_post_check": {
+    "main": {
+      "revision": 2647,
+      "canonical_sha256": "92f7887e111f7f650afb9400461c05a042331390dea3249921240549a48a319a",
+      "unchanged": true
+    },
+    "p26e3877b1c": {
+      "revision": 41,
+      "canonical_sha256": "4613847e721ce7f506fb50c919da2a951cfd096dac547ae21b73f34fa896d5fd",
+      "unchanged": true
+    },
+    "locate_plan": "p26e3877b1c"
+  },
+  "plans_count_before": 22,
+  "plans_count_after": 23
+}
