@@ -8,16 +8,19 @@ import { PresentationMaterialRegistry } from "../frontend/src/viewer/presentatio
 
 const ROOT = process.cwd();
 
-test("Phase 3.1 Release: manifest.json bumped cleanly to 4.0.3 and > 4.0.2.2b1", () => {
+test("Phase 3.1 Release: manifest.json bumped cleanly to >= 4.0.3 and > 4.0.2.2b1", () => {
   const manifest = JSON.parse(
     fs.readFileSync(path.join(ROOT, "custom_components/neonplan3d/manifest.json"), "utf8")
   );
-  assert.equal(manifest.version, "4.0.3");
-  assert.ok(compareVersions(manifest.version, "4.0.2.2b1") > 0, "4.0.3 must sort strictly newer than 4.0.2.2b1");
-  assert.ok(compareVersions(manifest.version, "4.0.2") > 0, "4.0.3 must sort strictly newer than 4.0.2");
+  assert.ok(compareVersions(manifest.version, "4.0.3") >= 0, "manifest version must be >= 4.0.3");
+  assert.ok(compareVersions(manifest.version, "4.0.2.2b1") > 0, "version must sort strictly newer than 4.0.2.2b1");
+  assert.ok(compareVersions(manifest.version, "4.0.2") > 0, "version must sort strictly newer than 4.0.2");
 
   const mainBundle = fs.readFileSync(path.join(ROOT, "custom_components/neonplan3d/frontend/neonplan3d.js"), "utf8");
-  assert.ok(mainBundle.includes('"4.0.3"'), "Built neonplan3d.js bundle must embed __FP3D_VERSION__ 4.0.3");
+  assert.ok(
+    mainBundle.includes(JSON.stringify(manifest.version)),
+    `Built neonplan3d.js bundle must embed __FP3D_VERSION__ ${manifest.version}`
+  );
 });
 
 test("Phase 3.1 Release: packs.py schema accepts category and material without weakening Ed25519 trust", () => {

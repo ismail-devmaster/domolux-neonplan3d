@@ -4,6 +4,15 @@ All notable changes to NeonPlan 3D. The full notes in German and English are on 
 [releases page](https://github.com/Mastershort/neonplan3d/releases). Ideas and votes:
 [Discussions → Ideas](https://github.com/Mastershort/neonplan3d/discussions/categories/ideas).
 
+## 4.0.4
+
+DOMOLUX Phase 6 iconic landmark architecture, five-world facade envelopes, and presentation site integration:
+
+### New & Fixed
+- **Landmark site & landscape composer (`frontend/src/viewer/landmark-site.ts`):** adds optional `landmark_site` setting (`schema.py`, `model.ts`) rendering stepped basalt/limestone podium plinths, dual reflecting pools, cantilevered skylight entrance canopy with bronze V-struts, `DOMOLUX` monolith totem, East Guest/EV charging court + West Executive drop-off parking bays, `pushLoft` fastback vehicles, tapered shade trees and Mediterranean cypresses, benches, and bollards.
+- **Five-world facade envelopes & rooftop resort (`frontend/src/viewer/facade-envelopes.ts`):** adds optional per-floor `archetype` (`clinic_travertine`, `studio_timber_steel`, `domolux_monolith`, `law_colonnade`, `rooftop_sky_resort`) with opening-clear span extraction, zero door/window obstruction, cantilevered L3 exoskeleton, acoustic HVAC chiller louver bay (`roof_ac_1..4`), and upgraded pergolas.
+- **Materials, lighting, shadows & GPU cleanup (`presentation-materials.ts`, `sun-arc.ts`, `viewer3d.ts`):** differentiates `oak`, `tiles`, `stone`, and `concrete` PBR fallbacks alongside `marble_calacatta`, `walnut_american`, `oak_smoked`, and `brass_brushed`; expands `sunArcFrame` around `landmark_site` estates; adds `PCFSoftShadowMap` directional shadows, twilight lighting/sky synchronization, and full GPU disposal.
+
 ## 4.0.3
 
 Production compatibility and presentation-tier release:
