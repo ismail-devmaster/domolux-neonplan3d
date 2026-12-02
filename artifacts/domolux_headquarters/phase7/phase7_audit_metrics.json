@@ -1,0 +1,276 @@
+{
+  "plan_id": "p519ad6c344",
+  "revision": 3,
+  "version": "4.0.4",
+  "sha256": "471e0f2fb75f274a628665c1f3fa2464be12dde2c216bdf3a3ab96777af106e1",
+  "unchanged_floors_verified": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "rooms": [
+    {
+      "id": "room_xtqh68ky",
+      "name": "DOMOLUX Flagship Boardroom",
+      "wall_color": "#ECE6DC",
+      "wall_colors": [
+        "#ECE6DC",
+        "#ECE6DC",
+        "#2B323D",
+        "#2B323D"
+      ],
+      "floor_material": "marble_calacatta",
+      "item_count": 23,
+      "distinct_types_count": 14,
+      "distinct_types": [
+        "rug",
+        "pack:domolux.signature_assets_phase_2_4:builtin_media_wall",
+        "pack:domolux.signature_assets_phase_2_4:bio_moss_acoustic_hex",
+        "pack:domolux.signature_assets_phase_2_4:arch_column_cladding",
+        "table:boardroom",
+        "chair",
+        "sideboard",
+        "table:service_cart",
+        "tv_wall:whiteboard",
+        "lamp_floor",
+        "pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter",
+        "pack:domolux.signature_assets_phase_2_4:arch_cove_ceiling",
+        "pack:domolux.signature_assets_phase_2_4:light_linear_channel",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_l8eb4249",
+      "name": "Smart-Home Experience Showroom",
+      "wall_color": "#D9E2DA",
+      "wall_colors": [
+        "#C6D4C8",
+        "#D9E2DA",
+        "#394D43",
+        "#C6D4C8"
+      ],
+      "floor_material": "oak_smoked",
+      "item_count": 21,
+      "distinct_types_count": 18,
+      "distinct_types": [
+        "rug",
+        "pack:domolux.signature_assets_phase_2_4:builtin_media_wall",
+        "pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce",
+        "sofa_l",
+        "coffee_table",
+        "stool",
+        "pack:domolux.signature_assets_phase_2_4:arch_slatted_divider",
+        "pack:domolux.signature_assets_phase_2_4:bio_architectural_partition",
+        "pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel",
+        "wall_switch",
+        "tv_wall",
+        "desk:dev_dual",
+        "office_chair",
+        "shelf",
+        "plant",
+        "lamp_floor",
+        "pack:domolux.signature_assets_phase_2_4:light_magnetic_track",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_x1imhc3n",
+      "name": "Executive Reception & Gallery Spine",
+      "wall_color": "#EFE9DF",
+      "wall_colors": [
+        "#EFE9DF",
+        "#E5DFD3",
+        "#383F4B",
+        "#EFE9DF",
+        "#383F4B",
+        "#D8CFC0",
+        "#E5DFD3",
+        "#383F4B"
+      ],
+      "floor_material": "marble_calacatta",
+      "item_count": 28,
+      "distinct_types_count": 21,
+      "distinct_types": [
+        "stairs_u",
+        "pack:domolux.signature_assets_phase_2_4:arch_glass_balustrade",
+        "desk:reception",
+        "office_chair",
+        "pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter",
+        "pack:domolux.signature_assets_phase_2_4:bio_planter_bench",
+        "rug",
+        "armchair",
+        "coffee_table",
+        "neon_sign",
+        "coat_rack",
+        "sideboard",
+        "tv_wall:art",
+        "plant",
+        "pack:domolux.signature_assets_phase_2_4:builtin_entry_console",
+        "pack:domolux.signature_assets_phase_2_4:arch_column_cladding",
+        "pack:domolux.signature_assets_phase_2_4:arch_wall_niche",
+        "pack:domolux.signature_assets_phase_2_4:light_linear_channel",
+        "pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce",
+        "pack:domolux.signature_assets_phase_2_4:light_pendant_cluster",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_x302p2u4",
+      "name": "Executive Office & Client Lounge",
+      "wall_color": "#ECE5D9",
+      "wall_colors": [
+        "#284B52",
+        "#ECE5D9",
+        "#D7CEC0",
+        "#ECE5D9"
+      ],
+      "floor_material": "walnut_american",
+      "item_count": 20,
+      "distinct_types_count": 18,
+      "distinct_types": [
+        "pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel",
+        "pack:domolux.signature_assets_phase_2_4:arch_wall_niche",
+        "pack:domolux.signature_assets_phase_2_4:arch_slatted_divider",
+        "pack:domolux.signature_assets_phase_2_4:builtin_wardrobe_bay",
+        "desk:ceo_command",
+        "office_chair",
+        "chair",
+        "rug",
+        "sofa",
+        "armchair",
+        "coffee_table",
+        "bookcase",
+        "sideboard",
+        "lamp_floor",
+        "tv_wall:art",
+        "pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter",
+        "pack:domolux.signature_assets_phase_2_4:light_pendant_cluster",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_r6p4p7wk",
+      "name": "Smart-Home Tech & Automation Lab",
+      "wall_color": "#DDE5EC",
+      "wall_colors": [
+        "#4D6B82",
+        "#DDE5EC",
+        "#DDE5EC",
+        "#374454"
+      ],
+      "floor_material": "stone",
+      "item_count": 26,
+      "distinct_types_count": 19,
+      "distinct_types": [
+        "rug",
+        "desk:dev_dual",
+        "office_chair",
+        "table:iot_bench",
+        "tv_wall:pegboard",
+        "stool",
+        "pack:domolux.signature_assets_phase_2_4:builtin_pantry_cabinet",
+        "pack:domolux.signature_assets_phase_2_4:arch_slatted_divider",
+        "pack:domolux.signature_assets_phase_2_4:bio_moss_acoustic_hex",
+        "tv_wall:whiteboard",
+        "tall_cabinet:server_rack",
+        "tall_cabinet:smart_locker",
+        "table_round",
+        "waste_bin",
+        "plant",
+        "pack:domolux.signature_assets_phase_2_4:light_magnetic_track",
+        "wall_socket",
+        "wifi_ap",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_04jkxwkl",
+      "name": "DOMOLUX Hospitality & Tasting Bar",
+      "wall_color": "#F2E8DC",
+      "wall_colors": [
+        "#C6835D",
+        "#F2E8DC",
+        "#F2E8DC",
+        "#3D554B"
+      ],
+      "floor_material": "marble_calacatta",
+      "item_count": 24,
+      "distinct_types_count": 17,
+      "distinct_types": [
+        "pack:domolux.signature_assets_phase_2_4:builtin_pantry_cabinet",
+        "fridge_smart",
+        "kitchen:espresso",
+        "sink",
+        "kitchen_wall",
+        "waste_bin",
+        "pack:domolux.signature_assets_phase_2_4:builtin_waterfall_island",
+        "bar_stool",
+        "table_round",
+        "chair",
+        "rug",
+        "sofa",
+        "coffee_table",
+        "pack:domolux.signature_assets_phase_2_4:bio_planter_bench",
+        "plant",
+        "pack:domolux.signature_assets_phase_2_4:light_pendant_cluster",
+        "lamp_ceiling"
+      ]
+    },
+    {
+      "id": "room_g85ebnty",
+      "name": "Executive Washroom & Server Utility",
+      "wall_color": "#EEF1F2",
+      "wall_colors": [
+        "#55747B",
+        "#EEF1F2",
+        "#DCE2E4",
+        "#323A44"
+      ],
+      "floor_material": "tiles",
+      "item_count": 9,
+      "distinct_types_count": 9,
+      "distinct_types": [
+        "pack:domolux.signature_assets_phase_2_4:builtin_double_vanity",
+        "tv_wall:mirror",
+        "pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce",
+        "wc",
+        "tall_cabinet",
+        "tall_cabinet:server_rack",
+        "radiator",
+        "waste_bin",
+        "plant"
+      ]
+    },
+    {
+      "id": "room_8xyhdtqp",
+      "name": "Private Rest & Recharge Suite",
+      "wall_color": "#E8DED5",
+      "wall_colors": [
+        "#5B7566",
+        "#E8DED5",
+        "#E8DED5",
+        "#43594D"
+      ],
+      "floor_material": "oak",
+      "item_count": 11,
+      "distinct_types_count": 11,
+      "distinct_types": [
+        "rug",
+        "bed:daybed",
+        "pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel",
+        "nightstand",
+        "pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce",
+        "lamp_table",
+        "tall_cabinet",
+        "stool",
+        "tv_wall:mirror",
+        "tv_wall:art",
+        "plant"
+      ]
+    }
+  ],
+  "sig_placements": 117,
+  "sig_unique": 20,
+  "level3_items": 162
+}

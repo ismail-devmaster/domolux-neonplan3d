@@ -179,6 +179,7 @@ export class Floorplan3dPanel extends LitElement {
   private declare _heat: HeatMode;
   /** The style of this device: a style, "auto" (Day/Neon by the sun) or "house" (the house's plan). */
   private declare _theme: string;
+  private _hasThemePref = false;
   /** Zoom style (test): the style the house turns into when zoomed in (empty: off). */
   private declare _zoomStyle: string;
   /** How late it sets in, 0 (early) … 100 (late). */
@@ -275,6 +276,7 @@ export class Floorplan3dPanel extends LitElement {
     const heat = prefs.get("heat");
     this._heat = heat === "temperature" || heat === "humidity" || heat === "co2" || heat === "values" ? heat : "none";
     const theme = prefs.get("theme");
+    this._hasThemePref = theme !== null;
     this._theme = isStyleChoice(theme) ? theme : "neon";
     this._zoomStyle = prefs.get("zoom_style") ?? "";
     const late = Number(prefs.get("zoom_late"));
@@ -912,10 +914,11 @@ export class Floorplan3dPanel extends LitElement {
                     aria-label=${this.t("style")}
                     @change=${(e: Event) => {
                       this._theme = (e.target as HTMLSelectElement).value;
+                      this._hasThemePref = true;
                       prefs.set("theme", this._theme);
                     }}
                   >
-                    ${styleOptions((k) => this.t(k), this._theme, { auto: true, house: true })}
+                    ${styleOptions((k) => this.t(k), !this._hasThemePref && this.data.building?.settings?.presentation_tier && this.data.building?.settings?.landmark_site ? "cozy" : this._theme, { auto: true, house: true })}
                   </select>
                 </label>
                 <label class="fp3d-style-pick" title=${this.t("zoom_style_hint")}>
@@ -1377,7 +1380,7 @@ export class Floorplan3dPanel extends LitElement {
           .markerMode=${this._markers}
           .pinSize=${this._pinSize}
           .heatMode=${this._heat}
-          .theme=${this._theme}
+          .theme=${!this._hasThemePref && b.settings?.presentation_tier && b.settings?.landmark_site ? "cozy" : this._theme}
           .zoomStyle=${this._zoomStyle}
           .zoomLate=${this._zoomLate}
           .zoomScope=${this._zoomScope}
