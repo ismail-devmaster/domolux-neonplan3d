@@ -4,6 +4,16 @@ All notable changes to NeonPlan 3D. The full notes in German and English are on 
 [releases page](https://github.com/Mastershort/neonplan3d/releases). Ideas and votes:
 [Discussions → Ideas](https://github.com/Mastershort/neonplan3d/discussions/categories/ideas).
 
+## 4.0.5
+
+DOMOLUX Phase 7 Level 3 studio interior rendering variants, natural presentation defaults, and Phase 6 landmark preservation:
+
+### New & Fixed
+- **14 Procedural Studio, Workplace & Interior Variants (`frontend/src/viewer/furniture.ts`):** adds explicit procedural geometry for `desk` (`dev_dual`, `ceo_command`, `reception`), `table` (`boardroom`, `iot_bench`, `service_cart`), `tall_cabinet` (`server_rack`, `smart_locker`), `kitchen` (`espresso`), `tv_wall` (`whiteboard`, `pegboard`, `art`, `mirror` with OLED glow emission suppressed), and `bed` (`daybed`).
+- **Solid Metallic Stair Balustrades (`stairs_u`):** upgrades open staircase handrails from wireframe line segments to solid brushed-metal stanchion & handrail geometry.
+- **Automatic Natural Presentation Default (`frontend/src/looks.ts`, `frontend/src/panel.ts`):** adds `resolvePanelTheme` so buildings configured with `presentation_tier` and `landmark_site` default to `"cozy"` (`natural: true`) when no device theme preference is saved, without altering user overrides.
+- **Retains Full Phase 6 Landmark Suite:** preserves `landmark_site`, `buildLandmarkSiteGroup`, `buildFloorFacadeEnvelope`, all 5 floor archetypes, reflecting pools, EV/executive parking, landscaping, sun arc, `PCFSoftShadowMap`, twilight sync, and GPU cleanup from `4.0.4`.
+
 ## 4.0.4
 
 DOMOLUX Phase 6 iconic landmark architecture, five-world facade envelopes, and presentation site integration:

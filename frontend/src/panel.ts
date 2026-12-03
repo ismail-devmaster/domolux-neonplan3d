@@ -28,7 +28,7 @@ import type { HomeAssistant } from "./types.ts";
 import type { MarkerMode } from "./components/view3d.ts";
 import type { HeatMode } from "./heatmap.ts";
 import { styleOptions, isStyleChoice } from "./style-select.ts";
-import { setCustomStyles } from "./looks.ts";
+import { resolvePanelTheme, setCustomStyles } from "./looks.ts";
 import { keepInRoom, snapToWall } from "./geometry/snap.ts";
 import { furnitureName } from "./furniture-names.ts";
 import { confirmEntities, defaultHeight, entityName, kindOf } from "./devices.ts";
@@ -918,7 +918,7 @@ export class Floorplan3dPanel extends LitElement {
                       prefs.set("theme", this._theme);
                     }}
                   >
-                    ${styleOptions((k) => this.t(k), !this._hasThemePref && this.data.building?.settings?.presentation_tier && this.data.building?.settings?.landmark_site ? "cozy" : this._theme, { auto: true, house: true })}
+                    ${styleOptions((k) => this.t(k), resolvePanelTheme(this._hasThemePref, this._theme, this.data.building?.settings), { auto: true, house: true })}
                   </select>
                 </label>
                 <label class="fp3d-style-pick" title=${this.t("zoom_style_hint")}>
@@ -1380,7 +1380,7 @@ export class Floorplan3dPanel extends LitElement {
           .markerMode=${this._markers}
           .pinSize=${this._pinSize}
           .heatMode=${this._heat}
-          .theme=${!this._hasThemePref && b.settings?.presentation_tier && b.settings?.landmark_site ? "cozy" : this._theme}
+          .theme=${resolvePanelTheme(this._hasThemePref, this._theme, b.settings)}
           .zoomStyle=${this._zoomStyle}
           .zoomLate=${this._zoomLate}
           .zoomScope=${this._zoomScope}
