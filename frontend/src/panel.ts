@@ -180,6 +180,7 @@ export class Floorplan3dPanel extends LitElement {
   /** The style of this device: a style, "auto" (Day/Neon by the sun) or "house" (the house's plan). */
   private declare _theme: string;
   private _hasThemePref = false;
+  private _hasExplodePref = false;
   /** Zoom style (test): the style the house turns into when zoomed in (empty: off). */
   private declare _zoomStyle: string;
   /** How late it sets in, 0 (early) … 100 (late). */
@@ -261,6 +262,7 @@ export class Floorplan3dPanel extends LitElement {
     void this.data.switchPlan(new URLSearchParams(location.search).get("plan") ?? prefs.get("plan"));
     // the wall view stays as it was last set on this device (#309)
     this._wallMode = prefs.get("walls") === "cut" ? "cut" : "auto";
+    this._hasExplodePref = prefs.get("explode") !== null;
     this._explode = prefs.get("explode") !== "0";
     this._keepRoof = prefs.get("roof") === "1";
     this._plain = prefs.get("plain") === "1";
@@ -393,7 +395,13 @@ export class Floorplan3dPanel extends LitElement {
     prefs.set("roof", on ? "1" : "0");
   }
 
+  private effectiveExplode(b: Building): boolean {
+    if (!this._hasExplodePref && b.settings?.presentation_tier && b.settings?.landmark_site) return false;
+    return this._explode;
+  }
+
   private setExplode(explode: boolean): void {
+    this._hasExplodePref = true;
     this._explode = explode;
     prefs.set("explode", explode ? "1" : "0");
   }
@@ -1374,7 +1382,7 @@ export class Floorplan3dPanel extends LitElement {
           .floorId=${b.floors.length > 1 ? this._floorId : (b.floors[0]?.id ?? null)}
           .roomId=${this._roomId}
           .wallMode=${this._wallMode}
-          .explode=${this._explode}
+          .explode=${this.effectiveExplode(b)}
           .keepRoof=${this._keepRoof}
           .plain=${this._plain}
           .markerMode=${this._markers}
@@ -1490,8 +1498,8 @@ export class Floorplan3dPanel extends LitElement {
             : nothing}
           ${b.floors.length > 1 && !this._floorId
             ? html`<div class="fp3d-seg">
-                <button aria-pressed=${this._explode} @click=${() => this.setExplode(true)}>${this.t("floors_apart")}</button>
-                <button aria-pressed=${!this._explode} @click=${() => this.setExplode(false)}>${this.t("floors_stacked")}</button>
+                <button aria-pressed=${this.effectiveExplode(b)} @click=${() => this.setExplode(true)}>${this.t("floors_apart")}</button>
+                <button aria-pressed=${!this.effectiveExplode(b)} @click=${() => this.setExplode(false)}>${this.t("floors_stacked")}</button>
               </div>`
             : nothing}
           ${!this._floorId && b.settings.roof.type !== "none"

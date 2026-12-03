@@ -9,6 +9,7 @@ import { CanvasTexture, Color, DoubleSide, Mesh, MeshBasicMaterial, MeshPhysical
 import type { Building, Vec2 } from "../model.ts";
 import { ALWAYS, GeoBuffer, pushLoft, pushPrism, shade } from "./geo.ts";
 import type { PresentationMaterialRegistry } from "./presentation-materials.ts";
+import { pushExtrudedTenantSign, signReadAxis } from "./signage3d.ts";
 
 export interface SiteLayerGroup {
   group: Group;
@@ -268,6 +269,56 @@ export function createSignageTexture(title: string, subtitle: string, accentHex 
   return tex;
 }
 
+export function createDirectoryTexture(
+  entries: readonly { floor: string; tenant: string; accent: string }[],
+  accentHex = "#d1af78",
+): CanvasTexture | null {
+  if (typeof document === "undefined") return null;
+  const canvas = document.createElement("canvas");
+  canvas.width = 512;
+  canvas.height = 680;
+  const ctx = canvas.getContext("2d")!;
+  ctx.fillStyle = "#12161f";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.strokeStyle = accentHex;
+  ctx.lineWidth = 5;
+  ctx.strokeRect(14, 14, canvas.width - 28, canvas.height - 28);
+
+  ctx.fillStyle = "#f4efe6";
+  ctx.font = "700 42px 'Inter', 'Segoe UI', sans-serif";
+  ctx.textBaseline = "middle";
+  ctx.fillText("DOMOLUX", 42, 68);
+
+  ctx.fillStyle = accentHex;
+  ctx.font = "600 16px 'Inter', 'Segoe UI', sans-serif";
+  ctx.fillText("MULTI-TENANT HEADQUARTERS", 42, 108);
+
+  ctx.fillStyle = accentHex;
+  ctx.fillRect(42, 136, canvas.width - 84, 3);
+
+  entries.forEach((e, idx) => {
+    const y = 205 + idx * 116;
+    ctx.fillStyle = "rgba(255,255,255,0.04)";
+    ctx.fillRect(42, y - 42, canvas.width - 84, 92);
+    ctx.fillStyle = e.accent;
+    ctx.fillRect(42, y - 42, 10, 92);
+
+    ctx.fillStyle = e.accent;
+    ctx.font = "700 26px 'Inter', 'Segoe UI', sans-serif";
+    ctx.fillText(e.floor, 74, y + 4);
+
+    ctx.fillStyle = "#f4efe6";
+    ctx.font = "700 32px 'Inter', 'Segoe UI', sans-serif";
+    ctx.fillText(e.tenant, 152, y + 4);
+  });
+
+  const tex = new CanvasTexture(canvas);
+  tex.colorSpace = SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
+}
+
 export function computeSiteBounds(b: Building): SiteBounds {
   const pts = b.floors.flatMap((f) => f.rooms.filter((r) => !r.outdoor).flatMap((r) => r.points));
   let bx0 = -15.03;
@@ -396,24 +447,92 @@ export function buildLandmarkSiteGroup(
     pushLoft(metal, [[-14.52, pz - 0.1], [-14.28, pz - 0.1], [-14.28, pz + 0.1], [-14.52, pz + 0.1]], [[-14.5, pz - 0.08], [-14.3, pz - 0.08], [-14.3, pz + 0.08], [-14.5, pz + 0.08]], 0.16, 3.68, 0x1c202a, 0x2c3240);
     pushLoft(metal, [[-14.48, pz - 0.07], [-14.32, pz - 0.07], [-14.32, pz + 0.07], [-14.48, pz + 0.07]], [[-14.48, leanZ - 0.07], [-14.32, leanZ - 0.07], [-14.32, leanZ + 0.07], [-14.48, leanZ + 0.07]], 1.4, 3.68, 0xb89563, 0xd4b27f);
   }
+  // Diagonal structural stainless tension tie-rods anchoring canopy leading edge to Level 2 spandrel
+  for (const rz of [-4.65, 1.35]) {
+    box(metal, -15.22, rz - 0.08, -14.94, rz + 0.08, 3.92, 4.06, 0xd0d7e0, 0xe8edf5);
+    pushLoft(
+      metal,
+      [[-15.16, rz - 0.025], [-15.08, rz - 0.025], [-15.08, rz + 0.025], [-15.16, rz + 0.025]],
+      [[-8.06, rz - 0.025], [-7.98, rz - 0.025], [-7.98, rz + 0.025], [-8.06, rz + 0.025]],
+      4.02,
+      4.56,
+      0xc4ccd6,
+      0xe6ecf4,
+    );
+  }
+  // Double-depth frameless glazed arrival vestibule projecting cleanly around l1_main_entrance (z in [-2.05..+1.05])
+  box(metal, -9.85, -2.08, -7.95, -2.0, 2.94, 3.06, 0xbec6d1, 0xdce2ea);
+  box(metal, -9.85, 0.98, -7.95, 1.06, 2.94, 3.06, 0xbec6d1, 0xdce2ea);
+  box(metal, -9.88, -2.08, -9.76, 1.06, 2.94, 3.08, 0xbec6d1, 0xdce2ea);
+  box(metal, -9.85, -2.06, -9.79, -2.0, 0.0, 2.94, 0x9aa3af, 0xbec6d1);
+  box(metal, -9.85, 0.98, -9.79, 1.04, 0.0, 2.94, 0x9aa3af, 0xbec6d1);
+  box(water, -9.82, -2.0, -8.0, -1.96, 0.02, 2.94, 0x456b84, 0x5c89a6);
+  box(water, -9.82, 0.94, -8.0, 0.98, 0.02, 2.94, 0x456b84, 0x5c89a6);
+  box(water, -9.78, -1.96, -7.98, 0.94, 2.96, 3.0, 0x456b84, 0x5c89a6);
+  // Crisp extruded 3D silver DENTAL CLINIC entrance sign on outer West canopy fascia
+  pushExtrudedTenantSign(metal, metal, glow, {
+    text: "DENTAL CLINIC",
+    center: [-15.5, 3.83, -1.62],
+    ax: signReadAxis([-1, 0]),
+    out: [-1, 0],
+    letterH: 0.25,
+    depth: 0.055,
+    letterColor: 0xeef4fb,
+    letterTopColor: 0xffffff,
+    haloColor: 0xe6f7ff,
+    backingColor: 0x1e2530,
+    emblem: "dental",
+  });
 
   // Secondary sculpted East Showcase Canopy Brow framing East Lobby picture window bay (x=0.83..3.1, z=-3.2..2.2)
-  box(metal, 0.85, -3.2, 3.15, 2.2, 3.58, 3.8, 0x1a1e28, 0x262c38, true);
-  box(metal, 3.1, -3.24, 3.2, 2.24, 3.59, 3.78, 0xb89563, 0xc9a876);
+  box(metal, 0.85, -3.2, 3.15, 2.2, 3.58, 3.8, 0x262c38, 0x353d4d, true);
+  box(metal, 3.1, -3.24, 3.2, 2.24, 3.59, 3.78, 0xc7a36f, 0xe2c390);
   for (let z = -2.9; z <= 1.9; z += 0.38) {
     box(timber, 0.92, z, 3.02, z + 0.14, 3.51, 3.58, 0x8f623c, 0xa8764a, true);
   }
   box(glow, 2.94, -2.95, 3.04, 1.95, 3.49, 3.54, 0xffe0a8, 0xffe0a8);
+  // Crisp extruded 3D silver DENTAL CLINIC entrance sign on outer East Showcase Canopy fascia
+  pushExtrudedTenantSign(metal, metal, glow, {
+    text: "DENTAL CLINIC",
+    center: [3.23, 3.69, -0.5],
+    ax: signReadAxis([1, 0]),
+    out: [1, 0],
+    letterH: 0.25,
+    depth: 0.055,
+    letterColor: 0xeef4fb,
+    letterTopColor: 0xffffff,
+    haloColor: 0xe6f7ff,
+    backingColor: 0x1e2530,
+    emblem: "dental",
+  });
 
-  // 5. DOMOLUX Monolith Entry Totem (West Arrival Crescent @ x=-21.4, z=-5.5)
-  box(stone, -22.1, -6.55, -20.8, -4.55, -0.08, 0.18, 0x242832, 0x353b4a);
-  box(metal, -21.72, -6.3, -21.18, -4.8, 0.18, 4.15, 0x181c24, 0x252b38);
+  // 5. DOMOLUX 4-Tenant Corporate Directory Monolith Totem (West Arrival Crescent @ x=-21.45, z=-5.55)
+  box(stone, -22.1, -6.58, -20.8, -4.52, -0.08, 0.18, 0x242832, 0x353b4a);
+  box(metal, -21.74, -6.34, -21.16, -4.76, 0.18, 4.52, 0x161a22, 0x242a36);
   // Brushed bronze chamfer collar & vertical accent reveal
-  box(metal, -21.76, -6.36, -21.14, -6.26, 0.18, 4.22, 0xb89668, 0xd0ae7e);
-  box(metal, -21.76, -4.84, -21.14, -4.74, 0.18, 4.22, 0xb89668, 0xd0ae7e);
-  box(metal, -21.76, -6.36, -21.14, -4.74, 4.15, 4.24, 0xb89668, 0xd0ae7e);
-  box(glow, -21.52, -6.38, -21.38, -6.34, 0.3, 4.05, 0xffd796, 0xffd796);
-  box(glow, -21.52, -4.76, -21.38, -4.72, 0.3, 4.05, 0xffd796, 0xffd796);
+  box(metal, -21.78, -6.4, -21.12, -6.3, 0.18, 4.58, 0xb89668, 0xd0ae7e);
+  box(metal, -21.78, -4.8, -21.12, -4.7, 0.18, 4.58, 0xb89668, 0xd0ae7e);
+  box(metal, -21.78, -6.4, -21.12, -4.7, 4.52, 4.6, 0xb89668, 0xd0ae7e);
+  box(glow, -21.52, -6.42, -21.38, -6.38, 0.3, 4.42, 0xffd796, 0xffd796);
+  box(glow, -21.52, -4.72, -21.38, -4.68, 0.3, 4.42, 0xffd796, 0xffd796);
+  for (const [tx, outVec] of [
+    [-21.75, [-1, 0] as Vec2],
+    [-21.15, [1, 0] as Vec2],
+  ] as const) {
+    pushExtrudedTenantSign(metal, metal, glow, {
+      text: "DOMOLUX",
+      center: [tx, 4.22, -5.55],
+      ax: signReadAxis(outVec),
+      out: outVec,
+      letterH: 0.21,
+      depth: 0.045,
+      letterColor: 0xf4d8a2,
+      letterTopColor: 0xffefc9,
+      haloColor: 0xffe4ad,
+      backingColor: 0x1a1f28,
+      emblem: "domolux",
+    });
+  }
 
   // 6. Executive Parking, VIP Drop-Off Loop, Drives & Crosswalks (y = -0.075 above meadow -0.13)
   // West Arrival Porte-Cochere & Driveways
@@ -584,7 +703,7 @@ export function buildLandmarkSiteGroup(
   const specs: { name: string; buf: GeoBuffer; mat: Material; renderOrder?: number; castShadow?: boolean }[] = [
     { name: "site-stone", buf: stone, mat: registry.getArchitecturalVertexMaterial({ key: "site_stone", roughness: 0.68, metalness: 0.04 }) },
     { name: "site-paving", buf: paving, mat: registry.getArchitecturalVertexMaterial({ key: "site_paving", roughness: 0.86, metalness: 0.02 }) },
-    { name: "site-metal", buf: metal, mat: registry.getArchitecturalVertexMaterial({ key: "site_metal", roughness: 0.28, metalness: 0.84 }) },
+    { name: "site-metal", buf: metal, mat: registry.getArchitecturalVertexMaterial({ key: "site_metal", roughness: 0.34, metalness: 0.28 }) },
     { name: "site-timber", buf: timber, mat: registry.getArchitecturalVertexMaterial({ key: "site_timber", roughness: 0.56, metalness: 0.02 }) },
     { name: "site-foliage", buf: foliage, mat: registry.getArchitecturalVertexMaterial({ key: "site_foliage", roughness: 0.82, metalness: 0.0 }) },
     { name: "site-vehicles", buf: vehicles, mat: registry.getArchitecturalVertexMaterial({ key: "site_vehicles", roughness: 0.26, metalness: 0.58 }) },
@@ -626,30 +745,34 @@ export function buildLandmarkSiteGroup(
     targetGroup.add(mesh);
   }
 
-  // DOMOLUX Monolith Signage Plaque & Canopy Crest Plaque (CanvasTexture, readable both sides)
-  const monolithTex = createSignageTexture("DOMOLUX", "COMMERCIAL HEADQUARTERS", "#d6b57e");
-  if (monolithTex) {
-    extraTextures.push(monolithTex);
+  // 4-Tenant Corporate Directory Plaques (West street-facing & East plaza-facing totem planes)
+  const dirTex = createDirectoryTexture([
+    { floor: "L4", tenant: "LAW FIRM", accent: "#c79e63" },
+    { floor: "L3", tenant: "DOMOLUX", accent: "#e4c283" },
+    { floor: "L2", tenant: "POSITIVE AGENCY", accent: "#d18258" },
+    { floor: "L1", tenant: "DENTAL CLINIC", accent: "#93d8eb" },
+  ]);
+  if (dirTex) {
+    extraTextures.push(dirTex);
     const plaqueMat = new MeshStandardMaterial({
-      map: monolithTex,
-      roughness: 0.3,
-      metalness: 0.3,
-      emissive: new Color(0x6e5b3f),
-      emissiveMap: monolithTex,
-      emissiveIntensity: 0.92,
+      map: dirTex,
+      roughness: 0.28,
+      metalness: 0.25,
+      emissive: new Color(0x70604a),
+      emissiveMap: dirTex,
+      emissiveIntensity: 0.88,
     });
     extraMaterials.push(plaqueMat);
-    const plaqueGeo = new PlaneGeometry(1.36, 0.52);
-    // West street-facing & East plaza-facing totem plaques
+    const plaqueGeo = new PlaneGeometry(1.4, 1.82);
     const plaqueW = new Mesh(plaqueGeo, plaqueMat);
     plaqueW.name = "site-monolith-sign-w";
-    plaqueW.position.set(-21.78, 2.75, -5.55);
+    plaqueW.position.set(-21.76, 2.18, -5.55);
     plaqueW.rotation.y = -Math.PI / 2;
     targetGroup.add(plaqueW);
 
     const plaqueE = new Mesh(plaqueGeo, plaqueMat);
     plaqueE.name = "site-monolith-sign-e";
-    plaqueE.position.set(-21.12, 2.75, -5.55);
+    plaqueE.position.set(-21.14, 2.18, -5.55);
     plaqueE.rotation.y = Math.PI / 2;
     targetGroup.add(plaqueE);
   }

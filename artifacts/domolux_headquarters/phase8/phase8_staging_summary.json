@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-03T16:19:55.360Z",
+  "baselinePlanId": "p519ad6c344",
+  "baselineRevision": 3,
+  "baselineSha256": "471e0f2fb75f274a628665c1f3fa2464be12dde2c216bdf3a3ab96777af106e1",
+  "phase8PlanId": "pbf8eee7e88",
+  "phase8Revision": 2,
+  "phase8Sha256": "6a561f74f730ebd36fe8f5df08ccc5983cd47ce9d8bd58fd9fe6e0b796e9e8a2",
+  "viewerMetrics": {
+    "ok": true,
+    "planId": "pbf8eee7e88",
+    "revision": 2,
+    "backendVersion": "4.0.5",
+    "frontendVersion": "4.0.5",
+    "floor0Name": "Dental Clinic",
+    "defaultExplode": false,
+    "envelopeCount": 5,
+    "siteMeshCount": 10,
+    "totalTris": 50500
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "neonLogErrors": [],
+  "captures": [
+    "01_full_front_elevation.png",
+    "02_three_quarter_hero_daylight.png",
+    "03_plaza_eye_level_canopy_totem_vestibule.png",
+    "04_level1_dental_clinic_close.png",
+    "05_level2_positive_agency_close.png",
+    "06_level3_domolux_flagship_close.png",
+    "07_level4_law_firm_zero_pillars.png",
+    "08_atrium_spine_vertical_continuity.png",
+    "09_macro_curtainwall_and_3d_signage.png",
+    "10_rooftop_terrace_balustrades_and_crown.png",
+    "11_rear_and_side_360_elevation.png",
+    "12_twilight_illumination.png",
+    "13_level3_interior_preservation_cutaway.png",
+    "14_high_aerial_site_preservation.png"
+  ]
+}

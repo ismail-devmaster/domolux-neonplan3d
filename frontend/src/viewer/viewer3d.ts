@@ -1081,12 +1081,13 @@ export class FloorplanViewer {
   private syncPresentationLighting(): void {
     if (!this.presentationTier) return;
     const dim = this.style.dim ?? 0;
-    const eve = dim > 0.2 ? dim : 0;
-    this.renderer.toneMappingExposure = 1.15 - eve * 0.28;
+    const nightDim = this.nightFactor() * 0.72;
+    const eve = Math.max(dim > 0.2 ? dim : 0, nightDim);
+    this.renderer.toneMappingExposure = 1.15 - eve * 0.34;
     if (this.presKeyLight) this.presKeyLight.intensity = 1.45 * (1 - eve * 0.92);
-    if (this.presRimLight) this.presRimLight.intensity = 0.52 * (1 - eve * 0.72);
+    if (this.presRimLight) this.presRimLight.intensity = 0.52 * (1 - eve * 0.65);
     if (this.presHemiLight) this.presHemiLight.intensity = 0.72 * (1 - eve * 0.78);
-    const glowMul = eve > 0 ? 1.65 : 1.0;
+    const glowMul = eve > 0.08 ? 1.85 : 1.0;
     for (const fv of this.floors) {
       for (const gm of fv.archGlowMaterials ?? []) {
         gm.color.setScalar(glowMul);
@@ -2024,6 +2025,7 @@ export class FloorplanViewer {
     this.placeSky();
     this.placeRealSky();
     this.buildSunFx();
+    this.syncPresentationLighting();
     this.invalidate();
   }
 
@@ -2044,6 +2046,7 @@ export class FloorplanViewer {
     this.placeSky();
     this.placeRealSky();
     this.buildSunFx();
+    this.syncPresentationLighting();
     this.invalidate();
   }
 
