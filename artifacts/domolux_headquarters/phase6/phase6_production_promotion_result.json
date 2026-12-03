@@ -1,0 +1,38 @@
+{
+  "promoted_at": "2026-12-02T14:04:27.901Z",
+  "target": "http://192.168.100.92:8123",
+  "backup_id": "e521c5a4",
+  "backup_name": "Domolux Phase 6 Pre-Promotion 2026-12-02",
+  "source": {
+    "endpoint": "http://127.0.0.1:8125",
+    "plan_id": "pd5670f5a05",
+    "revision": 11,
+    "canonical_sha256": "256a1fd3f5a6fccc162b32fd881b360a5e680874c94ad44ff95ad1f5df418176"
+  },
+  "destination": {
+    "plan_id": "pb644b45f7d",
+    "plan_name": "FINAL DOMOLUX SIGNATURE COMMERCIAL HEADQUARTERS",
+    "previous_revision": 80,
+    "previous_v404_sha256": "f4689e08db78cd7bba93fc5610d15d92a1ae81340c06b6605bf9aac9c10dafc7",
+    "new_revision": 81,
+    "canonical_sha256": "256a1fd3f5a6fccc162b32fd881b360a5e680874c94ad44ff95ad1f5df418176",
+    "exact_source_parity": true,
+    "history_snapshots_count": 4,
+    "version": "4.0.4"
+  },
+  "protected_plans": {
+    "plans_count_before": 23,
+    "plans_count_after": 23,
+    "locate_plan": "p26e3877b1c",
+    "main": {
+      "revision": 2647,
+      "canonical_sha256": "e4a0c668676f06d83aa9628e385a2c6ab1a203f326d57b07886cdd7787034ee5",
+      "unchanged": true
+    },
+    "p26e3877b1c": {
+      "revision": 41,
+      "canonical_sha256": "0f0e65679932ada699c6ace896ae7d6086c7cc2ffa2755e5321b79d2125c796c",
+      "unchanged": true
+    }
+  }
+}

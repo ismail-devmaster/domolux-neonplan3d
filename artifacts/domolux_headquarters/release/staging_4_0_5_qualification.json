@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-03T15:52:08.848Z",
+  "uiState": {
+    "ok": true,
+    "planId": "p519ad6c344",
+    "revision": 3,
+    "backendVersion": "4.0.5",
+    "frontendVersion": "4.0.5",
+    "versionGap": null,
+    "effectiveLook": "cozy",
+    "landmarkSite": true,
+    "level3Items": 162
+  },
+  "texRequestsCount": 12,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "neonLogErrors": [],
+  "captures": [
+    "01_v405_cozy_reception_stairs_balustrades.png",
+    "02_v405_tech_lab_dev_iot_rack_wb.png",
+    "03_v405_ceo_command_art_and_lounge.png",
+    "04_v405_boardroom_table_cart_wb.png",
+    "05_v405_hospitality_espresso_and_rest_suite.png",
+    "06_v405_rest_suite_daybed_mirror_art.png",
+    "07_v405_phase6_landmark_exterior_rooftop.png"
+  ]
+}

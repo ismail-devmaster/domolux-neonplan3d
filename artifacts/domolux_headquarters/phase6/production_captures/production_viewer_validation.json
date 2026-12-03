@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-02T14:06:49.538Z",
+  "target": "http://192.168.100.92:8123",
+  "planId": "pb644b45f7d",
+  "liveState": {
+    "planId": "pb644b45f7d",
+    "revision": 81,
+    "backendVersion": "4.0.4",
+    "frontendVersion": "4.0.4",
+    "versionGap": null,
+    "presentationTier": true,
+    "landmarkSite": true,
+    "sunArc": "plot",
+    "packsCount": 105,
+    "phase24PackItems": 20,
+    "unresolvedSigAssets": [],
+    "siteRootChildren": 10,
+    "archEnvelopes": [
+      {
+        "name": "arch-envelope-floor_level_01_clinic",
+        "children": 5,
+        "visible": true
+      },
+      {
+        "name": "arch-envelope-floor_level_02_design",
+        "children": 4,
+        "visible": true
+      },
+      {
+        "name": "arch-envelope-floor_level_03_domolux",
+        "children": 8,
+        "visible": true
+      },
+      {
+        "name": "arch-envelope-floor_level_04_law",
+        "children": 3,
+        "visible": true
+      },
+      {
+        "name": "arch-envelope-floor_level_05_rooftop",
+        "children": 6,
+        "visible": true
+      }
+    ],
+    "floors": [
+      {
+        "id": "floor_level_01_clinic",
+        "name": "Medical Clinic",
+        "archetype": "clinic_travertine",
+        "rooms": 9,
+        "furn": 53
+      },
+      {
+        "id": "floor_level_02_design",
+        "name": "Positive Agency",
+        "archetype": "studio_timber_steel",
+        "rooms": 9,
+        "furn": 58
+      },
+      {
+        "id": "floor_level_03_domolux",
+        "name": "DOMOLUX",
+        "archetype": "domolux_monolith",
+        "rooms": 8,
+        "furn": 86
+      },
+      {
+        "id": "floor_level_04_law",
+        "name": "Law Firm",
+        "archetype": "law_colonnade",
+        "rooms": 9,
+        "furn": 56
+      },
+      {
+        "id": "floor_level_05_rooftop",
+        "name": "Terrace",
+        "archetype": "rooftop_sky_resort",
+        "rooms": 2,
+        "furn": 33
+      }
+    ],
+    "canvasSize": {
+      "w": 1340,
+      "h": 878
+    }
+  },
+  "reopenState": {
+    "planId": "pb644b45f7d",
+    "revision": 81,
+    "hasSite": true,
+    "envCount": 5
+  },
+  "textureResponsesCount": 24,
+  "uniqueTexturesServed200": [
+    "brass_brushed_diffuse.png",
+    "brass_brushed_normal.png",
+    "brass_brushed_roughness.png",
+    "calacatta_diffuse.png",
+    "calacatta_normal.png",
+    "calacatta_roughness.png",
+    "oak_smoked_diffuse.png",
+    "oak_smoked_normal.png",
+    "oak_smoked_roughness.png",
+    "walnut_diffuse.png",
+    "walnut_normal.png",
+    "walnut_roughness.png"
+  ],
+  "failedRequests": [
+    {
+      "url": "http://192.168.100.92:8123/static/images/domolux_dark.png",
+      "status": 404
+    },
+    {
+      "url": "http://192.168.100.92:8123/static/icons/favicon.ico",
+      "status": 404
+    },
+    {
+      "url": "http://192.168.100.92:8123/static/images/domolux.png",
+      "status": 404
+    },
+    {
+      "url": "http://192.168.100.92:8123/static/images/domolux_dark.png",
+      "status": 404
+    },
+    {
+      "url": "http://192.168.100.92:8123/static/images/domolux.png",
+      "status": 404
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "haNeonplanLogLines": []
+}

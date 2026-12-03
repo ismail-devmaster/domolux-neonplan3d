@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-02T15:07:37.695Z",
+  "telemetry": {
+    "ok": true,
+    "planId": "p519ad6c344",
+    "revision": 3,
+    "backendVersion": "4.0.4",
+    "frontendVersion": "4.0.4",
+    "effectiveLook": "cozy",
+    "level3Items": 162,
+    "hasViewer": true,
+    "siteRootChildren": null,
+    "archEnvelopes": null
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "shotsCaptured": 12
+}

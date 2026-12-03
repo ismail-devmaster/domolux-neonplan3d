@@ -402,7 +402,7 @@ function cornerSofa(b: Builder, w: number, d: number, h: number, u: boolean): vo
   }
 }
 
-function bed(b: Builder, w: number, d: number, h: number): void {
+function bed(b: Builder, w: number, d: number, h: number, variant: string | null = null): void {
   const z0 = -d / 2;
   const z1 = d / 2;
   const x0 = -w / 2;
@@ -422,6 +422,10 @@ function bed(b: Builder, w: number, d: number, h: number): void {
   for (let i = 1; i < channels; i++) {
     const cx = x0 - 0.04 + ((w + 0.08) / channels) * i;
     b.seg(cx, 0.08, z0 + headD + 0.002, cx, h - 0.02, z0 + headD + 0.002, EDGE_FAINT);
+  }
+  if (variant === "daybed") {
+    // Architectural side backrest rail along -x edge for compact daybed styling
+    b.pad(x0, x0 + 0.075, 0.06, h * 0.88, z0 + headD, z1, C.fabric, C.fabricTop, 0.025, EDGE_FURN);
   }
 
   // Deep luxury mattress with taped piping rim
@@ -472,7 +476,28 @@ function chair(b: Builder, w: number, d: number, h: number): void {
   b.pad(-w / 2 + 0.05, w / 2 - 0.05, seat + 0.06, h - 0.04, -d / 2 + 0.02, -d / 2 + 0.05, C.cushion, C.cushion, 0.015);
 }
 
-function table(b: Builder, w: number, d: number, h: number): void {
+function table(b: Builder, w: number, d: number, h: number, variant: string | null = null): void {
+  if (variant === "service_cart") {
+    // Sleek hospitality / coffee service trolley on swivel casters with brushed metal rails and dual trays
+    const ins = 0.05;
+    for (const sx of [-1, 1]) {
+      for (const sz of [-1, 1]) {
+        const lx = sx * (w / 2 - ins);
+        const lz = sz * (d / 2 - ins);
+        b.cyl(lx, lz, 0.024, 0, 0.05, C.dark, C.dark, 8);
+        b.box(lx - 0.015, lx + 0.015, 0.05, h + 0.08, lz - 0.015, lz + 0.015, C.metal, C.metal, EDGE_FAINT);
+      }
+    }
+    b.box(-w / 2 + 0.02, w / 2 - 0.02, h * 0.34, h * 0.34 + 0.024, -d / 2 + 0.02, d / 2 - 0.02, C.wood, C.woodTop, EDGE_FURN);
+    b.box(-w / 2 + 0.02, w / 2 - 0.02, h - 0.025, h, -d / 2 + 0.02, d / 2 - 0.02, C.wood, C.woodTop, EDGE_FURN);
+    b.box(w / 2 - ins - 0.015, w / 2 - ins + 0.015, h + 0.07, h + 0.09, -d / 2 + ins, d / 2 - ins, C.metal, C.metal, EDGE_FAINT);
+    // Thermal carafe + mug tray on top deck
+    b.cyl(-w * 0.16, 0, 0.07, h, h + 0.24, C.metal, C.dark, 12, EDGE_FAINT);
+    b.box(0.04, w * 0.28, h, h + 0.016, -0.14, 0.14, C.whiteTop, C.whiteTop, EDGE_FAINT);
+    for (const mz of [-0.06, 0.06]) b.cyl(w * 0.16, mz, 0.038, h + 0.016, h + 0.1, C.white, C.dark, 10);
+    return;
+  }
+
   // Sculptural faceted bridge/trestle legs with brushed metal tie-rod stretcher
   const legT = 0.07;
   const legH = h - 0.05;
@@ -496,22 +521,80 @@ function table(b: Builder, w: number, d: number, h: number): void {
 
   // Reverse-beveled luxury tabletop slab
   b.loft([-w / 2 + 0.02, w / 2 - 0.02, -d / 2 + 0.02, d / 2 - 0.02], [-w / 2, w / 2, -d / 2, d / 2], legH + 0.015, h, C.wood, C.woodTop, EDGE_GLOW);
+
+  if (variant === "boardroom") {
+    // Integrated linear brushed metal power/AV hub spine + tabletop smart-home control tablet dock
+    const hubW = Math.min(w * 0.56, 2.2);
+    b.box(-hubW / 2, hubW / 2, h, h + 0.008, -0.07, 0.07, C.metal, C.dark, EDGE_FAINT);
+    b.loft([-0.14, 0.14, d * 0.14, d * 0.28], [-0.14, 0.14, d * 0.14, d * 0.18], h, h + 0.08, C.dark, C.accent, EDGE_GLOW);
+  } else if (variant === "iot_bench") {
+    // ESD anti-static work mat, rear instrumentation riser rail, PDU strip, oscilloscope & sensor rig
+    b.box(-w * 0.44, w * 0.44, h, h + 0.006, -d * 0.22, d * 0.42, C.dark, C.dark, EDGE_FAINT);
+    // Raised steel equipment backrail & upper test shelf
+    for (const sx of [-0.42, 0.42]) {
+      b.box(w * sx - 0.02, w * sx + 0.02, h, h + 0.48, -d * 0.44, -d * 0.39, C.metal, C.metal);
+    }
+    b.box(-w * 0.44, w * 0.44, h + 0.36, h + 0.39, -d * 0.46, -d * 0.22, C.body, C.bodyTop, EDGE_FURN);
+    // Power distribution strip along riser
+    b.box(-w * 0.4, w * 0.4, h + 0.04, h + 0.1, -d * 0.42, -d * 0.36, C.metal, C.dark, EDGE_GLOW);
+    // Test instruments on riser shelf (bench power supply, oscilloscope, Zigbee test bridge)
+    b.box(-w * 0.36, -w * 0.14, h + 0.39, h + 0.54, -d * 0.42, -d * 0.25, C.white, C.whiteTop, EDGE_FURN);
+    b.box(-w * 0.34, -w * 0.18, h + 0.42, h + 0.51, -d * 0.25, -d * 0.242, C.accent, C.accent);
+    b.box(-w * 0.05, w * 0.18, h + 0.39, h + 0.56, -d * 0.43, -d * 0.24, C.dark, C.dark, EDGE_GLOW);
+    b.box(w * 0.22, w * 0.38, h + 0.39, h + 0.46, -d * 0.41, -d * 0.26, C.metal, C.metal, EDGE_FAINT);
+    // Worksurface hardware kit + soldering dock + tester controller
+    b.box(-w * 0.32, -w * 0.08, h + 0.006, h + 0.045, -d * 0.08, d * 0.12, C.body, C.accent, EDGE_FAINT);
+    b.box(w * 0.12, w * 0.32, h + 0.006, h + 0.06, -d * 0.12, d * 0.08, C.metal, C.dark, EDGE_FAINT);
+  }
 }
 
-function desk(b: Builder, w: number, d: number, h: number): void {
+function desk(b: Builder, w: number, d: number, h: number, variant: string | null = null): void {
   const x0 = -w / 2;
   const x1 = w / 2;
+
+  if (variant === "reception") {
+    // Bespoke architectural stone-and-walnut concierge desk with warm toe-kick and overhanging front counter brow
+    b.box(x0 + 0.04, x1 - 0.04, 0, 0.07, -d / 2 + 0.04, d / 2 - 0.04, C.dark, C.dark, EDGE_GLOW);
+    b.box(x0, x1, 0.07, h - 0.04, -d / 2 + 0.02, d / 2 - 0.08, C.wood, C.woodTop, EDGE_FURN);
+    b.box(x0 + 0.08, x1 - 0.08, 0.12, h - 0.1, d / 2 - 0.08, d / 2, C.front, C.frontTop, EDGE_FURN);
+    // Overhanging transaction marble waterfall cap
+    b.pad(x0 - 0.02, x1 + 0.02, h - 0.04, h, -d / 2, d / 2 + 0.04, C.whiteTop, C.whiteTop, 0.015, EDGE_FURN);
+    // Lower working desk leaf & slim concierge monitor
+    b.box(x0 + 0.15, x1 - 0.15, 0.72, 0.75, -d / 2 + 0.02, -d / 2 + 0.45, C.woodTop, C.woodTop, EDGE_FAINT);
+    b.box(-0.28, 0.28, 0.82, 1.15, -d / 2 + 0.14, -d / 2 + 0.17, C.dark, C.dark, EDGE_GLOW);
+    return;
+  }
 
   // Floating chamfered executive worktop with shadow reveal
   b.box(x0 + 0.04, x1 - 0.04, h - 0.05, h - 0.035, -d / 2 + 0.04, d / 2 - 0.04, C.dark, C.dark);
   b.pad(x0, x1, h - 0.035, h, -d / 2, d / 2, C.wood, C.woodTop, 0.015, EDGE_FURN);
 
-  // Inset leather desk pad blotter
+  // Inset leather desk pad blotter + mechanical keyboard + mouse
   b.pad(x0 + 0.18, x1 - 0.38, h, h + 0.004, -d / 2 + 0.08, d / 2 - 0.06, C.dark, C.dark, 0.008, EDGE_FAINT);
+  b.box(-0.22, 0.14, h + 0.004, h + 0.018, d * 0.12, d * 0.28, C.metal, C.dark, EDGE_FAINT);
+  b.pad(0.18, 0.25, h + 0.004, h + 0.022, d * 0.14, d * 0.24, C.dark, C.dark, 0.008);
 
   // Architectural sled leg frame in brushed metal on left
   b.box(x0 + 0.04, x0 + 0.07, 0, h - 0.05, -d / 2 + 0.06, d / 2 - 0.06, C.metal, C.metal, EDGE_FURN);
   b.box(x0 + 0.02, x0 + 0.09, 0, 0.015, -d / 2 + 0.04, d / 2 - 0.04, C.metal);
+
+  if (variant === "dev_dual") {
+    // Open twin-leg developer frame + dual 27-inch ergonomic displays on twin arms + cantilevered task lamp
+    b.box(x1 - 0.07, x1 - 0.04, 0, h - 0.05, -d / 2 + 0.06, d / 2 - 0.06, C.metal, C.metal, EDGE_FURN);
+    b.box(x1 - 0.09, x1 - 0.02, 0, 0.015, -d / 2 + 0.04, d / 2 - 0.04, C.metal);
+    const mw = Math.min(0.56, w * 0.38);
+    const mh = mw * 0.58;
+    const gap = 0.03;
+    b.cyl(0, -d / 2 + 0.11, 0.035, h, h + 0.22, C.metal, C.metal, 10);
+    for (const sx of [-1, 1]) {
+      const mx = sx * (mw / 2 + gap / 2);
+      b.box(mx - mw / 2, mx + mw / 2, h + 0.16, h + 0.16 + mh, -d / 2 + 0.14, -d / 2 + 0.165, C.dark, C.dark, EDGE_GLOW);
+    }
+    // Slim developer desk lamp + mini workstation dock
+    b.cyl(x1 - 0.18, -d / 2 + 0.14, 0.014, h, h + 0.42, C.metal, C.metal, 8);
+    b.box(x1 - 0.28, x1 - 0.14, h + 0.41, h + 0.43, -d / 2 + 0.12, -d / 2 + 0.18, C.dark, C.accent, EDGE_GLOW);
+    return;
+  }
 
   // Asymmetric suspended pedestal credenza with fluted drawers on right
   const dw = Math.min(0.44, w * 0.32);
@@ -529,6 +612,19 @@ function desk(b: Builder, w: number, d: number, h: number): void {
   // Brushed metal cable pass hatch with flip cover
   b.box(-0.15, 0.15, h, h + 0.003, -d / 2 + 0.05, -d / 2 + 0.09, C.metal, C.metal, EDGE_FAINT);
 
+  if (variant === "ceo_command") {
+    // Dual ultrawide executive displays + docked architectural smart-home control tablet
+    const mw = Math.min(0.62, w * 0.34);
+    const mh = mw * 0.56;
+    b.cyl(-0.12, -d / 2 + 0.12, 0.04, h, h + 0.22, C.metal, C.metal, 10);
+    for (const sx of [-1, 1]) {
+      const mx = -0.12 + sx * (mw / 2 + 0.02);
+      b.box(mx - mw / 2, mx + mw / 2, h + 0.15, h + 0.15 + mh, -d / 2 + 0.14, -d / 2 + 0.165, C.dark, C.dark, EDGE_GLOW);
+    }
+    b.loft([x1 - 0.36, x1 - 0.12, 0.02, 0.18], [x1 - 0.36, x1 - 0.12, 0.02, 0.08], h, h + 0.09, C.dark, C.accent, EDGE_GLOW);
+    return;
+  }
+
   // Ultra-thin curved 4K display on articulated aluminum monitor arm
   const screenW = Math.min(0.72, w * 0.55);
   const screenH = screenW * 0.52;
@@ -541,7 +637,42 @@ function desk(b: Builder, w: number, d: number, h: number): void {
   b.seg(-screenW / 2, h + 0.14, -d / 2 + 0.156, screenW / 2, h + 0.14, -d / 2 + 0.156, EDGE_FAINT);
 }
 
-function cabinet(b: Builder, w: number, d: number, h: number, doors: number, handleY: number | null = null, horizontal = false): void {
+function cabinet(b: Builder, w: number, d: number, h: number, doors: number, handleY: number | null = null, horizontal = false, variant: string | null = null): void {
+  if (variant === "server_rack") {
+    // 19-inch matte obsidian enterprise network & Home Assistant control rack with U-blades & status LEDs
+    b.box(-w / 2, w / 2, 0, h, -d / 2, d / 2 - 0.02, C.dark, C.metal, EDGE_FURN);
+    // Framed perforated tinted front enclosure
+    const zf = d / 2 - 0.02;
+    b.box(-w / 2, -w / 2 + 0.04, 0.04, h - 0.04, zf, d / 2, C.metal, C.metal);
+    b.box(w / 2 - 0.04, w / 2, 0.04, h - 0.04, zf, d / 2, C.metal, C.metal);
+    // Stacked rackmount 2U/1U servers & patch switches with telemetry LEDs
+    const slots = Math.max(4, Math.floor((h - 0.16) / 0.18));
+    const sh = (h - 0.16) / slots;
+    for (let i = 0; i < slots; i++) {
+      const y0 = 0.08 + i * sh + 0.015;
+      const y1 = y0 + sh - 0.03;
+      b.box(-w / 2 + 0.05, w / 2 - 0.05, y0, y1, zf - 0.005, zf + 0.01, i % 2 === 0 ? C.body : C.metal, C.dark, EDGE_FAINT);
+      b.box(w / 2 - 0.16, w / 2 - 0.08, (y0 + y1) / 2 - 0.01, (y0 + y1) / 2 + 0.01, zf + 0.01, zf + 0.014, C.accent, C.accent, EDGE_GLOW);
+    }
+    return;
+  }
+  if (variant === "smart_locker") {
+    // Architectural vertical smart storage locker bank with ventilated reveals and access keypads
+    b.box(-w / 2 + 0.02, w / 2 - 0.02, 0, 0.06, -d / 2 + 0.02, d / 2 - 0.04, C.dark, C.dark);
+    b.box(-w / 2, w / 2, 0.06, h, -d / 2, d / 2 - 0.02, C.wood, C.woodTop, EDGE_FURN);
+    const cols = Math.max(2, Math.round(w / 0.4));
+    const cw = w / cols;
+    const z = d / 2 - 0.02;
+    for (let c = 0; c < cols; c++) {
+      const cx0 = -w / 2 + c * cw + 0.01;
+      const cx1 = cx0 + cw - 0.02;
+      for (const [ry0, ry1] of [[0.07, h * 0.5], [h * 0.51, h - 0.02]]) {
+        b.box(cx0, cx1, ry0, ry1, z, z + 0.012, C.front, C.frontTop, EDGE_FAINT);
+        b.box(cx1 - 0.05, cx1 - 0.02, (ry0 + ry1) / 2 - 0.03, (ry0 + ry1) / 2 + 0.03, z + 0.012, z + 0.018, C.metal, C.accent);
+      }
+    }
+    return;
+  }
   // Recessed architectural dark shadow kick-plinth
   b.box(-w / 2 + 0.03, w / 2 - 0.03, 0, 0.06, -d / 2 + 0.03, d / 2 - 0.05, C.dark, C.dark);
   // Main carcass with shadow perimeter
@@ -603,7 +734,7 @@ function shelf(b: Builder, w: number, d: number, h: number): void {
   }
 }
 
-function kitchen(b: Builder, w: number, d: number, h: number): void {
+function kitchen(b: Builder, w: number, d: number, h: number, variant: string | null = null): void {
   const doors = Math.max(1, Math.round(w / 0.6));
   // Recessed dark toe-kick plinth
   b.box(-w / 2 + 0.02, w / 2 - 0.02, 0, 0.08, -d / 2 + 0.02, d / 2 - 0.07, C.dark, C.dark);
@@ -619,6 +750,23 @@ function kitchen(b: Builder, w: number, d: number, h: number): void {
   b.box(-w / 2, w / 2, h - 0.04, h, -d / 2, d / 2, worktop(), worktop(), EDGE_FURN);
   // Rear upstand splash lip
   b.box(-w / 2, w / 2, h, h + 0.04, -d / 2, -d / 2 + 0.02, worktop(), worktop(), EDGE_FAINT);
+
+  if (variant === "espresso") {
+    // Specialty dual-group brushed stainless espresso machine + burr grinder + porcelain cup tray
+    const ew = Math.min(0.68, w * 0.42);
+    const ex = -w * 0.14;
+    b.box(ex - ew / 2, ex + ew / 2, h, h + 0.38, -d * 0.34, d * 0.14, C.metal, C.metal, EDGE_FURN);
+    b.box(ex - ew * 0.44, ex + ew * 0.44, h + 0.02, h + 0.24, d * 0.14, d * 0.24, C.dark, C.dark);
+    for (const gx of [-ew * 0.22, ew * 0.22]) {
+      b.cyl(ex + gx, d * 0.22, 0.036, h + 0.22, h + 0.26, C.metal, C.metal, 10);
+      b.cyl(ex + gx, d * 0.22, 0.032, h + 0.04, h + 0.11, C.white, C.whiteTop, 10);
+    }
+    // Conical burr grinder beside espresso machine
+    b.box(ex + ew / 2 + 0.08, ex + ew / 2 + 0.24, h, h + 0.26, -d * 0.2, d * 0.06, C.dark, C.metal, EDGE_FAINT);
+    b.cyl(ex + ew / 2 + 0.16, -d * 0.07, 0.075, h + 0.26, h + 0.44, C.glass, C.dark, 12);
+    // Porcelain cup stack
+    for (const cx of [-w * 0.38, -w * 0.31]) b.cyl(cx, d * 0.05, 0.04, h, h + 0.09, C.white, C.whiteTop, 10);
+  }
 }
 
 /** A built-in worktop's slab: light like a front, or the placed item's wood finish (#1175). */
@@ -1522,18 +1670,18 @@ function stairsU(b: Builder, w: number, d: number, h: number): void {
   const zr = zl - 0.03;
   const last = Math.max(1, steps2 - 4);
 
-  b.seg(ra, rise + rail, d / 2 - run / 2, ra, yl + rail, zr, EDGE_GLOW);
-  b.seg(ra, yl + rail, zr, rb, yl + rail, zr, EDGE_GLOW);
-  b.seg(rb, yl + rail, zr, rb, rise * (k + last) + rail, zl + run * (last - 0.5), EDGE_GLOW);
+  b.box(ra - 0.012, ra + 0.012, rise + rail - 0.025, rise + rail, d / 2 - run / 2, zr, C.metal, C.metal, EDGE_FAINT);
+  b.box(ra, rb, yl + rail - 0.025, yl + rail, zr - 0.012, zr + 0.012, C.metal, C.metal, EDGE_FAINT);
+  b.box(rb - 0.012, rb + 0.012, yl + rail - 0.025, rise * (k + last) + rail, zr, zl + run * (last - 0.5), C.metal, C.metal, EDGE_FAINT);
 
   for (let i = 0; i < steps1; i += 3) {
     const z = d / 2 - run * (i + 0.5);
-    b.seg(ra, rise * (i + 1), z, ra, rise * (i + 1) + rail, z, EDGE_FAINT);
+    b.box(ra - 0.01, ra + 0.01, rise * (i + 1), rise * (i + 1) + rail, z - 0.01, z + 0.01, C.metal, C.metal);
   }
-  for (const x of [ra, rb]) b.seg(x, yl, zr, x, yl + rail, zr, EDGE_FAINT);
+  for (const x of [ra, rb]) b.box(x - 0.012, x + 0.012, yl, yl + rail, zr - 0.012, zr + 0.012, C.metal, C.metal);
   for (let j = 2; j < last; j += 3) {
     const z = zl + run * (j + 0.5);
-    b.seg(rb, rise * (k + 1 + j), z, rb, rise * (k + 1 + j) + rail, z, EDGE_FAINT);
+    b.box(rb - 0.01, rb + 0.01, rise * (k + 1 + j), rise * (k + 1 + j) + rail, z - 0.01, z + 0.01, C.metal, C.metal);
   }
 }
 
@@ -1903,10 +2051,46 @@ function coffeeTable(b: Builder, w: number, d: number, h: number): void {
   b.loft([-w / 2 + 0.02, w / 2 - 0.02, -d / 2 + 0.02, d / 2 - 0.02], [-w / 2, w / 2, -d / 2, d / 2], sledH + 0.012, h, C.whiteTop, C.whiteTop, EDGE_GLOW);
 }
 
-function tvWall(b: Builder, w: number, d: number, h: number): void {
-  // Gallery Art Frame OLED TV with chamfered anodized bezel & floating acoustic soundbar
-  const y0 = 1.3 - h / 2;
+function tvWall(b: Builder, w: number, d: number, h: number, variant: string | null = null): void {
+  const y0 = Math.max(0.25, 1.3 - h / 2);
 
+  if (variant === "whiteboard") {
+    // Glass architectural Kanban / sprint whiteboard on standoffs with marker tray & sticky-note cards
+    b.box(-w / 2 - 0.015, w / 2 + 0.015, y0 - 0.015, y0 + h + 0.015, -d / 2, -d / 2 + 0.015, C.metal, C.metal, EDGE_FAINT);
+    b.box(-w / 2, w / 2, y0, y0 + h, -d / 2 + 0.015, d / 2, C.front, C.frontTop, EDGE_FURN);
+    b.box(-w * 0.42, w * 0.42, y0 - 0.04, y0, -d / 2 + 0.015, d / 2 + 0.03, C.metal, C.metal, EDGE_FAINT);
+    // Colored sprint sticky-note blocks
+    const notes: [number, number, number][] = [[-w * 0.3, y0 + h * 0.65, 0xe8b84b], [-w * 0.14, y0 + h * 0.65, 0x5aa897], [w * 0.02, y0 + h * 0.65, 0xd96b43], [-w * 0.3, y0 + h * 0.42, 0x6f8ec9], [-w * 0.14, y0 + h * 0.42, 0xe8b84b]];
+    for (const [nx, ny, nc] of notes) b.box(nx, nx + 0.11, ny, ny + 0.11, d / 2, d / 2 + 0.005, nc, nc);
+    return;
+  }
+  if (variant === "pegboard") {
+    // Matte charcoal perforated hardware/IoT board with upper parts tray & mounted relay/tool modules
+    b.box(-w / 2, w / 2, y0, y0 + h, -d / 2, d / 2 - 0.01, C.dark, C.dark, EDGE_FURN);
+    b.box(-w * 0.46, w * 0.46, y0 + h - 0.05, y0 + h - 0.02, d / 2 - 0.01, d / 2 + 0.06, C.wood, C.woodTop, EDGE_FAINT);
+    for (let i = 0; i < 4; i++) {
+      const px = -w * 0.34 + i * (w * 0.22);
+      b.box(px - 0.06, px + 0.06, y0 + h * 0.48, y0 + h * 0.72, d / 2 - 0.01, d / 2 + 0.02, i % 2 ? C.metal : C.accent, C.body, EDGE_FAINT);
+      b.box(px - 0.04, px + 0.04, y0 + h * 0.18, y0 + h * 0.36, d / 2 - 0.01, d / 2 + 0.025, C.body, C.metal);
+    }
+    return;
+  }
+  if (variant === "art") {
+    // Architectural shadowbox framed canvas with warm linen mat & geometric relief insert
+    b.box(-w / 2 - 0.025, w / 2 + 0.025, y0 - 0.025, y0 + h + 0.025, -d / 2, d / 2 - 0.005, C.wood, C.woodTop, EDGE_FURN);
+    b.box(-w / 2, w / 2, y0, y0 + h, -d / 2 + 0.005, d / 2 - 0.002, C.whiteTop, C.whiteTop, EDGE_FAINT);
+    b.box(-w * 0.36, w * 0.36, y0 + h * 0.14, y0 + h * 0.86, d / 2 - 0.002, d / 2 + 0.006, C.fabric, C.cushion, EDGE_FAINT);
+    b.box(-w * 0.18, w * 0.24, y0 + h * 0.34, y0 + h * 0.72, d / 2 + 0.006, d / 2 + 0.014, C.metal, C.woodTop);
+    return;
+  }
+  if (variant === "mirror") {
+    // Full-length / vanity perimeter wall mirror in brushed metal frame with gentle backing reveal
+    b.box(-w / 2 - 0.015, w / 2 + 0.015, y0 - 0.015, y0 + h + 0.015, -d / 2, d / 2 - 0.008, C.metal, C.metal, EDGE_FURN);
+    b.box(-w / 2, w / 2, y0, y0 + h, d / 2 - 0.008, d / 2, C.glass, C.glass, EDGE_GLOW);
+    return;
+  }
+
+  // Gallery Art Frame OLED TV with chamfered anodized bezel & floating acoustic soundbar
   // Ultra-shallow recessed wall mounting bracket
   b.box(-0.16, 0.16, y0 + h * 0.35, y0 + h * 0.65, -d / 2, -d / 2 + 0.015, C.metal);
 
@@ -2324,7 +2508,7 @@ function builtInScreen(f: Furniture, w: number, d: number, h: number, floor?: Fl
     const th = tw * 0.56;
     return { x0: -tw / 2 + 0.02, x1: tw / 2 - 0.02, y0: h + 0.12, y1: h + 0.08 + th, z: -d / 2 + 0.165 };
   }
-  if (f.type === "tv_wall") {
+  if (f.type === "tv_wall" && !f.variant) {
     const y0 = 1.3 - h / 2;
     return { x0: -w / 2 + 0.02, x1: w / 2 - 0.02, y0: y0 + 0.02, y1: y0 + h - 0.02, z: d / 2 + 0.003 };
   }
@@ -2482,16 +2666,16 @@ function buildModel(buf: GeoBuffer, lines: LineBuffer, shadow: GeoBuffer, f: Fur
       cornerSofa(b, w, d, h, true);
       break;
     case "bed":
-      bed(b, w, d, h);
+      bed(b, w, d, h, f.variant ?? null);
       break;
     case "chair":
       chair(b, w, d, h);
       break;
     case "table":
-      table(b, w, d, h);
+      table(b, w, d, h, f.variant ?? null);
       break;
     case "desk":
-      desk(b, w, d, h);
+      desk(b, w, d, h, f.variant ?? null);
       break;
     case "nightstand":
       cabinet(b, w, d, h, 1, h * 0.72, true);
@@ -2504,7 +2688,7 @@ function buildModel(buf: GeoBuffer, lines: LineBuffer, shadow: GeoBuffer, f: Fur
       shelf(b, w, d, h);
       break;
     case "kitchen":
-      kitchen(b, w, d, h);
+      kitchen(b, w, d, h, f.variant ?? null);
       break;
     case "fridge":
       fridge(b, w, d, h);
@@ -2595,7 +2779,7 @@ function buildModel(buf: GeoBuffer, lines: LineBuffer, shadow: GeoBuffer, f: Fur
       dresser(b, w, d, h);
       break;
     case "tall_cabinet":
-      cabinet(b, w, d, h, 1, h * 0.5);
+      cabinet(b, w, d, h, 1, h * 0.5, false, f.variant ?? null);
       break;
     case "coat_rack":
       coatRack(b, w, d, h);
@@ -2647,7 +2831,7 @@ function buildModel(buf: GeoBuffer, lines: LineBuffer, shadow: GeoBuffer, f: Fur
       coffeeTable(b, w, d, h);
       break;
     case "tv_wall":
-      tvWall(b, w, d, h);
+      tvWall(b, w, d, h, f.variant ?? null);
       return;
     case "neon_sign": {
       // hangs on the wall at its own height: no shadow on the floor

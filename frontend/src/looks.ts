@@ -255,3 +255,12 @@ export function resolveStyle(i: StyleInputs): string {
   const night = valid(i.night);
   return evening || night ? byPhase(own, evening, night, i.plan) : own;
 }
+
+/** Resolve the effective panel look: landmarks with presentation_tier default to natural "cozy" until overridden. */
+export function resolvePanelTheme(
+  hasThemePref: boolean,
+  savedTheme: string,
+  settings?: { presentation_tier?: boolean | null; landmark_site?: boolean | null } | null,
+): string {
+  return !hasThemePref && settings?.presentation_tier && settings?.landmark_site ? "cozy" : savedTheme;
+}

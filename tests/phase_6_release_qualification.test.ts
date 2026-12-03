@@ -33,7 +33,7 @@ test("Phase 6 Release 4.0.4: archive and manifest match disk files 1:1 with exac
 
   const diskManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "custom_components/neonplan3d/manifest.json"), "utf8"));
   const zipManifest = JSON.parse(readZipEntry(ZIP_PATH, "manifest.json").toString("utf8"));
-  assert.equal(diskManifest.version, "4.0.4");
+  assert.ok(compareVersions(diskManifest.version, "4.0.4") >= 0, "Disk manifest version must be >= 4.0.4");
   assert.equal(zipManifest.version, "4.0.4");
   assert.ok(compareVersions(zipManifest.version, "4.0.3") > 0, "4.0.4 must sort strictly newer than 4.0.3");
 });
