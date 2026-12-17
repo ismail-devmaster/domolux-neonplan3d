@@ -27,6 +27,8 @@ import { pinKey } from "./pin-key.ts";
 import { PresentationMaterialRegistry } from "./presentation-materials.ts";
 import { buildLandmarkSiteGroup } from "./landmark-site.ts";
 import { buildFloorFacadeEnvelope } from "./facade-envelopes.ts";
+import { buildDomoluxExteriorShell, type DomoluxExteriorShellHandle } from "../presentation/domoluxExteriorShell.ts";
+import { createGoldenHourEnvironment, type GoldenHourEnvResult } from "../presentation/domoluxEnvironment.ts";
 export { getTextureBasePath, setTextureBasePath } from "./texture-loader.ts";
 // the walk through the house at eye height (lives with the viewer it drives)
 export type { WalkState } from "./walk.ts";
@@ -92,6 +94,8 @@ export type WallMode = "auto" | "cut";
 export interface ViewerOptions {
   /** Architectural presentation tier: PBR materials, ACES tone mapping, physically balanced lighting. */
   presentationTier?: boolean;
+  /** Show closed Grade-A exterior showcase shell in All floors mode when supported (default true). */
+  exteriorShell?: boolean;
   quality?: Quality;
   /** Zoom style (test): how far the blend from the far look to the near style has come (0–1), for the page's background. */
   onMorph?: (m: number) => void;
@@ -664,6 +668,10 @@ export class FloorplanViewer {
   private roomId: string | null = null;
   private wallMode: WallMode = "auto";
   private explode: boolean;
+  private exteriorShellEnabled = true;
+  private walkingActive = false;
+  private exteriorShellHandle: DomoluxExteriorShellHandle | null = null;
+  private goldenHourEnv: GoldenHourEnvResult | null = null;
   private frame = 0;
   private lastFrame = 0;
   /** "Auto" on the full level: frame times while the view is turned, until it is decided (#952). */
@@ -861,6 +869,7 @@ export class FloorplanViewer {
     this.host = host;
     this.options = options;
     this.explode = options.explode ?? true;
+    this.exteriorShellEnabled = options.exteriorShell ?? true;
     this.presentationTier = options.presentationTier ?? false;
     this.renderer = this.makeRenderer(options.quality ?? "auto");
     this.applyPresentationTier();
@@ -1036,10 +1045,14 @@ export class FloorplanViewer {
     this.renderer.shadowMap.type = PCFSoftShadowMap;
     if (this.presentationTier) {
       this.renderer.toneMapping = ACESFilmicToneMapping;
+      if (!this.goldenHourEnv && this.building?.settings?.landmark_site) {
+        this.goldenHourEnv = createGoldenHourEnvironment(this.renderer);
+      }
+      this.scene.environment = this.goldenHourEnv?.envMap ?? null;
       if (!this.presKeyLight) {
-        this.presKeyLight = new DirectionalLight(0xfff5e8, 1.45);
-        this.presKeyLight.position.set(28, 42, 22);
-        this.presKeyLight.target.position.set(-3, 0, 1);
+        this.presKeyLight = new DirectionalLight(0xffd9a8, 1.85);
+        this.presKeyLight.position.set(36, 26, 26);
+        this.presKeyLight.target.position.set(-3, 4, 1);
         this.presKeyLight.castShadow = true;
         this.presKeyLight.shadow.mapSize.set(2048, 2048);
         this.presKeyLight.shadow.camera.near = 4;
@@ -1048,17 +1061,18 @@ export class FloorplanViewer {
         this.presKeyLight.shadow.camera.right = 54;
         this.presKeyLight.shadow.camera.top = 54;
         this.presKeyLight.shadow.camera.bottom = -54;
-        this.presKeyLight.shadow.bias = -0.0006;
+        this.presKeyLight.shadow.bias = -0.0005;
+        this.presKeyLight.shadow.normalBias = 0.025;
         this.scene.add(this.presKeyLight, this.presKeyLight.target);
       }
       if (!this.presRimLight) {
-        this.presRimLight = new DirectionalLight(0xd2e3ff, 0.52);
+        this.presRimLight = new DirectionalLight(0x9ec5fe, 0.65);
         this.presRimLight.position.set(-28, 24, -24);
-        this.presRimLight.target.position.set(-3, 4, 1);
+        this.presRimLight.target.position.set(-3, 5, 1);
         this.scene.add(this.presRimLight, this.presRimLight.target);
       }
       if (!this.presHemiLight) {
-        this.presHemiLight = new HemisphereLight(0xfff8f0, 0x263142, 0.72);
+        this.presHemiLight = new HemisphereLight(0xa9cfff, 0x524438, 0.88);
         this.scene.add(this.presHemiLight);
       }
       this.presKeyLight.visible = true;
@@ -1067,6 +1081,7 @@ export class FloorplanViewer {
       this.presHemiLight.visible = true;
       this.syncPresentationLighting();
     } else {
+      this.scene.environment = null;
       this.renderer.toneMapping = NoToneMapping;
       this.renderer.toneMappingExposure = 1.0;
       if (this.presKeyLight) {
@@ -1083,10 +1098,11 @@ export class FloorplanViewer {
     const dim = this.style.dim ?? 0;
     const nightDim = this.nightFactor() * 0.72;
     const eve = Math.max(dim > 0.2 ? dim : 0, nightDim);
-    this.renderer.toneMappingExposure = 1.15 - eve * 0.34;
-    if (this.presKeyLight) this.presKeyLight.intensity = 1.45 * (1 - eve * 0.92);
-    if (this.presRimLight) this.presRimLight.intensity = 0.52 * (1 - eve * 0.65);
-    if (this.presHemiLight) this.presHemiLight.intensity = 0.72 * (1 - eve * 0.78);
+    this.renderer.toneMappingExposure = 1.15 - eve * 0.3;
+    if (this.presKeyLight) this.presKeyLight.intensity = 1.85 * (1 - eve * 0.9);
+    if (this.presRimLight) this.presRimLight.intensity = 0.65 * (1 - eve * 0.62);
+    if (this.presHemiLight) this.presHemiLight.intensity = 0.88 * (1 - eve * 0.74);
+    this.exteriorShellHandle?.setTwilight(eve);
     const glowMul = eve > 0.08 ? 1.85 : 1.0;
     for (const fv of this.floors) {
       for (const gm of fv.archGlowMaterials ?? []) {
@@ -1099,9 +1115,14 @@ export class FloorplanViewer {
     const first = this.building === null;
     this.lastWake = performance.now();
     this.building = building;
+    if (building.settings?.landmark_site && this.sun === null) {
+      this.sun = { elevation: 18.5, azimuth: 128 };
+    }
     const presTier = this.options.presentationTier ?? !!building.settings.presentation_tier;
     if (presTier !== this.presentationTier) {
       this.presentationTier = presTier;
+      this.applyPresentationTier();
+    } else if (presTier && building.settings?.landmark_site && !this.goldenHourEnv) {
       this.applyPresentationTier();
     }
     this.controls.rightClickBack = !!building.settings.right_click_back;
@@ -1995,7 +2016,37 @@ export class FloorplanViewer {
   setFurnishMode(on: boolean): void {
     this.furnish = on;
     if (!on) this.selectFurniture(null);
+    for (const fv of this.floors) this.applyFloor(fv);
     this.invalidate();
+  }
+
+  setExteriorShell(enabled: boolean): void {
+    if (this.exteriorShellEnabled === enabled) return;
+    this.exteriorShellEnabled = enabled;
+    for (const fv of this.floors) this.applyFloor(fv);
+    this.invalidate();
+  }
+
+  setWalkingMode(walking: boolean): void {
+    if (this.walkingActive === walking) return;
+    this.walkingActive = walking;
+    for (const fv of this.floors) this.applyFloor(fv);
+    this.invalidate();
+  }
+
+  isExteriorShellActive(): boolean {
+    return this.isExteriorShellShown();
+  }
+
+  private isExteriorShellShown(): boolean {
+    return (
+      !!this.exteriorShellHandle &&
+      this.exteriorShellEnabled &&
+      this.floorId === null &&
+      !this.explode &&
+      !this.walkingActive &&
+      !this.furnish
+    );
   }
 
   /** Select a furniture item (wireframe box), or none. */
@@ -2789,6 +2840,9 @@ export class FloorplanViewer {
   dispose(): void {
     this.sky?.dispose();
     this.projections?.dispose();
+    this.goldenHourEnv?.dispose();
+    this.goldenHourEnv = null;
+    this.scene.environment = null;
     this.disposed = true;
     cancelAnimationFrame(this.frame);
     clearTimeout(this.flowTimer);
@@ -2966,6 +3020,11 @@ export class FloorplanViewer {
   }
 
   private clear(): void {
+    if (this.exteriorShellHandle) {
+      this.root.remove(this.exteriorShellHandle.group);
+      this.exteriorShellHandle.dispose();
+      this.exteriorShellHandle = null;
+    }
     // robots share one geometry: keep them out of the floor groups while those are disposed
     for (const r of this.robots.values()) r.group.removeFromParent();
     for (const f of this.fans.values()) f.group.removeFromParent();
@@ -3712,6 +3771,10 @@ export class FloorplanViewer {
       this.buildLightSurface(fv);
       this.buildSun(fv);
     }
+    if (b.settings.presentation_tier && b.settings.landmark_site && this.presentationTier) {
+      this.exteriorShellHandle = buildDomoluxExteriorShell(b, this.renderer.capabilities.getMaxAnisotropy());
+      this.root.add(this.exteriorShellHandle.group);
+    }
     this.applyTargets(previous.size === 0);
     this.applyHighlight();
     this.applyTierFlags();
@@ -3885,7 +3948,7 @@ export class FloorplanViewer {
     const before = this.roofO;
     this.roofO += (target - this.roofO) * k;
     if (Math.abs(target - this.roofO) < 0.004) this.roofO = target;
-    roof.group.visible = this.roofO > 0.02;
+    roof.group.visible = this.roofO > 0.02 && !this.isExteriorShellShown();
     // each part rides on its floor (pulled apart or stacked), lifted while it fades in or out
     for (const part of roof.parts) {
       const fv = this.floorMap.get(part.floorId);
@@ -3996,12 +4059,33 @@ export class FloorplanViewer {
 
   /** Move a floor group to its current offset and fade its materials. */
   private applyFloor(fv: FloorView): void {
+    const shellActive = this.isExteriorShellShown();
+    if (this.exteriorShellHandle) this.exteriorShellHandle.group.visible = shellActive;
     fv.group.position.y = fv.floor.elevation + fv.y;
+    if (shellActive) {
+      if (fv.rank === 0 && fv.siteGroup) {
+        fv.group.visible = true;
+        for (const ch of fv.group.children) ch.visible = ch === fv.siteGroup;
+        fv.siteGroup.visible = true;
+        const arr = fv.siteGroup.getObjectByName("site-arrival-furnishings");
+        if (arr) arr.visible = false;
+      } else {
+        fv.group.visible = false;
+      }
+      fv.shadowMesh.visible = false;
+      if (this.roof) this.roof.group.visible = false;
+      return;
+    }
+    for (const ch of fv.group.children) ch.visible = true;
     fv.group.visible = fv.o > 0.02;
     // a multiply layer cannot fade, so it goes with the first step; the tablet level leaves it out
     fv.shadowMesh.visible = fv.o > 0.98 && !this.lowQuality;
     if (fv.archGroup) fv.archGroup.visible = fv.to > 0.85;
-    if (fv.siteGroup) fv.siteGroup.visible = fv.o > 0.1;
+    if (fv.siteGroup) {
+      fv.siteGroup.visible = fv.o > 0.1;
+      const arr = fv.siteGroup.getObjectByName("site-arrival-furnishings");
+      if (arr) arr.visible = true;
+    }
     if (Math.abs(fv.appliedO - fv.o) < 1e-3) return;
     fv.appliedO = fv.o;
     const m = fv.materials;

@@ -280,6 +280,7 @@ export class Fp3dView3d extends LitElement {
     roomId: { attribute: false },
     wallMode: { attribute: false },
     explode: { type: Boolean },
+    exteriorShell: { attribute: false },
     keepRoof: { attribute: false },
     surroundings: { attribute: false },
     plain: { attribute: false },
@@ -425,6 +426,7 @@ export class Fp3dView3d extends LitElement {
   declare roomId: string | null;
   declare wallMode: WallMode;
   declare explode: boolean;
+  declare exteriorShell: boolean;
   /** The roof stays while zooming in (no lift, no fade). */
   declare keepRoof: boolean;
   /** Draw the surroundings from the map; false: this view leaves them out (a card option). */
@@ -789,6 +791,7 @@ export class Fp3dView3d extends LitElement {
     this.roomId = null;
     this.wallMode = "auto";
     this.explode = true;
+    this.exteriorShell = true;
     this.keepRoof = false;
     this.surroundings = true;
     this.plain = false;
@@ -1066,6 +1069,7 @@ export class Fp3dView3d extends LitElement {
       this.viewer = mod.createViewer(host, {
         quality: this.quality,
         explode: this.explode,
+        exteriorShell: this.exteriorShell,
         safeFx: gpuSafeMode(GUARD_VERSION),
         onContextLost: () => noteContextLost(GUARD_VERSION, startedAt, Date.now(), document.hidden),
         onRoomTap: (floorId, roomId) => this.fire("room-tap", { floorId, roomId }),
@@ -1241,6 +1245,7 @@ export class Fp3dView3d extends LitElement {
     if (changed.has("keepView")) v.setKeepView(this.keepView);
     if (changed.has("angleLock")) v.setAngleLock(this.angleLock);
     if (changed.has("explode")) v.setExplode(this.explode);
+    if (changed.has("exteriorShell")) v.setExteriorShell(this.exteriorShell);
     if (changed.has("keepRoof")) v.setKeepRoof(this.keepRoof);
     if (changed.has("hideRoof")) v.setHideRoof(this.hideRoof);
     if (changed.has("floorStack")) v.setFloorStack(this.floorStack);
@@ -4483,6 +4488,7 @@ export class Fp3dView3d extends LitElement {
 
   /** The host hides its room panel while one walks (the room stays chosen, so the view does not fly away). */
   private walkChanged(walking: boolean): void {
+    this.viewer?.setWalkingMode(walking);
     this.dispatchEvent(new CustomEvent("walk-change", { detail: { walking }, bubbles: true, composed: true }));
   }
 

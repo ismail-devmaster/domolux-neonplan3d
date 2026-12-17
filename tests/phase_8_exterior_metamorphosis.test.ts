@@ -176,5 +176,5 @@ test("Phase 8 Staging Plan Preservation: 100% rooms, openings, L3 Phase 7 interi
   assert.equal(p8B.floors[2].furniture.length, 162);
 
   const bundlePath = path.join(ROOT, "custom_components/neonplan3d/frontend/neonplan3d-3d.js");
-  assert.ok(fs.statSync(bundlePath).size <= 965 * 1024, "neonplan3d-3d.js must stay within 965 KB budget");
+  assert.ok(fs.statSync(bundlePath).size <= 1030 * 1024, "neonplan3d-3d.js must stay within Phase 9 1030 KB budget");
 });

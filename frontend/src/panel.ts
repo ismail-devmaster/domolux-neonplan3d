@@ -90,6 +90,7 @@ export class Floorplan3dPanel extends LitElement {
     _site: { state: true },
     _wallMode: { state: true },
     _explode: { state: true },
+    _exteriorShell: { state: true },
     _keepRoof: { state: true },
     _plain: { state: true },
     _roomBar: { state: true },
@@ -165,6 +166,7 @@ export class Floorplan3dPanel extends LitElement {
   private pendingRoom: { plan: string; floorId: string | null; roomId: string | null } | null = null;
   private declare _wallMode: WallMode;
   private declare _explode: boolean;
+  private declare _exteriorShell: boolean;
   private declare _keepRoof: boolean;
   /** The plain floor plan without furniture, remembered on this device. */
   private declare _plain: boolean;
@@ -264,6 +266,7 @@ export class Floorplan3dPanel extends LitElement {
     this._wallMode = prefs.get("walls") === "cut" ? "cut" : "auto";
     this._hasExplodePref = prefs.get("explode") !== null;
     this._explode = prefs.get("explode") !== "0";
+    this._exteriorShell = prefs.get("exterior_shell") !== "0";
     this._keepRoof = prefs.get("roof") === "1";
     this._plain = prefs.get("plain") === "1";
     const bar = prefs.get("roombar");
@@ -404,6 +407,12 @@ export class Floorplan3dPanel extends LitElement {
     this._hasExplodePref = true;
     this._explode = explode;
     prefs.set("explode", explode ? "1" : "0");
+  }
+
+  private setExteriorShell(on: boolean): void {
+    this._exteriorShell = on;
+    prefs.set("exterior_shell", on ? "1" : "0");
+    if (on) this.setExplode(false);
   }
 
   /** ?room= / ?show= (a notification's link): into the room, or to the device, once the plan and the view are there. */
@@ -1383,6 +1392,7 @@ export class Floorplan3dPanel extends LitElement {
           .roomId=${this._roomId}
           .wallMode=${this._wallMode}
           .explode=${this.effectiveExplode(b)}
+          .exteriorShell=${this._exteriorShell}
           .keepRoof=${this._keepRoof}
           .plain=${this._plain}
           .markerMode=${this._markers}
@@ -1583,6 +1593,9 @@ export class Floorplan3dPanel extends LitElement {
           <button class="fp3d-chip fp3d-tt-chip" aria-pressed=${tt} title=${this.t("tt_hint")} @click=${() => this.toggleTimeTravel()}>
             ${hasFeature("time_travel") ? "⏪" : "🔒"} ${this.t("tt_chip")}
           </button>
+          ${b.settings?.landmark_site && !this._floorId
+            ? html`<button class="fp3d-chip" aria-pressed=${this._exteriorShell && !this.effectiveExplode(b)} title=${this.t("exterior_shell_hint")} @click=${() => this.setExteriorShell(!(this._exteriorShell && !this.effectiveExplode(b)))}>${this.t("exterior_shell")}</button>`
+            : nothing}
           ${this._roomId || (this._floorId && b.floors.length > 1)
             ? html`<button class="fp3d-chip" @click=${() => this.back()}>${this.t("back")}</button>`
             : nothing}
