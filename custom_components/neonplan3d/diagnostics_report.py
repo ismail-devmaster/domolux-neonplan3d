@@ -17,6 +17,7 @@ import asyncio
 from collections.abc import Iterable, Mapping
 from datetime import timedelta
 import logging
+import math
 import re
 import sys
 import time
@@ -99,6 +100,34 @@ def _label(value: Any) -> str:
     return text if _LABEL.match(text) else "other"
 
 
+def frame_rate(value: Any) -> float | None:
+    """A client's frame rate in the only shape a report may carry it: a finite number in (0, 1000], rounded
+    to one decimal — or None.
+
+    Records stored by older versions were not always validated on the way in, so fps may hold a dict, a
+    list, a string, None or a bool (an int subclass, so it needs excluding explicitly), and a float may be
+    NaN or +/-inf; none of those is a frame rate. The policy is to reject them (None), never to coerce them."""
+    if isinstance(value, bool) or not isinstance(value, int | float):
+        return None
+    number = float(value)
+    if not math.isfinite(number) or not 0 < number <= 1000:
+        return None
+    return round(number, 1)
+
+
+def sample_count(value: Any) -> int:
+    """How many frames a stored average was taken over: a positive, finite count — or 0.
+
+    0 makes the average meaningless (the next sample starts a fresh one instead of weighting against
+    nothing). Booleans, dicts, lists, strings, None, NaN, +/-inf and non-positive numbers are not counters."""
+    if isinstance(value, bool) or not isinstance(value, int | float):
+        return 0
+    number = float(value)
+    if not math.isfinite(number) or number <= 0:
+        return 0
+    return int(number)
+
+
 def clean_client(raw: Mapping[str, Any]) -> dict[str, Any]:
     """One client's aggregate as the frontend sent it, reduced to the allowed fields and values."""
     device = raw.get("device") if raw.get("device") in DEVICES else "desktop"
@@ -112,8 +141,8 @@ def clean_client(raw: Mapping[str, Any]) -> dict[str, Any]:
         "os": _label(raw.get("os")),
         "low_end": raw.get("low_end") if isinstance(raw.get("low_end"), bool) else None,
         "render_scale": round(float(scale), 2) if isinstance(scale, int | float) and 0 < scale <= 4 else None,
-        "fps": round(float(fps), 1) if isinstance(fps, int | float) and 0 < fps <= 1000 else None,
-        "fps_n": int(raw.get("fps_n") or 0) if isinstance(raw.get("fps_n"), int) and raw["fps_n"] > 0 else 0,
+        "fps": frame_rate(fps),
+        "fps_n": sample_count(raw.get("fps_n")),
         "gpu_tier": raw.get("gpu_tier") if raw.get("gpu_tier") in GPU_TIERS else None,
         "views": {
             k: int(v)
@@ -125,11 +154,22 @@ def clean_client(raw: Mapping[str, Any]) -> dict[str, Any]:
 
 def merge_client(clients: list[dict[str, Any]], raw: Mapping[str, Any]) -> list[dict[str, Any]]:
     """Add a client's aggregate to the day's list: one entry per device class, browser and OS (at most
-    MAX_CLIENTS), views summed, frame rates averaged over their samples."""
+    MAX_CLIENTS), views summed, frame rates averaged over their samples.
+
+    The stored list may come from an older version that did not validate on the way in, so every record is
+    normalized on the way through: only a usable average and sample count take part in the weighting (an
+    unusable one starts a fresh average instead of corrupting it or crashing), views that are not a mapping
+    are treated as no views, and records that are not mappings at all are dropped as the junk they are.
+    Valid history and all unrelated fields are kept as they are."""
     new = clean_client(raw)
     key = (new["device"], new["browser"], new["os"])
-    out = [dict(c, views=dict(c.get("views", {}))) for c in clients]
-    match = next((c for c in out if (c["device"], c["browser"], c["os"]) == key), None)
+    out: list[dict[str, Any]] = []
+    for c in clients:
+        if not isinstance(c, Mapping):
+            continue
+        views = c.get("views")
+        out.append(dict(c, views=dict(views) if isinstance(views, Mapping) else {}))
+    match = next((c for c in out if (c.get("device"), c.get("browser"), c.get("os")) == key), None)
     if match is None:
         if len(out) < MAX_CLIENTS:
             out.append(new)
@@ -137,10 +177,14 @@ def merge_client(clients: list[dict[str, Any]], raw: Mapping[str, Any]) -> list[
     for field in ("low_end", "render_scale", "gpu_tier"):
         if new[field] is not None:
             match[field] = new[field]
+    # only a usable stored average and count may enter the weighting (see frame_rate / sample_count)
+    old_fps = frame_rate(match.get("fps"))
+    n_old = sample_count(match.get("fps_n")) if old_fps is not None else 0
+    match["fps"] = old_fps
+    match["fps_n"] = n_old
     if new["fps"] is not None and new["fps_n"]:
-        n_old = int(match.get("fps_n") or 0) if match.get("fps") is not None else 0
-        total = n_old + new["fps_n"]
-        match["fps"] = round(((match.get("fps") or 0) * n_old + new["fps"] * new["fps_n"]) / total, 1)
+        total = n_old + new["fps_n"]  # >= 1: n_old >= 0 and fps_n >= 1, so no division by zero
+        match["fps"] = round(((old_fps or 0.0) * n_old + new["fps"] * new["fps_n"]) / total, 1)
         match["fps_n"] = total
     for view, count in new["views"].items():
         if view in match["views"] or len(match["views"]) < 20:
@@ -219,7 +263,13 @@ def build_payload(
 ) -> dict[str, Any]:
     """The report exactly as it is sent. `kind` "daily" carries the day's clients, "errors" only the errors."""
     packs = list(packs)
-    clients = [{k: v for k, v in c.items() if k != "fps_n"} for c in state.get("clients") or []]
+    # stored records may predate the validation: a report only ever carries a usable frame rate (see
+    # frame_rate); records that are not mappings at all were never client records and are left out
+    clients = [
+        {k: v for k, v in c.items() if k != "fps_n"} | {"fps": frame_rate(c.get("fps"))}
+        for c in state.get("clients") or []
+        if isinstance(c, Mapping)
+    ]
     return {
         "v": PAYLOAD_VERSION,
         "id": state.get("id"),

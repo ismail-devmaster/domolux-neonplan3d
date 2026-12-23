@@ -41,17 +41,23 @@ jobs:
 
   # The job above gets the newest test harness that still runs on Python 3.13 (an older Home Assistant). Current
   # Home Assistant needs Python 3.14 and checks schemas with Probatio: the tests run there too (pointed out by
-  # hohoanganh). It only warns for now – a red run here means: look before the next release.
+  # hohoanganh). A plain install would resolve a habluetooth newer than the one Home Assistant actually ships
+  # (its package_constraints.txt pins habluetooth==7.1.2 while home-assistant-bluetooth only asks for >=4.0),
+  # and the test harness mocks habluetooth.util.recover_adapter, which 10.x renamed to async_reset_adapter —
+  # so the job re-resolves with Home Assistant's own constraints and tests the dependency set users really run.
+  # This job gates the release: a red run here blocks the next release.
   python-current-ha:
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.14"
       - run: pip install -r requirements_test.txt
+      - name: Re-resolve with Home Assistant's own dependency constraints
+        run: pip install -r requirements_test.txt -c "$(python -c 'import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt")')"
       - run: python -c "from homeassistant.const import __version__; print('Home Assistant', __version__)"
+      - run: python -c "import habluetooth; print('habluetooth', habluetooth.__version__)"
       - run: pytest -q
 
   hassfest:

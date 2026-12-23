@@ -6,6 +6,7 @@ from __future__ import annotations
 from collections.abc import Callable
 from datetime import timedelta
 import logging
+import math
 import re
 import time
 from typing import Any
@@ -61,6 +62,21 @@ def _clean_devices(devices: list[dict[str, Any]]) -> list[dict[str, Any]]:
             }
         )
     return out
+
+
+def nearby_signal_rank(rssi: Any) -> float:
+    """Where one nearby device sorts by signal: the negated RSSI (ascending, so the strongest device comes
+    first) or +inf for anything that is not a usable signal.
+
+    The scanner only ever stores a finite int RSSI (see scanners.Reading, which drops None and readings at
+    or below -127), so a string is not part of the data contract and is rejected rather than parsed; bool,
+    None, dict, list, NaN and +/-inf are rejected the same way. The result is always a finite number or +inf
+    and never NaN, so the key stays totally ordered: a malformed record can never crash the sort, it simply
+    comes last. Missing values are read with .get("rssi") by the caller for the same reason."""
+    if isinstance(rssi, bool) or not isinstance(rssi, int | float):
+        return math.inf
+    value = float(rssi)
+    return -value if math.isfinite(value) else math.inf
 
 
 class LocateService:
@@ -336,8 +352,9 @@ class LocateService:
         self._nearby_until = time.time() + 60
         now = time.time()
         rows = [dict(v, address=a) for a, v in self.nearby.items() if now - v["t"] < NEARBY_KEEP]
-        # beacons first (an Android phone among many strong lamps and plugs), then the strongest
-        rows.sort(key=lambda r: (r["ibeacon"] is None, -r["rssi"]))
+        # beacons first (an Android phone among many strong lamps and plugs), then the strongest;
+        # a device whose stored signal is unusable comes last instead of breaking the sort
+        rows.sort(key=lambda r: (r.get("ibeacon") is None, nearby_signal_rank(r.get("rssi"))))
         return rows[:25]
 
     @callback

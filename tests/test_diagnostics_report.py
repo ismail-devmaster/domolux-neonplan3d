@@ -94,6 +94,92 @@ def test_clients_and_errors_are_merged_and_limited() -> None:
     assert len(errors) == diag.MAX_ERRORS
 
 
+def test_frame_rate_history_is_averaged_and_never_crashes() -> None:
+    """The frame rate is averaged over the samples each record was built from, and a stored record from an
+    older version that holds junk instead of a number can neither crash the merge nor poison the average:
+    it takes no part in the weighting (the policy lives in frame_rate / sample_count)."""
+    key = {"device": "tablet", "browser": "Chrome 120", "os": "Android 14"}
+
+    # normal aggregation and the weighted average over existing history: (20*2+30*2)/4 = 25, (25*4+45*4)/8 = 35
+    clients = diag.merge_client([], {**key, "fps": 20, "fps_n": 2})
+    clients = diag.merge_client(clients, {**key, "fps": 30, "fps_n": 2})
+    assert (clients[0]["fps"], clients[0]["fps_n"]) == (25.0, 4)
+    clients = diag.merge_client(clients, {**key, "fps": 45, "fps_n": 4})
+    assert (clients[0]["fps"], clients[0]["fps_n"]) == (35.0, 8)
+
+    # usable history keeps its weight: (30*4 + 50*2) / 6 = 36.7
+    clients = diag.merge_client([{"fps": 30.0, "fps_n": 4, **key, "views": {}}], {**key, "fps": 50, "fps_n": 2})
+    assert (clients[0]["fps"], clients[0]["fps_n"]) == (36.7, 6)
+
+    # stored history in every unusable shape: the new sample alone decides, nothing raises
+    unusable = [
+        {"fps": {"value": 30}, "fps_n": 4},  # dict instead of a number
+        {"fps": [30], "fps_n": 4},  # list
+        {"fps": "60", "fps_n": 4},  # string
+        {"fps": True, "fps_n": 1},  # bool — an int subclass, must not pass as 1 fps
+        {"fps": None, "fps_n": 4},  # missing historical average (its count cannot weight alone)
+        {"fps": float("nan"), "fps_n": 2},  # non-finite averages
+        {"fps": float("inf"), "fps_n": 2},
+        {"fps": 30.0},  # missing sample count
+        {"fps": 30.0, "fps_n": None},
+        {"fps": 30.0, "fps_n": {"n": 4}},  # dict count
+        {"fps": 30.0, "fps_n": True},  # bool count
+        {"fps": 30.0, "fps_n": -5},  # non-positive count
+        {"fps": 30.0, "fps_n": "4"},  # string count
+        {"fps": 30.0, "fps_n": float("inf")},
+    ]
+    for stored in unusable:
+        merged = diag.merge_client([dict(stored, **key, views={})], {**key, "fps": 50, "fps_n": 2})
+        assert (merged[0]["fps"], merged[0]["fps_n"]) == (50.0, 2), stored
+
+    # a valid stored average survives a report that brings no frame rate of its own
+    clients = diag.merge_client([{"fps": 24.0, "fps_n": 9, **key, "views": {}}], {**key})
+    assert (clients[0]["fps"], clients[0]["fps_n"]) == (24.0, 9)
+    # a malformed one is normalized away rather than kept as junk for the next report to trip over
+    clients = diag.merge_client([{"fps": {"junk": 1}, "fps_n": 9, **key, "views": {}}], {**key})
+    assert clients[0]["fps"] is None and clients[0]["fps_n"] == 0
+
+    # views that are not a mapping are treated as no views instead of crashing the copy of the record
+    clients = diag.merge_client([{"fps": 24.0, "fps_n": 9, **key, "views": ["3d"]}], {**key, "views": {"3d": 2}})
+    assert clients[0]["views"] == {"3d": 2}
+
+    # a stored entry that is not a record at all is dropped, not iterated
+    clients = diag.merge_client(["junk", {**key, "fps": 24.0, "fps_n": 9, "views": {}}], {**key})
+    assert len(clients) == 1 and clients[0]["fps"] == 24.0
+
+    # a fresh report cannot smuggle a bool or a dict in as a frame rate either
+    fresh = diag.merge_client([], {**key, "fps": True, "fps_n": True})
+    assert fresh[0]["fps"] is None and fresh[0]["fps_n"] == 0
+
+
+def test_report_payload_only_carries_usable_frame_rates() -> None:
+    """build_payload normalizes at the report boundary too: whatever an old store holds, the server only
+    ever receives a usable frame rate (or null) — never a dict — and never a non-record."""
+    payload = diag.build_payload(
+        {
+            "id": "abc",
+            "clients": [
+                {"device": "phone", "browser": "Safari 18", "os": "iOS 18", "fps": 59.94, "fps_n": 7, "views": {}},
+                {"device": "phone", "browser": "Safari 17", "os": "iOS 17", "fps": {"value": 30}, "views": {}},
+                {"device": "tablet", "browser": "Chrome 120", "os": "Android 14", "views": {}},  # no fps at all
+                "not a record",
+            ],
+            "errors": [],
+        },
+        kind="daily",
+        building=BUILDING,
+        packs=PACKS,
+        neonplan="1.17.0",
+        ha="2026.12.0",
+        lang="en-GB",
+    )
+    assert payload["clients"] == [
+        {"device": "phone", "browser": "Safari 18", "os": "iOS 18", "fps": 59.9, "views": {}},
+        {"device": "phone", "browser": "Safari 17", "os": "iOS 17", "fps": None, "views": {}},
+        {"device": "tablet", "browser": "Chrome 120", "os": "Android 14", "fps": None, "views": {}},
+    ]
+
+
 def test_payload_has_counts_and_ids_only() -> None:
     state = {
         "id": "abc",

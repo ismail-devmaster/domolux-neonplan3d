@@ -226,6 +226,52 @@ async def test_weak_beacons_show_among_nearby_devices(hass: HomeAssistant) -> No
     assert rows[0]["ibeacon"] == "280fa872f5254bccb7b42c2843e023e000649c44"
 
 
+async def test_nearby_sorting_survives_unusable_signal_values(hass: HomeAssistant) -> None:
+    """watch_nearby lists iBeacons first, then the strongest signal. A stored RSSI that is not a usable
+    number (None, a string, a bool, a dict, NaN, inf, or no value at all) must never crash the sort: the
+    device keeps its row and comes last, in the order it was heard. A numeric string is not rescued
+    either — the scanner contract stores ints (see scanners.Reading), so strings are not signals."""
+    await _setup(hass)
+    service: LocateService = hass.data[DATA_LOCATE]
+    now = time.time()
+    service.nearby = {
+        "AA:00:00:00:00:01": {"t": now, "rssi": -40, "name": "Strong lamp", "ibeacon": None},
+        "AA:00:00:00:00:02": {"t": now, "rssi": -70, "name": "Weak lamp", "ibeacon": None},
+        "AA:00:00:00:00:03": {"t": now, "rssi": -55.5, "name": "Fractional reading", "ibeacon": None},
+        "5B:00:00:00:00:04": {"t": now, "rssi": -50, "name": "Strong beacon", "ibeacon": "beacon-1"},
+        "5B:00:00:00:00:05": {"t": now, "rssi": -90, "name": "Weak beacon", "ibeacon": "beacon-2"},
+        "AA:00:00:00:00:06": {"t": now, "rssi": "-45", "name": "Numeric string", "ibeacon": None},
+        "AA:00:00:00:00:07": {"t": now, "name": "No rssi at all", "ibeacon": None},
+        "AA:00:00:00:00:08": {"t": now, "rssi": None, "name": "None", "ibeacon": None},
+        "AA:00:00:00:00:09": {"t": now, "rssi": True, "name": "Bool", "ibeacon": None},
+        "AA:00:00:00:00:10": {"t": now, "rssi": {"value": -60}, "name": "Dict", "ibeacon": None},
+        "AA:00:00:00:00:11": {"t": now, "rssi": "very strong", "name": "Free text", "ibeacon": None},
+        "AA:00:00:00:00:12": {"t": now, "rssi": float("nan"), "name": "NaN", "ibeacon": None},
+        "AA:00:00:00:00:13": {"t": now, "rssi": float("inf"), "name": "Infinity", "ibeacon": None},
+    }
+    rows = service.watch_nearby()
+    service.stop()
+    assert [r["address"] for r in rows] == [
+        # iBeacon devices first, strongest first within each group
+        "5B:00:00:00:00:04",  # -50: the beacon beats the stronger phone
+        "5B:00:00:00:00:05",  # -90
+        "AA:00:00:00:00:01",  # -40
+        "AA:00:00:00:00:03",  # -55.5: a finite float is a signal like any other
+        "AA:00:00:00:00:02",  # -70
+        # every unusable signal last, in the order it was heard — kept, not dropped, not crashing
+        "AA:00:00:00:00:06",
+        "AA:00:00:00:00:07",
+        "AA:00:00:00:00:08",
+        "AA:00:00:00:00:09",
+        "AA:00:00:00:00:10",
+        "AA:00:00:00:00:11",
+        "AA:00:00:00:00:12",
+        "AA:00:00:00:00:13",
+    ]
+    assert len(rows) == 13
+    assert rows[0]["ibeacon"] == "beacon-1" and rows[0]["name"] == "Strong beacon"
+
+
 def test_a_person_is_where_the_surer_device_says() -> None:
     """Watch and phone heard together but in different rooms: the watch wins unless the phone is clearly surer;
     a phone that stayed put while the watch walked on was left lying there."""

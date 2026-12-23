@@ -45,9 +45,9 @@ Under `artifacts/domolux_headquarters/release/`:
 
 | Artifact | Size | sha256 |
 |---|---|---|
-| `neonplan3d-4.0.6.zip` (integration zip to attach to the GitHub release) | 9,708,433 B (96 files) | `18016f77d2ae95eaad6463c9e85cbb37a860cc57a433002e42c7bc0deb8324d9` |
-| `neonplan3d.zip` (byte-identical working-tree copy) | 9,708,433 B | `18016f77d2ae95eaad6463c9e85cbb37a860cc57a433002e42c7bc0deb8324d9` |
-| `release_manifest_4.0.6.json` | 14,687 B | `88ec433f6391493580fd9f30534d4923dc6a7899834fe23ff62b15dab57a92f5` |
+| `neonplan3d-4.0.6.zip` (integration zip to attach to the GitHub release) | 9,709,778 B (96 files) | `7120790465a9893877d3e69b80f69ae41f4049ff9cb0f950e0051727d883bd38` |
+| `neonplan3d.zip` (byte-identical HACS copy) | 9,709,778 B | `7120790465a9893877d3e69b80f69ae41f4049ff9cb0f950e0051727d883bd38` |
+| `release_manifest_4.0.6.json` | 14,687 B | `9423050fefa6d3373ccf1caba43dbbe3f0e067ad435ed41b3614c9015fde37a4` |
 | `staging_4_0_6_qualification.json` (final PASS run, 2026-12-23T16:10:34Z) | 5,175 B | `01bcf74cd066efa4d96267aad54e31f97adea54410d6b3c4881e8bc0d519c61c` |
 | `v4_0_6_staging_captures/` (13 PNGs) | see §4 | see §4 |
 

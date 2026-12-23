@@ -2,8 +2,8 @@
   "release_version": "4.0.6",
   "archive_path": "artifacts/domolux_headquarters/release/neonplan3d-4.0.6.zip",
   "hacs_archive_path": "artifacts/domolux_headquarters/release/neonplan3d.zip",
-  "archive_size_bytes": 9708433,
-  "archive_sha256": "18016f77d2ae95eaad6463c9e85cbb37a860cc57a433002e42c7bc0deb8324d9",
+  "archive_size_bytes": 9709778,
+  "archive_sha256": "7120790465a9893877d3e69b80f69ae41f4049ff9cb0f950e0051727d883bd38",
   "file_count": 96,
   "files": {
     "__init__.py": {
@@ -35,8 +35,8 @@
       "sha256": "4d58f0db055603f37640a2247caae5b23759690bcc8a823c045ed5ecf6494784"
     },
     "diagnostics_report.py": {
-      "size_bytes": 17728,
-      "sha256": "ab6741e914f540db2196698c620b9f5825eca00b1d7370c60584f5099cb081a8"
+      "size_bytes": 20090,
+      "sha256": "0e383743d89692f3fae9a19c5660a09450142488a621f3bc6ac8b6ca0a2d9ddd"
     },
     "frontend/fonts/bricolage-grotesque-LICENSE.txt": {
       "size_bytes": 4401,
@@ -251,8 +251,8 @@
       "sha256": "987aefe1dd8dafad6161dd9adab72b14d04f330bab839acb754e6361cf72eeba"
     },
     "locate/service.py": {
-      "size_bytes": 21623,
-      "sha256": "5213c81d64345c4672389d8457dcf983e6d1940852ad18b8746aec974eeab688"
+      "size_bytes": 22668,
+      "sha256": "c4ec4ac9a8ed147c2c967786588db9fc9bdfa9754788912509793b7ef9f45fb4"
     },
     "locate/ws.py": {
       "size_bytes": 6685,
