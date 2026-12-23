@@ -153,10 +153,13 @@ No test, assertion, or threshold was weakened or suppressed to achieve these res
 ## 7. Artifact consistency
 
 - `artifacts/domolux_headquarters/release/neonplan3d-4.0.6.zip` and `neonplan3d.zip` are
-  **byte-identical** to a fresh build of the tree: 9,708,433 bytes, 96 files,
-  sha256 `18016f77d2ae95eaad6463c9e85cbb37a860cc57a433002e42c7bc0deb8324d9`.
+  **byte-identical** to a fresh build of the tree: 9,709,778 bytes, 96 files,
+  sha256 `7120790465a9893877d3e69b80f69ae41f4049ff9cb0f950e0051727d883bd38`.
+  (Rebuilt on 2026-12-23 after the follow-up Python CI repair changed two archive entries —
+  `diagnostics_report.py` and `locate/service.py`; `v4.0.6` was still unpublished, and only those
+  two of the 96 entries differ. Built twice, byte-identical.)
 - Bundles and `manifest.json` inside the zip match the working tree exactly.
-- `release_manifest_4_0.6.json` (sha256 `88ec433f6391493580fd9f30534d4923dc6a7899834fe23ff62b15dab57a92f5`)
+- `release_manifest_4_0.6.json` (sha256 `9423050fefa6d3373ccf1caba43dbbe3f0e067ad435ed41b3614c9015fde37a4`)
   declares version 4.0.6 and matches `custom_components/neonplan3d/manifest.json` and
   `tools/domolux_guard.py` (`EXPECTED_RELEASE_VERSION = "4.0.6"`).
 

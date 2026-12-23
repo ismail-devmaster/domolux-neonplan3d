@@ -43,15 +43,22 @@ The unrelated upstream `Mastershort/neonplan3d` (v4.3.1) is a different reposito
 
 | Artifact | Detail |
 |---|---|
-| `artifacts/domolux_headquarters/release/neonplan3d-4.0.6.zip` | 9,708,433 bytes, **96 files**, sha256 `18016f77d2ae95eaad6463c9e85cbb37a860cc57a433002e42c7bc0deb8324d9` |
+| `artifacts/domolux_headquarters/release/neonplan3d-4.0.6.zip` | 9,709,778 bytes, **96 files**, sha256 `7120790465a9893877d3e69b80f69ae41f4049ff9cb0f950e0051727d883bd38` |
 | `artifacts/domolux_headquarters/release/neonplan3d.zip` (HACS) | byte-identical, same sha256 |
-| `artifacts/domolux_headquarters/release/release_manifest_4.0.6.json` | per-file sha256 for all 96 entries |
+| `artifacts/domolux_headquarters/release/release_manifest_4.0.6.json` | per-file sha256 for all 96 entries (sha256 `9423050fefa6d3373ccf1caba43dbbe3f0e067ad435ed41b3614c9015fde37a4`) |
 | `artifacts/domolux_headquarters/release/staging_4_0_6_qualification.json` | staging acceptance record |
 | `artifacts/domolux_headquarters/release/v4_0_6_staging_captures/` | 13 acceptance screenshots |
 
 Zip verified byte-identical to a fresh `npm run build` output (spot-checked
 `frontend/neonplan3d.js`, `neonplan3d-editor.js`, `neonplan3d-3d.js`, `manifest.json`).
 Older zips/manifests (4.0.3 / 4.0.4 / 4.0.5) remain in place — required by existing tests.
+
+> **Rebuild note (2026-12-23, follow-up CI repair):** `v4.0.6` had not been tagged or published when the
+> Python CI repair (`fix/python-ci-compat`) changed two files inside the archive
+> (`diagnostics_report.py`, `locate/service.py`), so both zips were rebuilt with the release workflow's
+> exact packing procedure — twice, byte-identical — and `release_manifest_4.0.6.json` was regenerated
+> from the new archive (only those two entries differ from the previous build; all 96 entry names and
+> every Phase 6–9 asset unchanged).
 
 ## 4. Test evidence (all executed for this report, 2026-12-23)
 
