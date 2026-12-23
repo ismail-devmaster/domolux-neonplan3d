@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-12-23T15:23:37.790Z",
+ "artifacts": [
+  {
+   "file": "staging_p4f02888302_rev25_full_export.json",
+   "bytes": 601605,
+   "sha256": "1f2fcd958d84f6970284434da2ec19d9d271a7c5e7fd9976322a2d9427d4a8f0"
+  },
+  {
+   "file": "production_pb644b45f7d_rev81_readonly_baseline.json",
+   "bytes": 475673,
+   "sha256": "86f48c6baa2ce9cc271fb6fc254adf13f3258f3c276e385cb904bfa077641801"
+  },
+  {
+   "file": "entity_inventory.json",
+   "bytes": 9850,
+   "sha256": "136d9f0d40117cda02b852d74d2d925c1631ddba228adce39dd06337aaf530c0"
+  },
+  {
+   "file": "phase8_dependency_inventory.json",
+   "bytes": 2332,
+   "sha256": "0cacd8e9e088a1d835d92f61607257a6903f0b9d8a0b459d3b6781de286e0433"
+  },
+  {
+   "file": "source_to_target_manifest.json",
+   "bytes": 2950,
+   "sha256": "335d4b8303be8700901a4b27900f44b55df8f091bb841fff5dabb6866072fd25"
+  },
+  {
+   "file": "source_to_target_diff_nodes.json",
+   "bytes": 133544,
+   "sha256": "36069f2d7c7b6aca55984f8f6df4f0ff949f02a2e2f16b9ef8bf39fa6a2479cc"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "manifest_version": "1.0",
+ "manifest_kind": "deterministic source-to-target project promotion manifest (read-only, verifiable before application)",
+ "generated_at": "2026-12-23T15:23:37.790Z",
+ "release_version": "4.0.6",
+ "source": {
+  "environment": "isolated staging HA (http://127.0.0.1:8125, container domolux-ha-test)",
+  "plan_id": "p4f02888302",
+  "plan_name": "DOMOLUX PHASE 9 \u2014 PURE THREEJS ARCHVIZ",
+  "revision": 25,
+  "integration_version": "4.0.5",
+  "building_sha256_canonical": "6a561f74f730ebd36fe8f5df08ccc5983cd47ce9d8bd58fd9fe6e0b796e9e8a2",
+  "export_file": "staging_p4f02888302_rev25_full_export.json",
+  "provenance": {
+   "phase6_plan": {
+    "plan_id": "pd5670f5a05",
+    "revision": 11,
+    "sha256": "0fc7a242774cb7f321e4b6ea8a9762b0316bc299123e420e9e8390420578c273"
+   },
+   "phase7_plan": {
+    "plan_id": "p519ad6c344",
+    "revision": 3,
+    "sha256": "471e0f2fb75f274a628665c1f3fa2464be12dde2c216bdf3a3ab96777af106e1"
+   },
+   "phase8_plan": {
+    "plan_id": "pbf8eee7e88",
+    "revision": 2,
+    "sha256": "6a561f74f730ebd36fe8f5df08ccc5983cd47ce9d8bd58fd9fe6e0b796e9e8a2"
+   },
+   "phase8_equals_phase9_content": true
+  }
+ },
+ "target": {
+  "environment": "production HA (http://192.168.100.92:8123, read-only)",
+  "plan_id": "pb644b45f7d",
+  "plan_name": null,
+  "revision": 81,
+  "integration_version": "4.0.5",
+  "building_sha256_canonical": "0fc7a242774cb7f321e4b6ea8a9762b0316bc299123e420e9e8390420578c273",
+  "baseline_file": "production_pb644b45f7d_rev81_readonly_baseline.json",
+  "note": "Target building content is byte-identical to the staging Phase 6 plan pd5670f5a05 (rev 11)."
+ },
+ "promotion": {
+  "method": "in-place neonplan3d/building/save with base_revision=81 against the existing plan id",
+  "preserve_plan_id": "pb644b45f7d",
+  "creates_new_plan": false,
+  "retires_plan": false,
+  "unrelated_plans_touched": [],
+  "protected_untouched": [
+   "main",
+   "p26e3877b1c",
+   "locate_plan = p26e3877b1c"
+  ],
+  "prerequisite": "Install integration release v4.0.6 first (production currently runs the v4.0.5 bundles)."
+ },
+ "change_summary": {
+  "total_diff_nodes": 1281,
+  "by_operation": {
+   "set": 662,
+   "length_change": 1,
+   "add": 384,
+   "remove": 17,
+   "type_change": 217
+  },
+  "by_area": {
+   "floors[0] (Level 1 \u2014 Phase 8 rename)": 1,
+   "floors[2] (Level 3 \u2014 Phase 7)": 1280
+  },
+  "only_two_areas_change": true,
+  "non_level3_change": [
+   {
+    "path": "/floors[0]/name",
+    "from": "'Medical Clinic'",
+    "to": "'Dental Clinic'"
+   }
+  ]
+ },
+ "entity_inventory_file": "entity_inventory.json",
+ "phase8_dependency_inventory_file": "phase8_dependency_inventory.json",
+ "diff_file": "source_to_target_diff_nodes.json",
+ "verification": {
+  "deterministic": true,
+  "recompute": "sha256(json.dumps(sorted(changes, key=path), sort_keys=True, separators=(',',':')).encode())",
+  "diff_sha256": "b9e1c071646cc9dcdce6dd2d1abe9a0d38d4c62e6fe0937d4567064957dad4cc"
+ }
+}
