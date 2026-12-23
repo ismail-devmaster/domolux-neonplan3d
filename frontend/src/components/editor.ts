@@ -1302,6 +1302,7 @@ export class Fp3dEditor extends LitElement {
         .roomId=${null}
         .wallMode=${this.houseTool ? "auto" : this._wall3d}
         .explode=${false}
+        .exteriorShell=${false}
         .weather=${this._fx3d}
         .petsOn=${this._fx3d}
         .ghostOn=${this._fx3d}

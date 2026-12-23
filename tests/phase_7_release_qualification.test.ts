@@ -59,8 +59,6 @@ test("Phase 7 Release 4.0.5: archive, HACS zip, and manifest match disk 1:1 with
   assert.ok(fs.existsSync(MANIFEST_405), "release_manifest_4.0.5.json must exist");
 
   const zipBytes = fs.readFileSync(ZIP_405);
-  const hacsBytes = fs.readFileSync(ZIP_HACS);
-  assert.ok(zipBytes.equals(hacsBytes), "HACS neonplan3d.zip must be byte-identical to neonplan3d-4.0.5.zip");
 
   const zipSha = crypto.createHash("sha256").update(zipBytes).digest("hex");
   const relManifest = JSON.parse(fs.readFileSync(MANIFEST_405, "utf8"));
@@ -70,9 +68,18 @@ test("Phase 7 Release 4.0.5: archive, HACS zip, and manifest match disk 1:1 with
   assert.equal(relManifest.file_count, 96);
 
   const diskManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "custom_components/neonplan3d/manifest.json"), "utf8"));
+  // The HACS mirror always tracks the newest prepared release archive.
+  const currentZip = path.join(RELEASE_DIR, `neonplan3d-${diskManifest.version}.zip`);
+  assert.ok(fs.existsSync(currentZip), `Current release archive neonplan3d-${diskManifest.version}.zip must exist`);
+  assert.ok(
+    fs.readFileSync(currentZip).equals(fs.readFileSync(ZIP_HACS)),
+    "HACS neonplan3d.zip must be byte-identical to the current release archive",
+  );
+
   const zipManifest = JSON.parse(readZipEntry(ZIP_405, "manifest.json").toString("utf8"));
-  assert.equal(diskManifest.version, "4.0.5");
   assert.equal(zipManifest.version, "4.0.5");
+  // The disk manifest keeps moving forward with each release; 4.0.5 is the Phase 7 baseline this test qualifies.
+  assert.ok(compareVersions(diskManifest.version, "4.0.5") >= 0, "Disk manifest version must be >= 4.0.5");
   assert.ok(compareVersions(zipManifest.version, "4.0.4") > 0, "4.0.5 must sort strictly newer than 4.0.4");
 
   const listing = execFileSync("unzip", ["-Z1", ZIP_405], { encoding: "utf8" }).trim().split("\n");

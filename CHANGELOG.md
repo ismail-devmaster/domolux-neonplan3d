@@ -4,6 +4,19 @@ All notable changes to NeonPlan 3D. The full notes in German and English are on 
 [releases page](https://github.com/Mastershort/neonplan3d/releases). Ideas and votes:
 [Discussions → Ideas](https://github.com/Mastershort/neonplan3d/discussions/categories/ideas).
 
+## 4.0.6
+
+DOMOLUX consolidated Phase 6 + Phase 7 + Phase 8 (+ Phase 9) release: the landmark exterior, the Level 3
+interior and the contemporary metamorphosis ship together as one integration build.
+
+### New & Fixed
+- **Sealed contemporary exterior (`frontend/src/viewer/facade-envelopes.ts`):** floor-to-floor slab joints are closed with reflective spandrel glass, shadow-gap flashings, curtain-wall mullions/transoms and a continuous central glazed atrium spine; classical colonnades on Levels 1 and 4 are replaced by flush rainscreens, bronze micro-fins, Juliet balustrades and frosted frit privacy glass, and each of the four tenants gets its own envelope.
+- **3D extruded tenant signage (`frontend/src/viewer/signage3d.ts`, `landmark-site.ts`):** Swiss geometric channel letters with standoffs, shadow cassettes and backlit LED halos for `DENTAL CLINIC`, `POSITIVE AGENCY`, `DOMOLUX` and `LAW FIRM`, plus a 4-tenant directory totem, a diagonal tension-rod skylight canopy and a double-depth glazed arrival vestibule.
+- **Stacked landmark default (`frontend/src/panel.ts`):** `effectiveExplode` opens multi-tenant `presentation_tier` + `landmark_site` buildings in the unified stacked massing while keeping `Floors apart` and regular home defaults unchanged.
+- **Twilight response (`frontend/src/viewer/viewer3d.ts`):** `syncPresentationLighting` couples solar twilight directly to directional dimming and a 1.85× emissive glow response.
+- **Pure Three.js ArchViz layer (`frontend/src/presentation/*`):** deterministic procedural PBR CanvasTextures, `MeshPhysicalMaterial` glazing, golden-hour PMREM environment, beveled lightbox signage and a unified dual-mode exterior shell (`domolux-exterior-shell`) that closes the building for the hero view and steps aside for single-floor, walk and editor modes.
+- **Retains Full Phase 6 & Phase 7 suites:** `landmark_site`, all 5 floor archetypes, reflecting pools, parking, landscaping, sun arc, `PCFSoftShadowMap` and GPU disposal; all 14 Phase 7 furniture variants, solid `stairs_u` balustrades and the automatic `cozy` landmark default.
+
 ## 4.0.5
 
 DOMOLUX Phase 7 Level 3 studio interior rendering variants, natural presentation defaults, and Phase 6 landmark preservation:

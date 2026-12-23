@@ -1,0 +1,7287 @@
+[
+ {
+  "op": "set",
+  "path": "/floors[0]/name",
+  "from": "'Medical Clinic'",
+  "to": "'Dental Clinic'"
+ },
+ {
+  "op": "length_change",
+  "path": "/floors[2]/furniture",
+  "from": 86,
+  "to": 162
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/d",
+  "from": "2.6",
+  "to": "3.2"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/finish/body",
+  "from": "'#F4F1EA'",
+  "to": "'#6F5F4F'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/finish/fabric",
+  "value_preview": "'#8A7968'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[0]/finish/wood",
+  "value_preview": "'#5A3B28'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/h",
+  "from": "3.6",
+  "to": "0.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/id",
+  "from": "'l3_stairs_core'",
+  "to": "'l3_brd_rug'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/type",
+  "from": "'stairs_u'",
+  "to": "'rug'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/w",
+  "from": "2.4",
+  "to": "5.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/x",
+  "from": "-4.9",
+  "to": "-2.75"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[0]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[0]/z",
+  "from": "-2.2",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/d",
+  "from": "0.7",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[10]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/h",
+  "from": "0.95",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/id",
+  "from": "'l3_rec_bench'",
+  "to": "'l3_brd_c6'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[10]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/rotation",
+  "from": "180",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_planter_bench'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/w",
+  "from": "2.2",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/x",
+  "from": "-2.2",
+  "to": "-3.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[10]/z",
+  "from": "2.4",
+  "to": "-23.88"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/d",
+  "from": "1.1",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[11]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[11]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[11]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/h",
+  "from": "1.4",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/id",
+  "from": "'l3_rec_pendant'",
+  "to": "'l3_brd_c7'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_pendant_cluster'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/w",
+  "from": "1.1",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/x",
+  "from": "-2.2",
+  "to": "-2.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[11]/z",
+  "from": "0.4",
+  "to": "-23.88"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/d",
+  "from": "0.08",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[12]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[12]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[12]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/h",
+  "from": "0.08",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/id",
+  "from": "'l3_spine_lin_n'",
+  "to": "'l3_brd_c8'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/w",
+  "from": "2.4",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/x",
+  "from": "-7.15",
+  "to": "-1.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[12]/z",
+  "from": "-12.5",
+  "to": "-23.88"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/d",
+  "from": "0.08",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[13]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[13]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[13]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/h",
+  "from": "0.08",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/id",
+  "from": "'l3_spine_lin_s'",
+  "to": "'l3_brd_c9'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/w",
+  "from": "2.4",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/x",
+  "from": "-7.15",
+  "to": "-0.22"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[13]/z",
+  "from": "12.5",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/d",
+  "from": "0.12",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[14]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[14]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[14]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/h",
+  "from": "0.45",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/id",
+  "from": "'l3_spine_sconce_1'",
+  "to": "'l3_brd_c10'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/w",
+  "from": "0.15",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/x",
+  "from": "-7.73",
+  "to": "-5.28"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[14]/z",
+  "from": "5.2",
+  "to": "-22.8"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/d",
+  "from": "0.12",
+  "to": "0.5"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[15]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[15]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[15]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/h",
+  "from": "0.45",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/id",
+  "from": "'l3_spine_sconce_2'",
+  "to": "'l3_brd_sideboard'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[15]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/rotation",
+  "from": "270",
+  "to": "180"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'sideboard'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/w",
+  "from": "0.15",
+  "to": "2.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/x",
+  "from": "-7.73",
+  "to": "-3.05"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[15]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[15]/z",
+  "from": "14.5",
+  "to": "-19.65"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/d",
+  "from": "0.45",
+  "to": "0.48"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[16]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/h",
+  "from": "2.4",
+  "to": "0.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/id",
+  "from": "'l3_sh_media'",
+  "to": "'l3_brd_cart'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/name",
+  "from": "'DOMOLUX Smart-Home Hero Media Wall'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_media_wall'",
+  "to": "'table'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[16]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/w",
+  "from": "3.2",
+  "to": "0.92"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/x",
+  "from": "-2.9",
+  "to": "-1.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[16]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[16]/z",
+  "from": "-18.78",
+  "to": "-19.68"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/d",
+  "from": "0.08",
+  "to": "0.06"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[17]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/h",
+  "from": "2.7",
+  "to": "1.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/id",
+  "from": "'l3_sh_fluted_l'",
+  "to": "'l3_brd_wb'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/name",
+  "from": "'Showroom Acoustic Walnut Fluted Feature'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/rotation",
+  "from": "180",
+  "to": "90"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel'",
+  "to": "'tv_wall'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[17]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/w",
+  "from": "2.4",
+  "to": "2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/x",
+  "from": "-2.9",
+  "to": "0.54"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[17]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[17]/z",
+  "from": "-9.45",
+  "to": "-22.8"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/d",
+  "from": "0.12",
+  "to": "0.44"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[18]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[18]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[18]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/h",
+  "from": "0.45",
+  "to": "1.78"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/id",
+  "from": "'l3_sh_sconce_1'",
+  "to": "'l3_brd_lamp_fl'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[18]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'lamp_floor'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/w",
+  "from": "0.15",
+  "to": "0.44"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/x",
+  "from": "-0.9",
+  "to": "-6.95"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[18]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[18]/z",
+  "from": "-19.05",
+  "to": "-25.8"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[19]/d",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[19]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[19]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[19]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[19]/h",
+  "from": "0.45",
+  "to": "2.35"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[19]/id",
+  "from": "'l3_sh_sconce_2'",
+  "to": "'l3_brd_tree'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[19]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[19]/w",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[19]/x",
+  "from": "-4.9",
+  "to": "-0.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[19]/z",
+  "from": "-19.05",
+  "to": "-20.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/d",
+  "from": "0.12",
+  "to": "0.45"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[1]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/h",
+  "from": "1.05",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/id",
+  "from": "'l3_bal_e'",
+  "to": "'l3_brd_media'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/name",
+  "from": "'L3 Atrium Glass Balustrade East'",
+  "to": "'Boardroom 8K Architecture Display Wall'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/rotation",
+  "from": "90",
+  "to": "270"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_glass_balustrade'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:builtin_media_wall'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/w",
+  "from": "2.5",
+  "to": "3.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/x",
+  "from": "-3.55",
+  "to": "-7.42"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[1]/z",
+  "from": "-2.2",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/d",
+  "from": "0.06",
+  "to": "0.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/entity",
+  "from": "'light.l3_showroom'",
+  "to": "'light.l3_boardroom'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[20]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/glow_color",
+  "from": "'#fff4e4'",
+  "to": "'#fff3df'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/h",
+  "from": "0.18",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/id",
+  "from": "'l3_sh_track'",
+  "to": "'l3_brd_cove'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_magnetic_track'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_cove_ceiling'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[20]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/x",
+  "from": "-2.9",
+  "to": "-2.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[20]/z",
+  "from": "-11.2",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/d",
+  "from": "0.18",
+  "to": "0.08"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[21]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[21]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[21]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/h",
+  "from": "2.7",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/id",
+  "from": "'l3_sh_divider'",
+  "to": "'l3_brd_chan'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[21]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_slatted_divider'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/w",
+  "from": "2.2",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/x",
+  "from": "-4.8",
+  "to": "-2.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[21]/z",
+  "from": "-14.5",
+  "to": "-22.8"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[22]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[22]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/h",
+  "from": "2.4",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/id",
+  "from": "'l3_sh_biopart'",
+  "to": "'lamp_l3_boardroom'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[22]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_architectural_partition'",
+  "to": "'lamp_ceiling'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/w",
+  "from": "2.4",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/x",
+  "from": "-0.3",
+  "to": "-2.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[22]/z",
+  "from": "-11.2",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/d",
+  "from": "1.9",
+  "to": "3.2"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[23]/finish/body",
+  "value_preview": "'#B2A999'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/finish/fabric",
+  "from": "'#E6DFD3'",
+  "to": "'#C7BFB2'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[23]/finish/wood",
+  "value_preview": "'#5A3B28'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/h",
+  "from": "0.82",
+  "to": "0.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/id",
+  "from": "'l3_sh_sofa'",
+  "to": "'l3_sh_rug'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[23]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/rotation",
+  "from": "180",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/type",
+  "from": "'sofa_l'",
+  "to": "'rug'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/w",
+  "from": "2.9",
+  "to": "3.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/x",
+  "from": "-2.2",
+  "to": "-2.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[23]/z",
+  "from": "-14.5",
+  "to": "-15.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/d",
+  "from": "0.75",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/finish/body",
+  "from": "'#F4F1EA'",
+  "to": "'#2D343E'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[24]/finish/front",
+  "value_preview": "'#2A2F36'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/finish/wood",
+  "from": "'#5A3B28'",
+  "to": "'#5C3A24'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/h",
+  "from": "0.42",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/id",
+  "from": "'l3_sh_ct'",
+  "to": "'l3_sh_media'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[24]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/type",
+  "from": "'coffee_table'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:builtin_media_wall'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/w",
+  "from": "1.2",
+  "to": "3.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/x",
+  "from": "-2.4",
+  "to": "-2.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[24]/z",
+  "from": "-16.4",
+  "to": "-18.92"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/d",
+  "from": "3.2",
+  "to": "0.12"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[25]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[25]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[25]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/h",
+  "from": "0.02",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/id",
+  "from": "'l3_sh_rug'",
+  "to": "'l3_sh_sconce_1'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/type",
+  "from": "'rug'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/w",
+  "from": "3.6",
+  "to": "0.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/x",
+  "from": "-2.3",
+  "to": "-0.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[25]/z",
+  "from": "-15.4",
+  "to": "-19.12"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/d",
+  "from": "0.05",
+  "to": "0.12"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[26]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[26]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[26]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/h",
+  "from": "0.24",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/id",
+  "from": "'l3_sh_ctrl_panel'",
+  "to": "'l3_sh_sconce_2'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[26]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/rotation",
+  "from": "270",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/type",
+  "from": "'wall_switch'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/w",
+  "from": "0.24",
+  "to": "0.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[26]/x",
+  "from": "-6.28",
+  "to": "-4.9"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[26]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/d",
+  "from": "0.08",
+  "to": "1.9"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[27]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/h",
+  "from": "0.85",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/id",
+  "from": "'l3_sh_smart_disp'",
+  "to": "'l3_sh_sofa'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/name",
+  "from": "'Smart Home Telemetry Matrix Display'",
+  "to": "'Living Scenario Sofa Suite'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/rotation",
+  "from": "270",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/type",
+  "from": "'tv_wall'",
+  "to": "'sofa_l'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/w",
+  "from": "1.4",
+  "to": "2.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[27]/x",
+  "from": "-6.22",
+  "to": "-2.05"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[27]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/d",
+  "from": "0.45",
+  "to": "0.75"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[28]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/h",
+  "from": "2.4",
+  "to": "0.42"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/id",
+  "from": "'l3_brd_media'",
+  "to": "'l3_sh_ct'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[28]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/rotation",
+  "from": "270",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_media_wall'",
+  "to": "'coffee_table'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/w",
+  "from": "3.2",
+  "to": "1.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/x",
+  "from": "-7.25",
+  "to": "-2.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[28]/z",
+  "from": "-22.8",
+  "to": "-16.3"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/d",
+  "from": "0.15",
+  "to": "0.52"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[29]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/h",
+  "from": "1.8",
+  "to": "0.44"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/id",
+  "from": "'l3_brd_moss'",
+  "to": "'l3_sh_pouf_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/name",
+  "from": "'Boardroom Moss Acoustic Relief'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_moss_acoustic_hex'",
+  "to": "'stool'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[29]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/x",
+  "from": "-1.4",
+  "to": "-0.1"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[29]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[29]/z",
+  "from": "-26.22",
+  "to": "-16.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/d",
+  "from": "0.12",
+  "to": "0.15"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[2]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/h",
+  "from": "1.05",
+  "to": "1.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/id",
+  "from": "'l3_bal_s'",
+  "to": "'l3_brd_moss'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/name",
+  "from": "'L3 Atrium Glass Balustrade South'",
+  "to": "'Boardroom Moss Acoustic Relief'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_glass_balustrade'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:bio_moss_acoustic_hex'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/w",
+  "from": "2.4",
+  "to": "1.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/x",
+  "from": "-4.9",
+  "to": "-1.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[2]/z",
+  "from": "-0.82",
+  "to": "-26.28"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/d",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[30]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/h",
+  "from": "2.8",
+  "to": "0.44"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/id",
+  "from": "'l3_brd_col_ne'",
+  "to": "'l3_sh_pouf_2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[30]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'",
+  "to": "'stool'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/w",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/x",
+  "from": "0.15",
+  "to": "-0.15"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[30]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[30]/z",
+  "from": "-25.9",
+  "to": "-15.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/d",
+  "from": "1.5",
+  "to": "0.18"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/finish/body",
+  "from": "'#22252D'",
+  "to": "'#2F353D'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/finish/wood",
+  "from": "'#5A3B28'",
+  "to": "'#6B472D'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/h",
+  "from": "0.76",
+  "to": "2.7"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/id",
+  "from": "'l3_brd_table'",
+  "to": "'l3_sh_divider'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/name",
+  "from": "'DOMOLUX Boardroom Conference Table'",
+  "to": "'Showroom Threshold Slat Divider'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/type",
+  "from": "'table'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_slatted_divider'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/w",
+  "from": "4.4",
+  "to": "2.2"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[31]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[31]/z",
+  "from": "-22.8",
+  "to": "-13.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/d",
+  "from": "0.52",
+  "to": "0.4"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[32]/finish/body",
+  "value_preview": "'#3A5B47'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[32]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[32]/finish/wood",
+  "value_preview": "'#6B472D'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/h",
+  "from": "0.86",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/id",
+  "from": "'l3_brd_c1'",
+  "to": "'l3_sh_biopart'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[32]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/rotation",
+  "from": "180",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/type",
+  "from": "'chair'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:bio_architectural_partition'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/w",
+  "from": "0.52",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/x",
+  "from": "-4.6",
+  "to": "-0.22"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[32]/z",
+  "from": "-21.7",
+  "to": "-11.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/d",
+  "from": "0.52",
+  "to": "0.08"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[33]/finish/body",
+  "value_preview": "'#394D43'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[33]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[33]/finish/wood",
+  "value_preview": "'#6B472D'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/h",
+  "from": "0.86",
+  "to": "2.7"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/id",
+  "from": "'l3_brd_c2'",
+  "to": "'l3_sh_fluted_l'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[33]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/type",
+  "from": "'chair'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/w",
+  "from": "0.52",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/x",
+  "from": "-3.5",
+  "to": "-2.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[33]/z",
+  "from": "-21.7",
+  "to": "-9.34"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/d",
+  "from": "0.52",
+  "to": "0.05"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[34]/finish/body",
+  "value_preview": "'#D6D0C5'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[34]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[34]/finish/front",
+  "value_preview": "'#2A2F36'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/h",
+  "from": "0.86",
+  "to": "0.24"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/id",
+  "from": "'l3_brd_c3'",
+  "to": "'l3_sh_ctrl_panel'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[34]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/rotation",
+  "from": "180",
+  "to": "270"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/type",
+  "from": "'chair'",
+  "to": "'wall_switch'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/w",
+  "from": "0.52",
+  "to": "0.24"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/x",
+  "from": "-2.4",
+  "to": "-6.38"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[34]/z",
+  "from": "-21.7",
+  "to": "-15.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/d",
+  "from": "0.52",
+  "to": "0.08"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[35]/finish/body",
+  "value_preview": "'#282D35'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[35]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/h",
+  "from": "0.86",
+  "to": "0.85"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/id",
+  "from": "'l3_brd_c4'",
+  "to": "'l3_sh_smart_disp'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[35]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/rotation",
+  "from": "180",
+  "to": "270"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/type",
+  "from": "'chair'",
+  "to": "'tv_wall'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/w",
+  "from": "0.52",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/x",
+  "from": "-1.3",
+  "to": "-6.36"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[35]/z",
+  "from": "-21.7",
+  "to": "-12.3"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/d",
+  "from": "0.52",
+  "to": "0.78"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/finish/body",
+  "value_preview": "'#2B3038'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[36]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/h",
+  "from": "0.86",
+  "to": "0.76"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/id",
+  "from": "'l3_brd_c5'",
+  "to": "'l3_sh_kiosk_desk'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[36]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/rotation",
+  "from": "0",
+  "to": "270"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/type",
+  "from": "'chair'",
+  "to": "'desk'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[36]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/w",
+  "from": "0.52",
+  "to": "1.6"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/x",
+  "from": "-4.6",
+  "to": "-5.4"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[36]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[36]/z",
+  "from": "-23.9",
+  "to": "-10.35"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/d",
+  "from": "0.52",
+  "to": "0.62"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/finish/body",
+  "value_preview": "'#2B3038'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/finish/fabric",
+  "from": "'#8C5230'",
+  "to": "'#556B5D'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/h",
+  "from": "0.86",
+  "to": "0.96"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/id",
+  "from": "'l3_brd_c6'",
+  "to": "'l3_sh_kiosk_chair'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[37]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/type",
+  "from": "'chair'",
+  "to": "'office_chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/w",
+  "from": "0.52",
+  "to": "0.62"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/x",
+  "from": "-3.5",
+  "to": "-4.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[37]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[37]/z",
+  "from": "-23.9",
+  "to": "-10.35"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/d",
+  "from": "0.52",
+  "to": "0.42"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/finish/body",
+  "value_preview": "'#2D323A'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[38]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[38]/h",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/id",
+  "from": "'l3_brd_c7'",
+  "to": "'l3_sh_shelf_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[38]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/type",
+  "from": "'chair'",
+  "to": "'shelf'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/w",
+  "from": "0.52",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/x",
+  "from": "-2.4",
+  "to": "-1.45"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[38]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[38]/z",
+  "from": "-23.9",
+  "to": "-9.62"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/d",
+  "from": "0.52",
+  "to": "0.42"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/finish/body",
+  "value_preview": "'#2D323A'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[39]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[39]/h",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/id",
+  "from": "'l3_brd_c8'",
+  "to": "'l3_sh_shelf_2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[39]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/type",
+  "from": "'chair'",
+  "to": "'shelf'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/w",
+  "from": "0.52",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/x",
+  "from": "-1.3",
+  "to": "0.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[39]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[39]/z",
+  "from": "-23.9",
+  "to": "-17.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/d",
+  "from": "0.9",
+  "to": "0.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/finish/body",
+  "from": "'#F4F1EA'",
+  "to": "'#444B57'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[3]/finish/front",
+  "value_preview": "'#F4F1EA'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/finish/wood",
+  "from": "'#5A3B28'",
+  "to": "'#6D492F'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/h",
+  "from": "1.04",
+  "to": "2.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/id",
+  "from": "'l3_rec_desk'",
+  "to": "'l3_brd_col_ne'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[3]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/type",
+  "from": "'desk'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/w",
+  "from": "2.4",
+  "to": "0.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/x",
+  "from": "-2.2",
+  "to": "0.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[3]/z",
+  "from": "0.4",
+  "to": "-26.02"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/d",
+  "from": "1.1",
+  "to": "0.58"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[40]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/h",
+  "from": "2.4",
+  "to": "1.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/id",
+  "from": "'l3_brd_tree'",
+  "to": "'l3_sh_plant_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[40]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter'",
+  "to": "'plant'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/w",
+  "from": "1.1",
+  "to": "0.58"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/x",
+  "from": "-0.1",
+  "to": "-5.95"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[40]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[40]/z",
+  "from": "-20.1",
+  "to": "-18.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/d",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[41]/h",
+  "from": "0.25",
+  "to": "1.78"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[41]/id",
+  "from": "'l3_brd_cove'",
+  "to": "'l3_sh_lamp_fl'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[41]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_cove_ceiling'",
+  "to": "'lamp_floor'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[41]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[41]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[41]/z",
+  "from": "-22.8",
+  "to": "-13.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/d",
+  "from": "0.08",
+  "to": "0.06"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/entity",
+  "from": "'light.l3_boardroom'",
+  "to": "'light.l3_showroom'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[42]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/glow_color",
+  "from": "'#ffffff'",
+  "to": "'#fff4e4'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/h",
+  "from": "0.08",
+  "to": "0.18"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/id",
+  "from": "'l3_brd_chan'",
+  "to": "'l3_sh_track'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_magnetic_track'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[42]/w",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[42]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[42]/z",
+  "from": "-22.8",
+  "to": "-11.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/d",
+  "from": "0.08",
+  "to": "0.4"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[43]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[43]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/h",
+  "from": "2.7",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/id",
+  "from": "'l3_ceo_fluted'",
+  "to": "'lamp_l3_showroom'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[43]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel'",
+  "to": "'lamp_ceiling'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/w",
+  "from": "2.4",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[43]/z",
+  "from": "8.48",
+  "to": "-14.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/d",
+  "from": "0.28",
+  "to": "2.6"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[44]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/h",
+  "from": "2.1",
+  "to": "3.6"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/id",
+  "from": "'l3_ceo_niche'",
+  "to": "'l3_stairs_core'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/name",
+  "from": "'CEO Sculptural Object Niche'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/rotation",
+  "from": "270",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_wall_niche'",
+  "to": "'stairs_u'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/w",
+  "from": "1.2",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/x",
+  "from": "-6.2",
+  "to": "-4.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[44]/z",
+  "from": "10.6",
+  "to": "-2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/d",
+  "from": "0.6",
+  "to": "0.12"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[45]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/h",
+  "from": "2.4",
+  "to": "1.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/id",
+  "from": "'l3_ceo_wardrobe'",
+  "to": "'l3_bal_e'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/name",
+  "from": "'CEO Executive Coat & Storage Bay'",
+  "to": "'L3 Atrium Glass Balustrade East'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/rotation",
+  "from": "180",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_wardrobe_bay'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_glass_balustrade'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[45]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/x",
+  "from": "-5.2",
+  "to": "-3.55"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[45]/z",
+  "from": "17.85",
+  "to": "-2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/d",
+  "from": "0.95",
+  "to": "0.12"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/finish/body",
+  "from": "'#22252D'",
+  "to": "'#B8964C'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[46]/finish/front",
+  "value_preview": "'#D5DCE2'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[46]/finish/wood",
+  "value_preview": "'#5A3B28'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/h",
+  "from": "0.76",
+  "to": "1.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/id",
+  "from": "'l3_ceo_desk'",
+  "to": "'l3_bal_s'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/name",
+  "from": "'CEO Architectural Executive Desk'",
+  "to": "'L3 Atrium Glass Balustrade South'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/type",
+  "from": "'desk'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_glass_balustrade'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/w",
+  "from": "2.2",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/x",
+  "from": "-2.9",
+  "to": "-4.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[46]/z",
+  "from": "10.6",
+  "to": "-0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/d",
+  "from": "0.72",
+  "to": "0.9"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[47]/finish/body",
+  "value_preview": "'#2D333D'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[47]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[47]/finish/front",
+  "value_preview": "'#EFEAE0'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[47]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/h",
+  "from": "1.05",
+  "to": "1.06"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/id",
+  "from": "'l3_ceo_chair'",
+  "to": "'l3_rec_desk'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[47]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/type",
+  "from": "'office_chair'",
+  "to": "'desk'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[47]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/w",
+  "from": "0.72",
+  "to": "2.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/x",
+  "from": "-2.9",
+  "to": "-2.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[47]/z",
+  "from": "9.5",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/d",
+  "from": "0.18",
+  "to": "0.68"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[48]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[48]/h",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/id",
+  "from": "'l3_ceo_slat'",
+  "to": "'l3_rec_chair'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[48]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_slatted_divider'",
+  "to": "'office_chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/w",
+  "from": "2.2",
+  "to": "0.68"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/x",
+  "from": "-4.4",
+  "to": "-1.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[48]/z",
+  "from": "13.8",
+  "to": "0.45"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[49]/d",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[49]/finish/body",
+  "value_preview": "'#DFD8CE'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[49]/finish/fabric",
+  "value_preview": "'#E6DFD3'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/finish/wood",
+  "from": "'#5A3B28'",
+  "to": "'#5C3A24'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/h",
+  "from": "0.82",
+  "to": "2.35"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/id",
+  "from": "'l3_ceo_sofa'",
+  "to": "'l3_rec_tree'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/name",
+  "from": "'Client Collaboration Lounge Sofa'",
+  "to": "'Atrium Hero Sculptural Tree'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/rotation",
+  "from": "180",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/type",
+  "from": "'sofa'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[49]/w",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/x",
+  "from": "-2.2",
+  "to": "-0.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[49]/z",
+  "from": "16.9",
+  "to": "-2.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/d",
+  "from": "0.68",
+  "to": "1.48"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[4]/finish/body",
+  "value_preview": "'#252A32'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[4]/finish/fabric",
+  "value_preview": "'#454D5C'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[4]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[4]/h",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/id",
+  "from": "'l3_rec_chair'",
+  "to": "'l3_brd_table'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[4]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/type",
+  "from": "'office_chair'",
+  "to": "'table'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[4]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/w",
+  "from": "0.68",
+  "to": "4.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/x",
+  "from": "-1.3",
+  "to": "-2.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[4]/z",
+  "from": "0.4",
+  "to": "-22.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/d",
+  "from": "0.85",
+  "to": "0.68"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[50]/finish/body",
+  "value_preview": "'#D8D1C6'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[50]/finish/fabric",
+  "value_preview": "'#8C5230'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[50]/finish/wood",
+  "value_preview": "'#6D442B'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/h",
+  "from": "0.82",
+  "to": "0.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/id",
+  "from": "'l3_ceo_arm'",
+  "to": "'l3_rec_bench'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[50]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/rotation",
+  "from": "90",
+  "to": "162"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/type",
+  "from": "'armchair'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:bio_planter_bench'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[50]/w",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/x",
+  "from": "-0.5",
+  "to": "-2.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[50]/z",
+  "from": "15.2",
+  "to": "2.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/d",
+  "from": "0.7",
+  "to": "1.8"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/finish/body",
+  "value_preview": "'#A97B60'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/finish/fabric",
+  "value_preview": "'#C99A7E'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[51]/finish/wood",
+  "value_preview": "'#F4F1EA'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/h",
+  "from": "0.42",
+  "to": "0.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/id",
+  "from": "'l3_ceo_ct'",
+  "to": "'l3_rec_wait_rug'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[51]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/type",
+  "from": "'coffee_table'",
+  "to": "'rug'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/w",
+  "from": "1.1",
+  "to": "2.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/x",
+  "from": "-2.2",
+  "to": "-4.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[51]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[51]/z",
+  "from": "15.3",
+  "to": "1.75"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/d",
+  "from": "1.1",
+  "to": "0.8"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[52]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/h",
+  "from": "2.4",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/id",
+  "from": "'l3_ceo_tree'",
+  "to": "'l3_rec_wait_arm1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[52]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/rotation",
+  "from": "0",
+  "to": "315"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter'",
+  "to": "'armchair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/w",
+  "from": "1.1",
+  "to": "0.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[52]/x",
+  "from": "-0.2",
+  "to": "-5.22"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[52]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[52]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/d",
+  "from": "1.1",
+  "to": "0.8"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[53]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[53]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[53]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/h",
+  "from": "1.4",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/id",
+  "from": "'l3_ceo_pendant'",
+  "to": "'l3_rec_wait_arm2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[53]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/rotation",
+  "from": "0",
+  "to": "45"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_pendant_cluster'",
+  "to": "'armchair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/w",
+  "from": "1.1",
+  "to": "0.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/x",
+  "from": "-2.2",
+  "to": "-3.88"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[53]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[53]/z",
+  "from": "15.5",
+  "to": "1.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/d",
+  "from": "1.3",
+  "to": "0.72"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/finish/body",
+  "from": "'#B99A5B'",
+  "to": "'#E6DFD3'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/finish/wood",
+  "from": "'#22252D'",
+  "to": "'#5C3A24'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/h",
+  "from": "0.86",
+  "to": "0.42"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/id",
+  "from": "'l3_lab_bench'",
+  "to": "'l3_rec_wait_ct'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/name",
+  "from": "'Smart-Home Hardware Test Bench'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/type",
+  "from": "'table'",
+  "to": "'coffee_table'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/w",
+  "from": "3.6",
+  "to": "0.72"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/x",
+  "from": "-3.4",
+  "to": "-4.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[54]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[54]/z",
+  "from": "26.2",
+  "to": "2.15"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/d",
+  "from": "0.65",
+  "to": "0.06"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[55]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/h",
+  "from": "0.98",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/id",
+  "from": "'l3_lab_oc1'",
+  "to": "'l3_rec_neon'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[55]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/type",
+  "from": "'office_chair'",
+  "to": "'neon_sign'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/w",
+  "from": "0.65",
+  "to": "1.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/x",
+  "from": "-4.4",
+  "to": "0.54"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[55]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[55]/z",
+  "from": "25.2",
+  "to": "-2.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/d",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[56]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/h",
+  "from": "0.98",
+  "to": "1.78"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/id",
+  "from": "'l3_lab_oc2'",
+  "to": "'l3_rec_coat'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[56]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/type",
+  "from": "'office_chair'",
+  "to": "'coat_rack'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/w",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/x",
+  "from": "-2.4",
+  "to": "-5.85"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[56]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[56]/z",
+  "from": "25.2",
+  "to": "-0.45"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/d",
+  "from": "0.65",
+  "to": "0.38"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[57]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/h",
+  "from": "2.4",
+  "to": "0.88"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/id",
+  "from": "'l3_lab_pantry'",
+  "to": "'l3_rec_vitrine'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/name",
+  "from": "'Lab Instrumentation & Rack Tower'",
+  "to": "'Flagship Atrium Staircase L3-L4'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_pantry_cabinet'",
+  "to": "'sideboard'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/w",
+  "from": "1.2",
+  "to": "1.6"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[57]/x",
+  "from": "-7.35",
+  "to": "-7.62"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[57]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[57]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/d",
+  "from": "0.18",
+  "to": "0.05"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[58]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/h",
+  "from": "2.7",
+  "to": "0.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/id",
+  "from": "'l3_lab_slat'",
+  "to": "'l3_rec_art_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[58]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/rotation",
+  "from": "90",
+  "to": "270"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_slatted_divider'",
+  "to": "'tv_wall'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[58]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/w",
+  "from": "2.2",
+  "to": "1.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[58]/x",
+  "from": "-5.4",
+  "to": "-7.81"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[58]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[58]/z",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/d",
+  "from": "0.15",
+  "to": "0.05"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[59]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/h",
+  "from": "1.8",
+  "to": "0.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/id",
+  "from": "'l3_lab_moss'",
+  "to": "'l3_rec_art_2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[59]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/rotation",
+  "from": "0",
+  "to": "270"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_moss_acoustic_hex'",
+  "to": "'tv_wall'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[59]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[59]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[59]/x",
+  "from": "-3.4",
+  "to": "-7.81"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[59]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[59]/z",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/d",
+  "from": "0.35",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[5]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/h",
+  "from": "0.28",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/id",
+  "from": "'l3_rec_console'",
+  "to": "'l3_brd_c1'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[5]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/rotation",
+  "from": "90",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_entry_console'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/w",
+  "from": "1.4",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/x",
+  "from": "-6.66",
+  "to": "-4.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[5]/z",
+  "from": "-7.2",
+  "to": "-21.72"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/d",
+  "from": "0.06",
+  "to": "0.05"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/h",
+  "from": "0.18",
+  "to": "0.95"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/id",
+  "from": "'l3_lab_track_1'",
+  "to": "'l3_rec_art_3'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/rotation",
+  "from": "0",
+  "to": "270"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_magnetic_track'",
+  "to": "'tv_wall'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/w",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[60]/x",
+  "from": "-3.4",
+  "to": "-7.81"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[60]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[60]/z",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/d",
+  "from": "0.05",
+  "to": "0.54"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[61]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/h",
+  "from": "0.16",
+  "to": "1.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/id",
+  "from": "'l3_lab_sock'",
+  "to": "'l3_rec_plant_s'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[61]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/rotation",
+  "from": "270",
+  "to": "0"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/type",
+  "from": "'wall_socket'",
+  "to": "'plant'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/w",
+  "from": "0.16",
+  "to": "0.54"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[61]/x",
+  "from": "-7.75",
+  "to": "-7.05"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[61]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[61]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/d",
+  "from": "0.25",
+  "to": "0.35"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[62]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/h",
+  "from": "0.08",
+  "to": "0.28"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/id",
+  "from": "'l3_lab_ap'",
+  "to": "'l3_rec_console'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[62]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/rotation",
+  "from": "180",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/type",
+  "from": "'wifi_ap'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:builtin_entry_console'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/w",
+  "from": "0.25",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[62]/x",
+  "from": "-3.4",
+  "to": "-6.66"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[62]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/d",
+  "from": "1.1",
+  "to": "0.65"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[63]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/h",
+  "from": "0.92",
+  "to": "2.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/id",
+  "from": "'l3_kit_island'",
+  "to": "'l3_rec_col_n'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/name",
+  "from": "'DOMOLUX Bookmatched Calacatta Tasting Island'",
+  "to": "'Fluted Oak Arrival Column North'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_waterfall_island'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/w",
+  "from": "2.8",
+  "to": "0.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/x",
+  "from": "-11.4",
+  "to": "-3.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[63]/z",
+  "from": "14.5",
+  "to": "-3.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/d",
+  "from": "0.44",
+  "to": "0.65"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[64]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/h",
+  "from": "0.74",
+  "to": "2.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/id",
+  "from": "'l3_kit_bs1'",
+  "to": "'l3_rec_col_s'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[64]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/type",
+  "from": "'bar_stool'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/w",
+  "from": "0.44",
+  "to": "0.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/x",
+  "from": "-12.3",
+  "to": "-5.92"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[64]/z",
+  "from": "13.4",
+  "to": "3.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/d",
+  "from": "0.44",
+  "to": "0.28"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[65]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/h",
+  "from": "0.74",
+  "to": "2.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/id",
+  "from": "'l3_kit_bs2'",
+  "to": "'l3_rec_niche'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[65]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/type",
+  "from": "'bar_stool'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_wall_niche'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/w",
+  "from": "0.44",
+  "to": "1.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/x",
+  "from": "-11.4",
+  "to": "-6.58"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[65]/z",
+  "from": "13.4",
+  "to": "14.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/d",
+  "from": "0.44",
+  "to": "0.08"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[66]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[66]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[66]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/h",
+  "from": "0.74",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/id",
+  "from": "'l3_kit_bs3'",
+  "to": "'l3_spine_lin_n'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/type",
+  "from": "'bar_stool'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/w",
+  "from": "0.44",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/x",
+  "from": "-10.5",
+  "to": "-7.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[66]/z",
+  "from": "13.4",
+  "to": "-12.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/d",
+  "from": "0.65",
+  "to": "0.08"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[67]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[67]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[67]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/h",
+  "from": "2.4",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/id",
+  "from": "'l3_kit_pantry_1'",
+  "to": "'l3_spine_lin_s'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[67]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/rotation",
+  "from": "270",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_pantry_cabinet'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_linear_channel'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/w",
+  "from": "1.2",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/x",
+  "from": "-14.5",
+  "to": "-7.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[67]/z",
+  "from": "12.2",
+  "to": "12.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/d",
+  "from": "0.65",
+  "to": "0.12"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[68]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[68]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[68]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/h",
+  "from": "2.4",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/id",
+  "from": "'l3_kit_pantry_2'",
+  "to": "'l3_spine_sconce_1'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[68]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_pantry_cabinet'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/w",
+  "from": "1.2",
+  "to": "0.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/x",
+  "from": "-14.5",
+  "to": "-7.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[68]/z",
+  "from": "13.6",
+  "to": "5.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/d",
+  "from": "0.7",
+  "to": "0.12"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[69]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[69]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[69]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/h",
+  "from": "0.95",
+  "to": "0.45"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/id",
+  "from": "'l3_kit_bench'",
+  "to": "'l3_spine_sconce_2'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[69]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/rotation",
+  "from": "90",
+  "to": "270"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_planter_bench'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/w",
+  "from": "2.2",
+  "to": "0.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/x",
+  "from": "-9.2",
+  "to": "-7.75"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[69]/z",
+  "from": "18.2",
+  "to": "14.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/d",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[6]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/h",
+  "from": "2.8",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/id",
+  "from": "'l3_rec_col_n'",
+  "to": "'l3_brd_c2'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[6]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/w",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/x",
+  "from": "-3.4",
+  "to": "-3.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[6]/z",
+  "from": "-3.8",
+  "to": "-21.72"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/d",
+  "from": "1.3",
+  "to": "1.1"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[70]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[70]/finish/body",
+  "value_preview": "'#C49A45'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[70]/finish/front",
+  "value_preview": "'#FFF5DF'"
+ },
+ {
+  "op": "remove",
+  "path": "/floors[2]/furniture[70]/finish/wood",
+  "value_preview": "'#5A3B28'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[70]/glow_color",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/h",
+  "from": "0.75",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/id",
+  "from": "'l3_kit_round'",
+  "to": "'l3_rec_pendant'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/type",
+  "from": "'table_round'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:light_pendant_cluster'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/w",
+  "from": "1.3",
+  "to": "1.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/x",
+  "from": "-12.2",
+  "to": "-2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[70]/z",
+  "from": "18.2",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/d",
+  "from": "0.5",
+  "to": "0.4"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[71]/entity",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[71]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/h",
+  "from": "0.84",
+  "to": "0.08"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/id",
+  "from": "'l3_kit_c1'",
+  "to": "'lamp_l3_reception'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/rotation",
+  "from": "270",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/type",
+  "from": "'chair'",
+  "to": "'lamp_ceiling'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/w",
+  "from": "0.5",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/x",
+  "from": "-13.1",
+  "to": "-2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[71]/z",
+  "from": "18.2",
+  "to": "0.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/d",
+  "from": "0.5",
+  "to": "0.08"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[72]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/h",
+  "from": "0.84",
+  "to": "2.7"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/id",
+  "from": "'l3_kit_c2'",
+  "to": "'l3_ceo_fluted'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[72]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/rotation",
+  "from": "90",
+  "to": "0"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/type",
+  "from": "'chair'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_fluted_wall_panel'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/w",
+  "from": "0.5",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/x",
+  "from": "-11.3",
+  "to": "-2.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[72]/z",
+  "from": "18.2",
+  "to": "8.42"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/d",
+  "from": "1.1",
+  "to": "0.28"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[73]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[73]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[73]/glow_color",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/h",
+  "from": "1.4",
+  "to": "2.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/id",
+  "from": "'l3_kit_pendant'",
+  "to": "'l3_ceo_niche'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[73]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/rotation",
+  "from": "0",
+  "to": "270"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_pendant_cluster'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_wall_niche'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/w",
+  "from": "1.1",
+  "to": "1.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/x",
+  "from": "-11.4",
+  "to": "-6.26"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[73]/z",
+  "from": "14.5",
+  "to": "10.55"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/d",
+  "from": "0.55",
+  "to": "0.18"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[74]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/h",
+  "from": "0.85",
+  "to": "2.7"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/id",
+  "from": "'l3_b1_vanity'",
+  "to": "'l3_ceo_slat'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/name",
+  "from": "'Executive Bath 1 Dual Vanity'",
+  "to": "'Executive Study / Lounge Screen'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_double_vanity'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:arch_slatted_divider'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/w",
+  "from": "1.8",
+  "to": "2.2"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[74]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[74]/z",
+  "from": "2.25",
+  "to": "13.8"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/d",
+  "from": "0.68",
+  "to": "0.6"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[75]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/h",
+  "from": "0.78",
+  "to": "2.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/id",
+  "from": "'l3_b1_wc'",
+  "to": "'l3_ceo_wardrobe'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[75]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/type",
+  "from": "'wc'",
+  "to": "'pack:domolux.signature_assets_phase_2_4:builtin_wardrobe_bay'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[75]/w",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/x",
+  "from": "-10.6",
+  "to": "-5.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[75]/z",
+  "from": "3.85",
+  "to": "17.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/d",
+  "from": "0.12",
+  "to": "0.95"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[76]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[76]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/h",
+  "from": "0.45",
+  "to": "0.76"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/id",
+  "from": "'l3_b1_sconce'",
+  "to": "'l3_ceo_desk'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[76]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'desk'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[76]/variant",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/w",
+  "from": "0.15",
+  "to": "2.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/x",
+  "from": "-8.9",
+  "to": "-2.9"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[76]/z",
+  "from": "1.98",
+  "to": "10.65"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/d",
+  "from": "0.55",
+  "to": "0.72"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[77]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/h",
+  "from": "0.85",
+  "to": "1.05"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/id",
+  "from": "'l3_b2_vanity'",
+  "to": "'l3_ceo_chair'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[77]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:builtin_double_vanity'",
+  "to": "'office_chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/w",
+  "from": "1.8",
+  "to": "0.72"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[77]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[77]/z",
+  "from": "5.25",
+  "to": "9.45"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/d",
+  "from": "0.68",
+  "to": "0.58"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[78]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/h",
+  "from": "0.78",
+  "to": "0.84"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/id",
+  "from": "'l3_b2_wc'",
+  "to": "'l3_ceo_guest_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[78]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/type",
+  "from": "'wc'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/w",
+  "from": "0.48",
+  "to": "0.58"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/x",
+  "from": "-10.6",
+  "to": "-3.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[78]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[78]/z",
+  "from": "7.1",
+  "to": "11.78"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/d",
+  "from": "0.12",
+  "to": "0.58"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[79]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[79]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/h",
+  "from": "0.45",
+  "to": "0.84"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/id",
+  "from": "'l3_b2_sconce'",
+  "to": "'l3_ceo_guest_2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[79]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:light_wall_washer_sconce'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/w",
+  "from": "0.15",
+  "to": "0.58"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/x",
+  "from": "-8.9",
+  "to": "-2.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[79]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[79]/z",
+  "from": "4.98",
+  "to": "11.78"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/d",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[7]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/h",
+  "from": "2.8",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/id",
+  "from": "'l3_rec_col_s'",
+  "to": "'l3_brd_c3'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[7]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_column_cladding'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/w",
+  "from": "0.65",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/x",
+  "from": "-5.95",
+  "to": "-2.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[7]/z",
+  "from": "3.3",
+  "to": "-21.72"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/d",
+  "from": "0.4",
+  "to": "3.3"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[80]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/finish",
+  "value_preview": "{'fabric': '#D5CBC0', 'body': '#B5A99B'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/h",
+  "from": "0.08",
+  "to": "0.02"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/id",
+  "from": "'lamp_l3_reception'",
+  "to": "'l3_ceo_rug'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[80]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'rug'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/w",
+  "from": "0.4",
+  "to": "4.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/x",
+  "from": "-2.2",
+  "to": "-1.95"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[80]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[80]/z",
+  "from": "0.4",
+  "to": "15.7"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/d",
+  "from": "0.4",
+  "to": "0.92"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[81]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[81]/finish",
+  "value_preview": "{'fabric': '#EAE3D5', 'wood': '#5C3A24'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/h",
+  "from": "0.08",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/id",
+  "from": "'lamp_l3_showroom'",
+  "to": "'l3_ceo_sofa'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[81]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/rotation",
+  "from": "0",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'sofa'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/w",
+  "from": "0.4",
+  "to": "2.5"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[81]/x",
+  "from": "-2.9",
+  "to": "-2.2"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[81]/z",
+  "from": "float",
+  "to": "int"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/d",
+  "from": "0.4",
+  "to": "0.85"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[82]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[82]/finish",
+  "value_preview": "{'fabric': '#9A5635', 'wood': '#5C3A24'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/h",
+  "from": "0.08",
+  "to": "0.82"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/id",
+  "from": "'lamp_l3_boardroom'",
+  "to": "'l3_ceo_arm'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/rotation",
+  "from": "0",
+  "to": "90"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'armchair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/w",
+  "from": "0.4",
+  "to": "0.85"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[82]/x",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[82]/z",
+  "from": "-22.8",
+  "to": "15.3"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/d",
+  "from": "0.4",
+  "to": "0.7"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[83]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[83]/finish",
+  "value_preview": "{'wood': '#5C3A24', 'body': '#E6DFD3'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/h",
+  "from": "0.08",
+  "to": "0.42"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/id",
+  "from": "'lamp_l3_exec'",
+  "to": "'l3_ceo_ct'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'coffee_table'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/w",
+  "from": "0.4",
+  "to": "1.1"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/x",
+  "from": "-2.9",
+  "to": "-2.2"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[83]/z",
+  "from": "13.3",
+  "to": "15.4"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/d",
+  "from": "0.4",
+  "to": "0.42"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[84]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/finish",
+  "value_preview": "{'wood': '#6D442B', 'body': '#252A32'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/h",
+  "from": "0.08",
+  "to": "2.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/id",
+  "from": "'lamp_l3_lab'",
+  "to": "'l3_ceo_bk_1'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[84]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'bookcase'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/w",
+  "from": "0.4",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/x",
+  "from": "-3.4",
+  "to": "-5.25"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[84]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[84]/z",
+  "from": "26.2",
+  "to": "8.6"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/camera",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/control",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/cover_mode",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/d",
+  "from": "0.4",
+  "to": "0.42"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[85]/entity",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/fan",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/finish",
+  "value_preview": "{'wood': '#6D442B', 'body': '#252A32'}"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/h",
+  "from": "0.08",
+  "to": "2.15"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/id",
+  "from": "'lamp_l3_hospitality'",
+  "to": "'l3_ceo_bk_2'"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/light",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/lights",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/lock",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/media",
+  "value_preview": "None"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[85]/name",
+  "from": "NoneType",
+  "to": "str"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/screen",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/secondary",
+  "value_preview": "None"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/tilt_entity",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/type",
+  "from": "'lamp_ceiling'",
+  "to": "'bookcase'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/w",
+  "from": "0.4",
+  "to": "1.4"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/x",
+  "from": "-11.4",
+  "to": "-0.55"
+ },
+ {
+  "op": "add",
+  "path": "/floors[2]/furniture[85]/y",
+  "value_preview": "None"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[85]/z",
+  "from": "15.6",
+  "to": "8.6"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/d",
+  "from": "0.28",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[8]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/h",
+  "from": "2.1",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/id",
+  "from": "'l3_rec_niche'",
+  "to": "'l3_brd_c4'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[8]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/rotation",
+  "from": "90",
+  "to": "180"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:arch_wall_niche'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/w",
+  "from": "1.2",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/x",
+  "from": "-6.58",
+  "to": "-1.25"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[8]/z",
+  "from": "14.5",
+  "to": "-21.72"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/d",
+  "from": "1.1",
+  "to": "0.52"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[9]/finish",
+  "from": "NoneType",
+  "to": "dict"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/h",
+  "from": "2.4",
+  "to": "0.86"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/id",
+  "from": "'l3_rec_tree'",
+  "to": "'l3_brd_c5'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[9]/name",
+  "from": "str",
+  "to": "NoneType"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/type",
+  "from": "'pack:domolux.signature_assets_phase_2_4:bio_indoor_tree_planter'",
+  "to": "'chair'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/w",
+  "from": "1.1",
+  "to": "0.52"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/furniture[9]/x",
+  "from": "-0.3",
+  "to": "-4.25"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/furniture[9]/z",
+  "from": "int",
+  "to": "float"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[0]/wall_color",
+  "from": "'#EFECE4'",
+  "to": "'#ECE6DC'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[0]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[1]/wall_color",
+  "from": "'#EDE9E0'",
+  "to": "'#D9E2DA'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[1]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[2]/wall_color",
+  "from": "'#F2EEE6'",
+  "to": "'#EFE9DF'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[2]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[3]/wall_color",
+  "from": "'#EDE8DF'",
+  "to": "'#ECE5D9'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[3]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[4]/wall_color",
+  "from": "'#EAE7E0'",
+  "to": "'#DDE5EC'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[4]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[5]/wall_color",
+  "from": "'#F0ECE4'",
+  "to": "'#F2E8DC'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[5]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[6]/floor_material",
+  "from": "'marble_calacatta'",
+  "to": "'tiles'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[6]/name",
+  "from": "'Executive Washroom Suite 1'",
+  "to": "'Executive Washroom & Server Utility'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[6]/wall_color",
+  "from": "'#F2EFE8'",
+  "to": "'#EEF1F2'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[6]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[7]/floor_material",
+  "from": "'marble_calacatta'",
+  "to": "'oak'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[7]/name",
+  "from": "'Executive Washroom Suite 2'",
+  "to": "'Private Rest & Recharge Suite'"
+ },
+ {
+  "op": "set",
+  "path": "/floors[2]/rooms[7]/wall_color",
+  "from": "'#F2EFE8'",
+  "to": "'#E8DED5'"
+ },
+ {
+  "op": "type_change",
+  "path": "/floors[2]/rooms[7]/wall_colors",
+  "from": "NoneType",
+  "to": "list"
+ }
+]

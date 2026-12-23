@@ -1,0 +1,199 @@
+{
+  "timestamp": "2026-12-23T16:10:34.187Z",
+  "release_version": "4.0.6",
+  "environment": "http://127.0.0.1:8125",
+  "plan": {
+    "id": "p4f02888302",
+    "revision": 25,
+    "sha256": "6a561f74f730ebd36fe8f5df08ccc5983cd47ce9d8bd58fd9fe6e0b796e9e8a2"
+  },
+  "uiState": {
+    "ok": true,
+    "planId": "p4f02888302",
+    "revision": 25,
+    "buildingSha256": "6a561f74f730ebd36fe8f5df08ccc5983cd47ce9d8bd58fd9fe6e0b796e9e8a2",
+    "backendVersion": "4.0.6",
+    "frontendVersion": "4.0.6",
+    "versionGap": null,
+    "effectiveLook": "cozy",
+    "landmarkSite": true,
+    "presentationTier": true,
+    "floor0Name": "Dental Clinic",
+    "floorNames": [
+      "Dental Clinic",
+      "Positive Agency",
+      "DOMOLUX",
+      "Law Firm",
+      "Terrace"
+    ],
+    "floorArchetypes": [
+      "clinic_travertine",
+      "studio_timber_steel",
+      "domolux_monolith",
+      "law_colonnade",
+      "rooftop_sky_resort"
+    ],
+    "level3Items": 162,
+    "stackedByDefault": true,
+    "exteriorShellAvailable": true,
+    "exteriorShellActive": true,
+    "hasEnvMap": true,
+    "toneMapping": 4,
+    "shadowType": 2,
+    "namedSiteAndShellObjects": [
+      "site-stone",
+      "site-paving",
+      "site-metal",
+      "site-timber",
+      "site-foliage",
+      "site-vehicles",
+      "site-glow",
+      "site-water",
+      "site-arrival-furnishings",
+      "site-arrival-stone",
+      "site-arrival-metal",
+      "site-arrival-timber",
+      "site-arrival-glow",
+      "site-arrival-water",
+      "site-monolith-sign-w",
+      "site-monolith-sign-e",
+      "domolux-exterior-shell"
+    ],
+    "envelopeObjects": [
+      "arch-envelope-floor_level_01_clinic",
+      "arch-envelope-floor_level_02_design",
+      "arch-envelope-floor_level_03_domolux",
+      "arch-envelope-floor_level_04_law",
+      "arch-envelope-floor_level_05_rooftop"
+    ]
+  },
+  "shellAudit": {
+    "01_full_landmark_site_hero.png": {
+      "shellActive": true,
+      "look": "cozy",
+      "floor": null,
+      "sun": 18.5
+    },
+    "02_ground_parking_and_landscape.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": null,
+      "sun": 52
+    },
+    "03_entrance_plaza_and_reflecting_pools.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_01_clinic",
+      "sun": 52
+    },
+    "04_all_five_floors_stacked_elevation.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": null,
+      "sun": 52
+    },
+    "05_floors_apart_five_worlds.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": null,
+      "sun": 52
+    },
+    "06_level3_domolux_phase7_interior.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_03_domolux",
+      "sun": 52
+    },
+    "07_level3_tech_lab_variants.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_03_domolux",
+      "sun": 52
+    },
+    "08_level3_ceo_executive_office.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_03_domolux",
+      "sun": 52
+    },
+    "09_level3_flagship_boardroom.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_03_domolux",
+      "sun": 52
+    },
+    "10_rooftop_terrace_and_crown.png": {
+      "shellActive": false,
+      "look": "cozy",
+      "floor": "floor_level_05_rooftop",
+      "sun": 52
+    },
+    "11_facade_and_signage_macro.png": {
+      "shellActive": true,
+      "look": "cozy",
+      "floor": null,
+      "sun": 18.5
+    },
+    "12_twilight_illumination.png": {
+      "shellActive": true,
+      "look": "cozy",
+      "floor": null,
+      "sun": -4.2
+    },
+    "13_plaza_eye_level_totem_and_vestibule.png": {
+      "shellActive": true,
+      "look": "cozy",
+      "floor": null,
+      "sun": 18.5
+    }
+  },
+  "performance": {
+    "sampleCount": 120,
+    "medianFrameMs": 16.7,
+    "p95FrameMs": 18.2,
+    "maxFrameMs": 19.1,
+    "approxFpsFromMedian": 60,
+    "drawCalls": 244,
+    "triangles": 31146,
+    "geometries": 320,
+    "textures": 71,
+    "programs": 83
+  },
+  "textureRequests": {
+    "count": 12,
+    "failed": 0,
+    "unique": [
+      "calacatta_diffuse.png",
+      "calacatta_roughness.png",
+      "calacatta_normal.png",
+      "oak_smoked_diffuse.png",
+      "oak_smoked_roughness.png",
+      "oak_smoked_normal.png",
+      "brass_brushed_diffuse.png",
+      "brass_brushed_roughness.png",
+      "brass_brushed_normal.png",
+      "walnut_roughness.png",
+      "walnut_diffuse.png",
+      "walnut_normal.png"
+    ]
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "neonLogErrors": [],
+  "captures": [
+    "01_full_landmark_site_hero.png",
+    "02_ground_parking_and_landscape.png",
+    "03_entrance_plaza_and_reflecting_pools.png",
+    "04_all_five_floors_stacked_elevation.png",
+    "05_floors_apart_five_worlds.png",
+    "06_level3_domolux_phase7_interior.png",
+    "07_level3_tech_lab_variants.png",
+    "08_level3_ceo_executive_office.png",
+    "09_level3_flagship_boardroom.png",
+    "10_rooftop_terrace_and_crown.png",
+    "11_facade_and_signage_macro.png",
+    "12_twilight_illumination.png",
+    "13_plaza_eye_level_totem_and_vestibule.png"
+  ]
+}

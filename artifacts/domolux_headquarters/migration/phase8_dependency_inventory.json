@@ -1,0 +1,104 @@
+{
+ "release_version": "4.0.6",
+ "new_pack_dependencies": [],
+ "new_signed_assets": [],
+ "signing_required": false,
+ "trusted_keys_unchanged": true,
+ "packs": {
+  "source_environment_packs": [
+   "domolux.signature_assets_phase_2_4"
+  ],
+  "production_packs_total": 105,
+  "production_has_signature_pack": true,
+  "note": "Production already imports domolux.signature_assets_phase_2_4 (20 items); the source project references only pack:domolux.signature_assets_phase_2_4:* (117 placements, identical in both)."
+ },
+ "backend_fields_required": {
+  "existing_and_already_supported_in_production_4_0_5": [
+   "variant (<=32 chars)",
+   "finish",
+   "wall_colors",
+   "floor_material",
+   "archetype (floor)",
+   "landmark_site",
+   "presentation_tier",
+   "sun_arc"
+  ],
+  "new_in_4_0_6": [],
+  "note": "Phase 8 and Phase 9 are frontend-only; no BUILDING_SCHEMA / SETTINGS_SCHEMA field was added."
+ },
+ "frontend_features_required": [
+  {
+   "phase": 6,
+   "module": "frontend/src/viewer/landmark-site.ts",
+   "markers": [
+    "landmark_site",
+    "buildLandmarkSiteGroup"
+   ]
+  },
+  {
+   "phase": 6,
+   "module": "frontend/src/viewer/facade-envelopes.ts",
+   "markers": [
+    "resolveFloorArchetype",
+    "buildFloorFacadeEnvelope"
+   ]
+  },
+  {
+   "phase": 6,
+   "module": "frontend/src/viewer/sun-arc.ts",
+   "markers": [
+    "sun_arc"
+   ]
+  },
+  {
+   "phase": 7,
+   "module": "frontend/src/viewer/furniture.ts",
+   "markers": [
+    "14 variants",
+    "stairs_u"
+   ]
+  },
+  {
+   "phase": 7,
+   "module": "frontend/src/looks.ts + panel.ts",
+   "markers": [
+    "resolvePanelTheme",
+    "cozy"
+   ]
+  },
+  {
+   "phase": 8,
+   "module": "frontend/src/viewer/signage3d.ts",
+   "markers": [
+    "pushExtrudedTenantSign",
+    "signReadAxis"
+   ]
+  },
+  {
+   "phase": 8,
+   "module": "frontend/src/viewer/facade-envelopes.ts",
+   "markers": [
+    "spandrel / atrium spine / anti-colonnade"
+   ]
+  },
+  {
+   "phase": 8,
+   "module": "frontend/src/panel.ts",
+   "markers": [
+    "effectiveExplode"
+   ]
+  },
+  {
+   "phase": 9,
+   "module": "frontend/src/presentation/*",
+   "markers": [
+    "domolux-exterior-shell",
+    "domolux_l1_limestone"
+   ]
+  }
+ ],
+ "must_install_before_promotion": [
+  "NeonPlan 3D integration release v4.0.6 (code). Production currently serves the v4.0.5 bundles."
+ ],
+ "assets_requiring_separate_signing": []
+}

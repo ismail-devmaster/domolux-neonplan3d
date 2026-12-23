@@ -1,0 +1,520 @@
+{
+ "target_plan_id": "pb644b45f7d",
+ "source_plan_id": "p4f02888302",
+ "floors": {
+  "floors[0] Dental Clinic": {
+   "floor_id": "floor_level_01_clinic",
+   "status": "modified",
+   "counts": {
+    "rooms": [
+     9,
+     9
+    ],
+    "openings": [
+     16,
+     16
+    ],
+    "furniture": [
+     53,
+     53
+    ],
+    "placements": [
+     0,
+     0
+    ],
+    "outdoor": [
+     0,
+     0
+    ],
+    "walls": [
+     0,
+     0
+    ]
+   },
+   "rooms": {
+    "unchanged": [
+     "l1_consult_1#0",
+     "l1_exam_suite_2#0",
+     "l1_grand_lobby#0",
+     "l1_north_treatment#0",
+     "l1_patient_waiting#0",
+     "l1_patient_wc_1#0",
+     "l1_patient_wc_2#0",
+     "l1_records_storage#0",
+     "l1_sterile_lab#0"
+    ],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "openings": {
+    "unchanged": [
+     "l1_door_consult1#0",
+     "l1_door_exam2#0",
+     "l1_door_records#0",
+     "l1_door_sterile#0",
+     "l1_door_treat1#0",
+     "l1_door_waiting#0",
+     "l1_door_wc1#0",
+     "l1_door_wc2#0",
+     "l1_main_entrance#0",
+     "l1_win_consult1_e#0",
+     "l1_win_exam2_e#0",
+     "l1_win_lobby_e#0",
+     "l1_win_sterile_s#0",
+     "l1_win_treat1_n#0",
+     "l1_win_waiting_e#0",
+     "l1_win_waiting_s#0"
+    ],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "furniture": {
+    "unchanged": [
+     "l1_arc_desk#0",
+     "l1_arc_shelf_1#0",
+     "l1_arc_shelf_2#0",
+     "l1_c1_desk#0",
+     "l1_c1_doc_chair#0",
+     "l1_c1_panel#0",
+     "l1_c1_pat_1#0",
+     "l1_c1_pat_2#0",
+     "l1_c1_track#0",
+     "l1_col_n#0",
+     "l1_col_s#0",
+     "l1_e2_chair#0",
+     "l1_e2_couch#0",
+     "l1_e2_desk#0",
+     "l1_e2_moss#0",
+     "l1_e2_sink#0",
+     "l1_lab_counter#0",
+     "l1_lab_fridge#0",
+     "l1_lab_sink#0",
+     "l1_lab_wardrobe#0",
+     "l1_lobby_bench#0",
+     "l1_lobby_console#0",
+     "l1_lobby_pendant#0",
+     "l1_lobby_tree#0",
+     "l1_reception_chair#0",
+     "l1_reception_desk#0",
+     "l1_spine_chan_1#0",
+     "l1_spine_chan_2#0",
+     "l1_stairs_core#0",
+     "l1_t1_cabinet#0",
+     "l1_t1_couch#0",
+     "l1_t1_cove#0",
+     "l1_t1_pantry#0",
+     "l1_t1_sink#0",
+     "l1_wait_arm_1#0",
+     "l1_wait_arm_2#0",
+     "l1_wait_divider#0",
+     "l1_wait_moss#0",
+     "l1_wait_niche#0",
+     "l1_wait_part#0",
+     "l1_wait_pendant#0",
+     "l1_wait_sofa#0",
+     "l1_wait_table#0",
+     "l1_wc1_sconce#0",
+     "l1_wc1_vanity#0",
+     "l1_wc1_wc#0",
+     "l1_wc2_sink#0",
+     "l1_wc2_wc#0",
+     "lamp_l1_clinic#0",
+     "lamp_l1_clinic#1",
+     "lamp_l1_clinic#2",
+     "lamp_l1_lobby#0",
+     "lamp_l1_waiting#0"
+    ],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "placements": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "outdoor": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "walls": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "floor_field_changes": [
+    "name"
+   ]
+  },
+  "floors[1] Positive Agency": {
+   "floor_id": "floor_level_02_design",
+   "status": "unchanged",
+   "counts": {
+    "rooms": [
+     9,
+     9
+    ],
+    "openings": [
+     16,
+     16
+    ],
+    "furniture": [
+     58,
+     58
+    ],
+    "placements": [
+     0,
+     0
+    ],
+    "outdoor": [
+     0,
+     0
+    ],
+    "walls": [
+     0,
+     0
+    ]
+   }
+  },
+  "floors[2] DOMOLUX": {
+   "floor_id": "floor_level_03_domolux",
+   "status": "modified",
+   "counts": {
+    "rooms": [
+     8,
+     8
+    ],
+    "openings": [
+     15,
+     15
+    ],
+    "furniture": [
+     86,
+     162
+    ],
+    "placements": [
+     0,
+     0
+    ],
+    "outdoor": [
+     0,
+     0
+    ],
+    "walls": [
+     0,
+     0
+    ]
+   },
+   "rooms": {
+    "unchanged": [],
+    "modified": [
+     "room_04jkxwkl#0",
+     "room_8xyhdtqp#0",
+     "room_g85ebnty#0",
+     "room_l8eb4249#0",
+     "room_r6p4p7wk#0",
+     "room_x1imhc3n#0",
+     "room_x302p2u4#0",
+     "room_xtqh68ky#0"
+    ],
+    "added": [],
+    "retired": []
+   },
+   "openings": {
+    "unchanged": [
+     "opening_door_bath1#0",
+     "opening_door_bath2#0",
+     "opening_door_bedroom#0",
+     "opening_door_fethi#0",
+     "opening_door_kitchen#0",
+     "opening_door_main_entrance#0",
+     "opening_door_meeting#0",
+     "opening_door_workingspace#0",
+     "opening_win_bedroom_east#0",
+     "opening_win_fethi_east#0",
+     "opening_win_hallway_east#0",
+     "opening_win_kitchen_south#0",
+     "opening_win_meeting_north#0",
+     "opening_win_ws_east#0",
+     "opening_win_ws_south#0"
+    ],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "furniture": {
+    "unchanged": [],
+    "modified": [
+     "l3_b1_sconce#0",
+     "l3_b1_vanity#0",
+     "l3_b1_wc#0",
+     "l3_b2_sconce#0",
+     "l3_bal_e#0",
+     "l3_bal_s#0",
+     "l3_brd_c1#0",
+     "l3_brd_c2#0",
+     "l3_brd_c3#0",
+     "l3_brd_c4#0",
+     "l3_brd_c5#0",
+     "l3_brd_c6#0",
+     "l3_brd_c7#0",
+     "l3_brd_c8#0",
+     "l3_brd_chan#0",
+     "l3_brd_col_ne#0",
+     "l3_brd_cove#0",
+     "l3_brd_media#0",
+     "l3_brd_moss#0",
+     "l3_brd_table#0",
+     "l3_brd_tree#0",
+     "l3_ceo_arm#0",
+     "l3_ceo_chair#0",
+     "l3_ceo_ct#0",
+     "l3_ceo_desk#0",
+     "l3_ceo_fluted#0",
+     "l3_ceo_niche#0",
+     "l3_ceo_pendant#0",
+     "l3_ceo_slat#0",
+     "l3_ceo_sofa#0",
+     "l3_ceo_tree#0",
+     "l3_ceo_wardrobe#0",
+     "l3_kit_bench#0",
+     "l3_kit_bs1#0",
+     "l3_kit_bs2#0",
+     "l3_kit_bs3#0",
+     "l3_kit_c1#0",
+     "l3_kit_c2#0",
+     "l3_kit_island#0",
+     "l3_kit_pantry_1#0",
+     "l3_kit_pantry_2#0",
+     "l3_kit_pendant#0",
+     "l3_kit_round#0",
+     "l3_lab_ap#0",
+     "l3_lab_bench#0",
+     "l3_lab_moss#0",
+     "l3_lab_oc1#0",
+     "l3_lab_oc2#0",
+     "l3_lab_pantry#0",
+     "l3_lab_slat#0",
+     "l3_lab_sock#0",
+     "l3_lab_track_1#0",
+     "l3_rec_bench#0",
+     "l3_rec_chair#0",
+     "l3_rec_col_n#0",
+     "l3_rec_col_s#0",
+     "l3_rec_console#0",
+     "l3_rec_desk#0",
+     "l3_rec_niche#0",
+     "l3_rec_pendant#0",
+     "l3_rec_tree#0",
+     "l3_sh_biopart#0",
+     "l3_sh_ct#0",
+     "l3_sh_ctrl_panel#0",
+     "l3_sh_divider#0",
+     "l3_sh_fluted_l#0",
+     "l3_sh_media#0",
+     "l3_sh_rug#0",
+     "l3_sh_sconce_1#0",
+     "l3_sh_sconce_2#0",
+     "l3_sh_smart_disp#0",
+     "l3_sh_sofa#0",
+     "l3_sh_track#0",
+     "l3_spine_lin_n#0",
+     "l3_spine_lin_s#0",
+     "l3_spine_sconce_1#0",
+     "l3_spine_sconce_2#0",
+     "l3_stairs_core#0",
+     "lamp_l3_boardroom#0",
+     "lamp_l3_exec#0",
+     "lamp_l3_hospitality#0",
+     "lamp_l3_lab#0",
+     "lamp_l3_reception#0",
+     "lamp_l3_showroom#0"
+    ],
+    "added": [
+     "l3_b1_bin#0",
+     "l3_b1_linen_barrier#0",
+     "l3_b1_mirror#0",
+     "l3_b1_plant#0",
+     "l3_b1_server_rack#0",
+     "l3_b1_towel_rad#0",
+     "l3_brd_c10#0",
+     "l3_brd_c9#0",
+     "l3_brd_cart#0",
+     "l3_brd_lamp_fl#0",
+     "l3_brd_rug#0",
+     "l3_brd_sideboard#0",
+     "l3_brd_wb#0",
+     "l3_ceo_art#0",
+     "l3_ceo_bk_1#0",
+     "l3_ceo_bk_2#0",
+     "l3_ceo_guest_1#0",
+     "l3_ceo_guest_2#0",
+     "l3_ceo_lamp_fl#0",
+     "l3_ceo_rug#0",
+     "l3_ceo_sideboard#0",
+     "l3_kit_bin#0",
+     "l3_kit_bs4#0",
+     "l3_kit_c3#0",
+     "l3_kit_c4#0",
+     "l3_kit_espresso#0",
+     "l3_kit_fridge#0",
+     "l3_kit_lounge_ct#0",
+     "l3_kit_lounge_rug#0",
+     "l3_kit_plant#0",
+     "l3_kit_sink#0",
+     "l3_kit_sofa#0",
+     "l3_kit_wallcab#0",
+     "l3_lab_bin#0",
+     "l3_lab_collab_tbl#0",
+     "l3_lab_dev1#0",
+     "l3_lab_dev2#0",
+     "l3_lab_dev3#0",
+     "l3_lab_dev4#0",
+     "l3_lab_lockers#0",
+     "l3_lab_oc3#0",
+     "l3_lab_oc4#0",
+     "l3_lab_oc_bench#0",
+     "l3_lab_pegboard#0",
+     "l3_lab_plant#0",
+     "l3_lab_rack#0",
+     "l3_lab_rug#0",
+     "l3_lab_stool_bench#0",
+     "l3_lab_wb#0",
+     "l3_rec_art_1#0",
+     "l3_rec_art_2#0",
+     "l3_rec_art_3#0",
+     "l3_rec_coat#0",
+     "l3_rec_neon#0",
+     "l3_rec_plant_s#0",
+     "l3_rec_vitrine#0",
+     "l3_rec_wait_arm1#0",
+     "l3_rec_wait_arm2#0",
+     "l3_rec_wait_ct#0",
+     "l3_rec_wait_rug#0",
+     "l3_rest_art#0",
+     "l3_rest_bed#0",
+     "l3_rest_headpanel#0",
+     "l3_rest_lamp#0",
+     "l3_rest_mirror#0",
+     "l3_rest_nightstand#0",
+     "l3_rest_plant#0",
+     "l3_rest_pouf#0",
+     "l3_rest_rug#0",
+     "l3_rest_wardrobe#0",
+     "l3_sh_kiosk_chair#0",
+     "l3_sh_kiosk_desk#0",
+     "l3_sh_lamp_fl#0",
+     "l3_sh_plant_1#0",
+     "l3_sh_pouf_1#0",
+     "l3_sh_pouf_2#0",
+     "l3_sh_shelf_1#0",
+     "l3_sh_shelf_2#0"
+    ],
+    "retired": [
+     "l3_b2_vanity#0",
+     "l3_b2_wc#0"
+    ]
+   },
+   "placements": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "outdoor": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "walls": {
+    "unchanged": [],
+    "modified": [],
+    "added": [],
+    "retired": []
+   },
+   "floor_field_changes": [
+    "furniture",
+    "rooms"
+   ]
+  },
+  "floors[3] Law Firm": {
+   "floor_id": "floor_level_04_law",
+   "status": "unchanged",
+   "counts": {
+    "rooms": [
+     9,
+     9
+    ],
+    "openings": [
+     15,
+     15
+    ],
+    "furniture": [
+     56,
+     56
+    ],
+    "placements": [
+     0,
+     0
+    ],
+    "outdoor": [
+     0,
+     0
+    ],
+    "walls": [
+     0,
+     0
+    ]
+   }
+  },
+  "floors[4] Terrace": {
+   "floor_id": "floor_level_05_rooftop",
+   "status": "unchanged",
+   "counts": {
+    "rooms": [
+     2,
+     2
+    ],
+    "openings": [
+     4,
+     4
+    ],
+    "furniture": [
+     33,
+     33
+    ],
+    "placements": [
+     0,
+     0
+    ],
+    "outdoor": [
+     11,
+     11
+    ],
+    "walls": [
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "top_level": {
+  "card_templates": "unchanged",
+  "energy": "unchanged",
+  "presence": "unchanged",
+  "settings": "unchanged",
+  "version": "unchanged"
+ },
+ "signature_asset_references": {
+  "production": 117,
+  "staging_source": 117,
+  "unchanged": true
+ }
+}
